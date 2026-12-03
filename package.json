@@ -1,0 +1,7 @@
+{
+  "name": "mithila-seva-foundation",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix aman-mithila-foundation run dev --"
+  }
+}

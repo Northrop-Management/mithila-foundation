@@ -1,0 +1,211 @@
+﻿@import "tailwindcss";
+
+:root {
+  --background: #FCF6E9;
+  --foreground: #321613;
+  --primary: #772523;
+  --primary-dark: #321613;
+  --primary-light: #91483E;
+  --accent: #F5BE3F;
+  --accent-light: #F4EDE1;
+  --surface: #FCF6E9;
+  --surface-soft: #F4EDE1;
+  --text-primary: #321613;
+  --text-secondary: #735A53;
+  --border: #E4D8C8;
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "DM Sans", sans-serif;
+  --container-width: 1240px;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-primary-light: var(--primary-light);
+  --color-accent: var(--accent);
+  --color-accent-light: var(--accent-light);
+  --color-surface: var(--surface);
+  --color-surface-soft: var(--surface-soft);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-border: var(--border);
+  --color-home-plum: #321613;
+  --color-home-burgundy: #772523;
+  --color-home-gold: #F5BE3F;
+  --color-home-ivory: #FCF6E9;
+  --color-home-sand: #F4EDE1;
+  --color-home-charcoal: #321613;
+  --color-home-muted: #735A53;
+  --color-home-green: #4D884F;
+  --color-home-deep-green: #244D26;
+  --color-home-clay: #E09175;
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-heading);
+}
+
+@layer base {
+  :where(a, button, [role="button"], input, select, textarea):focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 2px var(--background);
+  }
+
+  html {
+    scroll-padding-top: 6rem;
+  }
+}
+
+@layer components {
+  .home-button-primary {
+    display: inline-flex;
+    min-height: 3.25rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    border-radius: 9999px;
+    background: var(--primary);
+    padding: 0.75rem 1.5rem;
+    color: #fff;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition:
+      background-color 200ms ease,
+      color 200ms ease,
+      transform 200ms ease;
+  }
+
+  .home-button-primary:hover {
+    transform: translateY(-2px);
+    background: var(--primary-dark);
+  }
+
+  .home-button-secondary {
+    display: inline-flex;
+    min-height: 3.25rem;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid currentColor;
+    border-radius: 9999px;
+    padding: 0.75rem 1.5rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition:
+      background-color 200ms ease,
+      color 200ms ease,
+      transform 200ms ease;
+  }
+
+  .home-button-secondary:hover {
+    transform: translateY(-2px);
+    background: rgb(255 255 255 / 10%);
+  }
+}
+
+@theme {
+  --animate-home-scroll: home-scroll 1.7s ease-in-out infinite;
+
+  @keyframes home-scroll {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(6px);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+
+@keyframes hero-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes kenburns {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.09);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes image-reveal {
+  from {
+    opacity: 0;
+    clip-path: circle(0% at 50% 50%);
+  }
+  to {
+    opacity: 1;
+    clip-path: circle(75% at 50% 50%);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-reveal {
+    opacity: 0;
+    animation: hero-reveal 0.9s cubic-bezier(.22, 1, .36, 1) forwards;
+  }
+
+  .delay-100 { animation-delay: 100ms; }
+  .delay-200 { animation-delay: 200ms; }
+  .delay-300 { animation-delay: 300ms; }
+  .delay-400 { animation-delay: 400ms; }
+  .delay-500 { animation-delay: 500ms; }
+
+  .hero-image-reveal {
+    animation: image-reveal 1.4s cubic-bezier(.22, 1, .36, 1) both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-reveal {
+    opacity: 1;
+    animation: none;
+  }
+
+  .hero-image-reveal {
+    animation: none;
+  }
+}
+
+
+html[lang="hi"] body {
+  font-family: var(--font-body), "Nirmala UI", "Noto Sans Devanagari", sans-serif;
+}
+
+html[lang="hi"] h1,
+html[lang="hi"] h2,
+html[lang="hi"] h3 {
+  font-family: var(--font-heading), "Nirmala UI", "Noto Serif Devanagari", serif;
+}
