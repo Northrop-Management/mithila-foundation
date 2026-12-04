@@ -434,7 +434,7 @@ export default function AboutPage() {
               className="mt-9 flex flex-wrap gap-4 max-sm:flex-col"
             >
               <Link
-                href="/our-work"
+                href="/programmes"
                 className="group inline-flex min-h-[52px] items-center justify-center gap-3 bg-[#772523] px-7 text-[13px] font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#772523]"
               >
                 {t("Explore What We Do")}
@@ -1169,7 +1169,7 @@ export default function AboutPage() {
                   </Link>
 
                   <Link
-                    href="/our-work"
+                    href="/programmes"
                     className="inline-flex min-h-[54px] items-center justify-center gap-3 border border-[#321613]/30 px-8 text-[13px] font-semibold text-[#321613] transition-all duration-300 hover:-translate-y-1 hover:bg-[#772523] hover:text-white"
                   >
                     {t("Discover What We Do")}

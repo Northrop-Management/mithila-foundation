@@ -15,7 +15,7 @@ export const navigation = [
     },
     {
         label: "What We Do",
-        href: "/our-work",
+        href: "/programmes",
         children: [
             { label: "Healthcare", href: "/our-work/healthcare" },
             { label: "Education", href: "/our-work/education" },

@@ -2,12 +2,6 @@ import { programmes } from "@/data/programmes";
 
 export const programmeFrameworkStats = {
   programmeAreas: programmes.length,
-  objectives: programmes.reduce(
-    (total, programme) => total + programme.objectives.length,
-    0,
-  ),
-  proposedActivities: programmes.reduce(
-    (total, programme) => total + programme.proposedActivities.length,
-    0,
-  ),
+  objectives: 14,
+  articles: 31,
 };

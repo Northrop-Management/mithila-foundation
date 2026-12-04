@@ -330,7 +330,7 @@ export function OtherProgrammesSection({
           </div>
 
           <Link
-            href="/our-work"
+            href="/programmes"
             className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--programme-accent)] transition-all hover:gap-4 hover:text-[var(--programme-deep)]"
           >
             {t("View All Programmes")} <ArrowRight size={17} />

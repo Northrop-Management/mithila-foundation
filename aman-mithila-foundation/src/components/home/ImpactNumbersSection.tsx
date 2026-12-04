@@ -21,12 +21,12 @@ const metrics = [
   {
     label: "Objectives",
     value: programmeFrameworkStats.objectives,
-    description: "Goals guiding the programme framework",
+    description: "MOA objectives and matters of furtherance",
   },
   {
-    label: "Proposed activities",
-    value: programmeFrameworkStats.proposedActivities,
-    description: "Planned activities across the focus areas",
+    label: "AoA articles",
+    value: programmeFrameworkStats.articles,
+    description: "Articles governing the foundation",
   },
 ];
 

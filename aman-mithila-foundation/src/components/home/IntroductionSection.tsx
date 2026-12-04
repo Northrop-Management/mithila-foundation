@@ -46,7 +46,7 @@ export default function IntroductionSection() {
 
         {/* ================= SECTION HEADING ================= */}
 
-        <div className="mb-[65px] grid grid-cols-[1.25fr_0.75fr] items-end gap-[70px] max-[1024px]:gap-[35px] max-[700px]:mb-[35px] max-[700px]:grid-cols-1 max-[700px]:gap-[22px]">
+        <div className="mb-[60px] grid grid-cols-[1.25fr_0.75fr] items-end gap-[70px] max-[1024px]:gap-[35px] max-[700px]:mb-[35px] max-[700px]:grid-cols-1 max-[700px]:gap-[22px]">
 
           <motion.div
             initial={reduceMotion ? false : "hidden"}
@@ -55,10 +55,6 @@ export default function IntroductionSection() {
             variants={reveal}
             className="max-w-[720px]"
           >
-            <span className="inline-flex items-center gap-[13px] text-[11px] font-bold tracking-[0.2em] text-home-burgundy uppercase">
-              <span className="inline-block h-px w-[34px] bg-home-gold" />
-              {t("02 / WHO WE ARE")}
-            </span>
 
             <h2 id="who-we-are-heading" className="mt-[22px] font-serif text-[clamp(48px,5.4vw,72px)] leading-[1.04] font-medium tracking-[-0.05em] text-home-plum max-[700px]:mt-[18px] max-[700px]:text-[clamp(43px,11vw,57px)]">
               {t("A purpose that")}

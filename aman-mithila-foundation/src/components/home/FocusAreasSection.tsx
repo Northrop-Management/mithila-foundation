@@ -37,7 +37,7 @@ const focusAreas: FocusArea[] = [
       "Our proposed work focuses on health awareness, wellbeing and helping communities connect with reliable information.",
     href: "/our-work/healthcare",
     image:
-      "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1400&q=85",
+      "/images/homepage/Section4/Healthcare.jpg",
     imageAlt: "Healthcare and community wellbeing",
     icon: HeartPulse,
     featured: true,
@@ -51,7 +51,7 @@ const focusAreas: FocusArea[] = [
       "Encouraging learning opportunities and educational awareness that can help individuals grow.",
     href: "/our-work/education",
     image:
-      "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1000&q=85",
+      "/images/homepage/Section4/Education.jpg", 
     imageAlt: "Children learning in a classroom",
     icon: GraduationCap,
     layout: "md:col-span-3 lg:col-span-5",
@@ -63,8 +63,7 @@ const focusAreas: FocusArea[] = [
     description:
       "Promoting women's welfare, awareness, dignity and opportunities for participation.",
     href: "/our-work/women-welfare",
-    image:
-      "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=1000&q=85",
+    image:"/images/homepage/Section4/WomenWelfare.jpg",
     imageAlt: "Women participating in a community initiative",
     icon: UsersRound,
     layout: "md:col-span-3 lg:col-span-5",
@@ -77,7 +76,7 @@ const focusAreas: FocusArea[] = [
       "Supporting proposed initiatives focused on children's wellbeing, care, protection and development.",
     href: "/our-work/child-welfare",
     image:
-      "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1000&q=85",
+      "/images/homepage/Section4/ChildWelfare.jpg",
     imageAlt: "Children spending time together",
     icon: Baby,
     layout: "md:col-span-3 lg:col-span-6",
@@ -89,8 +88,7 @@ const focusAreas: FocusArea[] = [
     description:
       "Working towards inclusive social welfare and community-oriented support initiatives.",
     href: "/our-work/social-services",
-    image:
-      "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=1000&q=85",
+    image:"/images/homepage/Section4/Socialwelfare.jpg",
     imageAlt: "People connecting at a community gathering",
     icon: HandHeart,
     layout: "md:col-span-3 lg:col-span-6",
@@ -170,11 +168,10 @@ function FocusCard({ area }: { area: FocusArea }) {
         )}
 
         <h3
-          className={`mb-2 font-serif font-medium leading-[1.1] text-white ${
-            featured
+          className={`mb-2 font-serif font-medium leading-[1.1] text-white ${featured
               ? "text-[clamp(34px,4vw,52px)]"
               : "text-[clamp(26px,2.6vw,32px)]"
-          }`}
+            }`}
         >
           {/* Stretched link: whole card is clickable, accessible name = title */}
           <Link
@@ -186,9 +183,8 @@ function FocusCard({ area }: { area: FocusArea }) {
         </h3>
 
         <p
-          className={`max-w-[46ch] leading-relaxed text-white/90 ${
-            featured ? "text-base" : "text-[15px]"
-          }`}
+          className={`max-w-[46ch] leading-relaxed text-white/90 ${featured ? "text-base" : "text-[15px]"
+            }`}
         >
           {t(area.description)}
         </p>

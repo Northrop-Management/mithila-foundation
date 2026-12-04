@@ -480,8 +480,8 @@ export default function HomePages() {
             <IntroductionSection />
             <InitiativesSection />
             <FocusAreasSection />
-            <ImpactNumbersSection />
-            <EducationImpactSection />
+            {/* <ImpactNumbersSection /> */}
+            {/* <EducationImpactSection /> */}
             <VisionMissionSection />
             <HopeCollageSection />
             <ChangeStoriesSection />

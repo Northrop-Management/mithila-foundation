@@ -26,7 +26,7 @@ const slides = [
     image:
       "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=2000&q=90",
     primaryText: "Explore What We Do",
-    primaryLink: "/our-work",
+    primaryLink: "/programmes",
     secondaryText: "Our Mission",
     secondaryLink: "/about",
   },

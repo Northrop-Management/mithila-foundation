@@ -23,28 +23,36 @@ const footerLinks = {
     { label: "Healthcare", href: "/our-work/healthcare" },
     { label: "Education", href: "/our-work/education" },
     { label: "Child Welfare", href: "/our-work/child-welfare" },
-    { label: "Women's Welfare", href: "/our-work/womens-welfare" },
+    { label: "Women's Welfare", href: "/our-work/women-welfare" },
   ],
   participation: [
     { label: "Volunteer", href: "/get-involved/volunteer" },
     { label: "Partnerships", href: "/get-involved/partnerships" },
     { label: "Programmes", href: "/programmes" },
-    { label: "Impact & Gallery", href: "/impact" },
+    { label: "Impact & Gallery", href: "/gallery" },
   ],
 };
 
 function FooterColumn({
   title,
   links,
+  titleHref,
 }: {
   title: string;
   links: { label: string; href: string }[];
+  titleHref?: string;
 }) {
   const { t } = useLanguage();
 
   return (
     <div className='footer-column [&_h3]:[margin-bottom:22px] [&_h3]:[color:var(--accent-light)] [&_h3]:[font-family:var(--font-heading)] [&_h3]:[font-size:23px] [&_h3]:[font-weight:600] [&_ul]:[display:grid] [&_ul]:[gap:13px] [&_ul]:[list-style:none] [&_li_a]:[display:flex] [&_li_a]:[align-items:center] [&_li_a]:[gap:8px] [&_li_a]:[color:rgba(255,_255,_255,_0.72)] [&_li_a]:[font-size:12px] [&_li_a]:[transition:color_0.2s_ease] [&_li_a:hover]:[color:var(--accent-light)]'>
-      <h3>{t(title)}</h3>
+      <h3>
+        {titleHref ? (
+          <Link href={titleHref}>{t(title)}</Link>
+        ) : (
+          t(title)
+        )}
+      </h3>
 
       <ul>
         {links.map((link) => (
@@ -99,6 +107,7 @@ export default function Footer() {
 
           <FooterColumn
             title="What We Do"
+            titleHref="/programmes"
             links={footerLinks.activities}
           />
 

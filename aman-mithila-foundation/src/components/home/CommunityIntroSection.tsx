@@ -56,7 +56,7 @@ export default function CommunityIntroSection() {
 
           <div className="hero-reveal delay-400 mt-9 flex flex-col gap-4 sm:flex-row">
             <a
-              href="/programs"
+              href="/programmes"
               className="group inline-flex items-center justify-center gap-5 rounded-full bg-[#351D32] px-7 py-4 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#692D49] hover:shadow-xl"
             >
               Explore What We Do

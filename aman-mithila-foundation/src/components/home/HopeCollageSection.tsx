@@ -115,7 +115,7 @@ export default function HopeCollageSection() {
           style={{ y: collageY }}
         >
           <StoryPhoto
-            image="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85"
+            image="/images/section9.3.jpg"
             alt="Illustrative stock photograph of students learning together in a classroom"
             caption="LEARNING OPENS DOORS"
             delay={0.05}
@@ -125,9 +125,9 @@ export default function HopeCollageSection() {
           />
 
           <StoryPhoto
-            image="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=1100&q=85"
+            image="/images/section9.1.jpg"
             alt="Illustrative stock photograph of community members connecting"
-            caption="GROWING STRONGER TOGETHER"
+            caption="CULTURE KEEPS US CONNECTED"
             delay={0.15}
             rotation={3}
             reducedMotion={reducedMotion}
@@ -135,9 +135,9 @@ export default function HopeCollageSection() {
           />
 
           <StoryPhoto
-            image="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=900&q=85"
+            image="/images/section9.2.jpg"
             alt="Illustrative stock photograph of colorful folk-style painting"
-            caption="CULTURE KEEPS US CONNECTED"
+            caption="GROWING STRONGER TOGETHER"
             delay={0.25}
             rotation={6}
             reducedMotion={reducedMotion}

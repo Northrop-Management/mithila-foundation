@@ -84,7 +84,7 @@ const areas = [
     accent: "#4D884F",
     light: "#F4EDE1",
     icon: UsersRound,
-    href: "/our-work/womens-welfare",
+    href: "/our-work/women-welfare",
     illustration: "community",
   },
 ];
