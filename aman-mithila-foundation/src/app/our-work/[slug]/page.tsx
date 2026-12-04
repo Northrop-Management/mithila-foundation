@@ -3,7 +3,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ProgrammeDetailPage from "@/components/programmes/ProgrammeDetailPage";
-import { getProgramme, programmes } from "@/src/data/programmes";
+import { getProgramme, programmes } from "@/data/programmes";
 
 type Props = {
   params: Promise<{ slug: string }>;

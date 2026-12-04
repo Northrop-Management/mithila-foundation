@@ -41,8 +41,7 @@ const stories: Story[] = [
         title: "Creating hope, empowering lives.",
         description:
             "Building stronger communities through compassion, meaningful initiatives and opportunities for a better tomorrow.",
-        image:
-            "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=2200&q=90",
+        image: "/images/homepage/herosection/HeroSection1.jpg",
         link: "/get-involved/donate",
         button: "Donate",
         secondaryLink: "/our-work",
@@ -54,8 +53,7 @@ const stories: Story[] = [
         title: "Every child deserves a brighter future.",
         description:
             "Supporting educational opportunities, learning resources and the development of young minds.",
-        image:
-            "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=2200&q=90",
+        image: "/images/homepage/herosection/HeroSection2.jpg",
         link: "/our-work/education",
         button: "Explore Education",
     },
@@ -65,8 +63,7 @@ const stories: Story[] = [
         title: "Stronger communities begin together.",
         description:
             "Working towards inclusive communities through care, participation and meaningful social support.",
-        image:
-            "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=2200&q=90",
+        image: "/images/homepage/herosection/HeroSection3.jpg",
         link: "/our-work/social-services",
         button: "Explore What We Do",
     },
@@ -76,8 +73,7 @@ const stories: Story[] = [
         title: "Preserving our roots, inspiring tomorrow.",
         description:
             "Recognising the importance of preserving and promoting the language, art, culture and heritage of Mithila.",
-        image:
-            "https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=2200&q=90",
+        image: "/images/homepage/herosection/HeroSection4.jpg",
         link: "/mithila-heritage",
         button: "Discover Our Heritage",
     },
@@ -120,14 +116,13 @@ function getParts(slide: HTMLElement) {
 
 /** Time-based entrance for one slide (first load on desktop, scroll-in on mobile). */
 function playIntro(slide: HTMLElement, trigger?: ScrollTrigger.Vars) {
-    const { bg, eyebrow, line, words, fades } = getParts(slide);
+    const { eyebrow, line, words, fades } = getParts(slide);
     const tl = gsap.timeline({
         defaults: { ease: "expo.out" },
         scrollTrigger: trigger,
     });
 
-    tl.fromTo(bg, { scale: 1.18 }, { scale: 1, duration: 2.2, ease: "power3.out" }, 0)
-        .fromTo(line, { scaleX: 0, transformOrigin: "left center" }, { scaleX: 1, duration: 0.9 }, 0.15)
+    tl.fromTo(line, { scaleX: 0, transformOrigin: "left center" }, { scaleX: 1, duration: 0.9 }, 0.15)
         .fromTo(eyebrow, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.8 }, 0.15)
         .fromTo(words, { yPercent: 115 }, { yPercent: 0, duration: 1.1, stagger: 0.07 }, 0.3)
         .fromTo(fades, { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.9, stagger: 0.12 }, 0.7);
@@ -254,8 +249,6 @@ function StoriesSection() {
                         { clipPath: "inset(0% 0% 0% 0%)", duration: 1, ease: "power2.inOut" },
                         t,
                     )
-                        // New photo settles from a slight zoom.
-                        .fromTo(cur.bg, { scale: 1.3 }, { scale: 1, duration: 1, ease: "none" }, t)
                         // Old photo drifts up and darkens as it is covered.
                         .fromTo(prev.bg, { yPercent: 0 }, { yPercent: -8, duration: 1, ease: "none" }, t)
                         .fromTo(prev.dim, { opacity: 0 }, { opacity: 0.7, duration: 1, ease: "none" }, t)
@@ -308,7 +301,7 @@ function StoriesSection() {
             aria-roledescription="story slide sequence"
             tabIndex={0}
             onKeyDown={handleKeyDown}
-            className="relative isolate bg-home-plum text-home-ivory focus-visible:outline-[3px] focus-visible:outline-offset-[-4px] focus-visible:outline-home-gold md:motion-safe:h-[100svh] md:motion-safe:min-h-[560px] md:motion-safe:overflow-hidden max-md:motion-safe:h-[100svh] max-md:motion-safe:overflow-hidden"
+            className="relative isolate  text-home-ivory focus-visible:outline-[3px] focus-visible:outline-offset-[-4px] focus-visible:outline-home-gold md:motion-safe:h-[100svh] md:motion-safe:min-h-[560px] md:motion-safe:overflow-hidden max-md:motion-safe:h-[100svh] max-md:motion-safe:overflow-hidden"
         >
             {stories.map((story, index) => {
                 const Heading = (index === 0 ? "h1" : "h2") as "h1" | "h2";
@@ -324,10 +317,12 @@ function StoriesSection() {
                                 : ""
                         }`}
                     >
-                        {/* Photo (oversized vertically so it can drift) */}
+                        {/* Keep the image at full section size for a crisp, clean edge. */}
                         <div
                             data-bg
-                            className="absolute inset-x-0 -inset-y-[10%] will-change-transform"
+                            className={`absolute inset-0 will-change-transform ${
+                                index === stories.length - 1 ? "bg-black" : ""
+                            }`}
                         >
                             <Image
                                 src={story.image}
@@ -335,25 +330,30 @@ function StoriesSection() {
                                 fill
                                 priority={index === 0}
                                 sizes="100vw"
-                                quality={80}
-                                className="object-cover"
+                                unoptimized
+                                className={
+                                    index === stories.length - 1
+                                        ? "object-contain object-right"
+                                        : "object-cover object-center"
+                                }
                             />
                         </div>
-                        <div className="absolute inset-0 bg-home-plum/55" />
-                        <div className="absolute inset-0 bg-gradient-to-r from-home-plum/95 via-home-plum/65 to-transparent" />
-                        <div className="absolute inset-0 bg-gradient-to-t from-home-plum/70 via-transparent to-home-plum/20" />
+                        <div
+                            aria-hidden="true"
+                            className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/75 via-black/40 to-transparent"
+                        />
                         {/* Darkens as the next slide covers this one */}
                         <div
                             data-dim
                             aria-hidden="true"
-                            className="absolute inset-0 bg-home-plum opacity-0"
+                            className="absolute inset-0 bg-black opacity-0"
                         />
 
                         <div className="relative mx-auto flex h-full min-h-[90svh] w-full max-w-[1400px] items-center px-6 py-16 sm:px-10 lg:px-20">
                             <div data-content className="max-w-[690px]">
                                 <div
                                     data-eyebrow
-                                    className="mb-7 flex items-center gap-3 text-[11px] font-bold tracking-[3px] text-home-gold"
+                                    className="mb-7 flex items-center gap-3 text-[11px] font-bold tracking-[3px] text-home-gold drop-shadow-[0_1px_5px_rgba(0,0,0,0.8)]"
                                 >
                                     <span data-line className="h-[2px] w-9 bg-home-gold" />
                                     {t(story.category)}
@@ -361,20 +361,20 @@ function StoriesSection() {
 
                                 <Heading
                                     id={`story-slide-${story.id}`}
-                                    className="max-w-[680px] font-serif text-[clamp(42px,6.5vw,76px)] font-medium leading-[1.12] tracking-[-1px] text-white"
+                                    className="max-w-[680px] font-serif text-[clamp(42px,6.5vw,76px)] font-medium leading-[1.12] tracking-[-1px] text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)]"
                                 >
                                     <SplitWords text={t(story.title)} />
                                 </Heading>
 
                                 <p
                                     data-fade
-                                    className="mt-7 max-w-[510px] text-[14px] leading-[2] text-white/80 md:text-[15px]"
+                                    className="mt-7 max-w-[510px] text-[14px] leading-[2] text-white/95 drop-shadow-[0_1px_5px_rgba(0,0,0,0.8)] md:text-[15px]"
                                 >
                                     {t(story.description)}
                                 </p>
 
                                 <div data-fade className="mt-9 flex flex-wrap items-center gap-3">
-                                    <Link href={story.link} className="home-button-primary group">
+                                    <Link href={story.link} className="home-button-primary group !bg-home-gold !text-home-plum hover:!bg-white">
                                         {t(story.button)}
                                         <ArrowUpRight
                                             size={18}

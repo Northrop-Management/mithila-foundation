@@ -18,7 +18,7 @@ import {
   galleryImages,
   type GalleryCategory,
   type GalleryImage,
-} from "@/src/data/gallery";
+} from "@/data/gallery";
 
 export default function GalleryPage() {
   const { t } = useLanguage();

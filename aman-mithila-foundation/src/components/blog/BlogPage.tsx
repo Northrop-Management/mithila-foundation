@@ -16,7 +16,7 @@ import {
 import {
   blogCategories,
   blogPosts,
-} from "@/src/data/blog";
+} from "@/data/blog";
 import { useLanguage } from "@/lib/i18n";
 
 export default function BlogPage() {

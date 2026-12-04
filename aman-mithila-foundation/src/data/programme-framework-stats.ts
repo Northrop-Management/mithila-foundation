@@ -1,4 +1,4 @@
-import { programmes } from "@/src/data/programmes";
+import { programmes } from "@/data/programmes";
 
 export const programmeFrameworkStats = {
   programmeAreas: programmes.length,

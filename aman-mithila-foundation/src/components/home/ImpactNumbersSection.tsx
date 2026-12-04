@@ -9,7 +9,7 @@ import {
   useReducedMotion,
   useTransform,
 } from "framer-motion";
-import { programmeFrameworkStats } from "@/src/data/programme-framework-stats";
+import { programmeFrameworkStats } from "@/data/programme-framework-stats";
 import { useLanguage } from "@/lib/i18n";
 
 const metrics = [

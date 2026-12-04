@@ -23,7 +23,7 @@ import {
   Sparkles,
   MoveRight,
 } from "lucide-react";
-import { programmes } from "@/src/data/programmes";
+import { programmes } from "@/data/programmes";
 import { useLanguage } from "@/lib/i18n";
 
 const iconMap = {

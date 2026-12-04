@@ -2,7 +2,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import BlogArticlePage from "@/components/blog/BlogArticlePage";
-import { blogPosts, getBlogPost } from "@/src/data/blog";
+import { blogPosts, getBlogPost } from "@/data/blog";
 
 type Props = {
   params: Promise<{ slug: string }>;

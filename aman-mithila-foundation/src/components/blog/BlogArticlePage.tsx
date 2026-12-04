@@ -9,8 +9,8 @@ import {
   Clock3,
   BookOpen,
 } from "lucide-react";
-import type { BlogPost } from "@/src/data/blog";
-import { getRelatedPosts } from "@/src/data/blog";
+import type { BlogPost } from "@/data/blog";
+import { getRelatedPosts } from "@/data/blog";
 import { useLanguage } from "@/lib/i18n";
 
 type Props = {

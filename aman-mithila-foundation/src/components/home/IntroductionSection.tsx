@@ -7,14 +7,13 @@ import { motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, MoveRight } from "lucide-react";
 import { useLanguage } from "@/lib/i18n";
 
-const communityImage =
-  "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=1600&q=85";
+const communityImage = "/images/homepage/WhoWeAre/Section2.2.jpg";
 
-const childrenImage =
-  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=85";
+const communityArtImage = "/images/homepage/WhoWeAre/Section2.1.jpg";
 
-const cultureImage =
-  "https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=800&q=85";
+const cultureImage = "/images/homepage/WhoWeAre/Section2.3.jpg";
+
+const heritageImage = "/images/homepage/WhoWeAre/RootedInMithilla.jpg";
 
 const reveal = {
   hidden: { opacity: 0, y: 35 },
@@ -145,7 +144,7 @@ export default function IntroductionSection() {
               <div className="relative h-full w-full overflow-hidden rounded-[inherit]">
                 <Image
                   src={communityImage}
-                  alt="People connecting at a community gathering"
+                  alt="Community member fishing in a village pond"
                   fill
                   priority
                   sizes="(max-width: 700px) 290px, (max-width: 1024px) 320px, 370px"
@@ -186,8 +185,8 @@ export default function IntroductionSection() {
             >
               <div className="relative h-full w-full overflow-hidden rounded-[inherit]">
                 <Image
-                  src={childrenImage}
-                  alt="Children enjoying their childhood"
+                  src={communityArtImage}
+                  alt="Mithila folk painting depicting a community"
                   fill
                   sizes="175px"
                   className="object-cover transition-transform duration-700 group-hover:scale-110"
@@ -224,7 +223,7 @@ export default function IntroductionSection() {
               <div className="relative h-full w-full overflow-hidden rounded-[inherit]">
                 <Image
                   src={cultureImage}
-                  alt="Colorful cultural folk-style artwork"
+                  alt="Artisan creating a colorful Mithila painting"
                   fill
                   sizes="175px"
                   className="object-cover transition-transform duration-700 group-hover:scale-110"
@@ -365,8 +364,8 @@ export default function IntroductionSection() {
               className="group relative min-h-[250px] overflow-hidden bg-home-sand max-[700px]:min-h-[230px]"
             >
               <Image
-                src={cultureImage}
-                alt="Colorful folk-style cultural artwork"
+                src={heritageImage}
+                alt="Traditional Mithila folk painting with fish and lotus motifs"
                 fill
                 sizes="(max-width: 768px) 100vw, 40vw"
                 quality={80}
