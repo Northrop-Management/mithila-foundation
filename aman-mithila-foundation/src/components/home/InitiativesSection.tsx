@@ -43,7 +43,7 @@ const initiatives: Initiative[] = [
   {
     id: "madhubani-art",
     category: "MADHUBANI ART & PAINTING",
-    // title: "Madhubani Art & Painting",
+    title: "Madhubani Art & Painting",
     description:
       "Discover the timeless beauty of Madhubani painting, a celebrated folk art tradition known for its intricate patterns, vibrant colours and stories inspired by nature, mythology and everyday life.",
     href: "/mithila-heritage/homepage/madhubani-art",
@@ -58,7 +58,7 @@ const initiatives: Initiative[] = [
   {
     id: "festivals-traditions",
     category: "FESTIVALS & TRADITIONS",
-    // title: "Festivals & Traditions",
+    title: "Festivals & Traditions",
     description:
       "Experience the cultural richness of Mithila through its traditional festivals, rituals, celebrations and customs that bring generations together and preserve a unique cultural identity.",
     href: "/mithila-heritage/homepage/festivals-traditions",
@@ -73,7 +73,7 @@ const initiatives: Initiative[] = [
   {
     id: "folk-music-literature",
     category: "MUSIC & LITERATURE",
-    // title: "Folk Music & Literature",
+    title: "Folk Music & Literature",
     description:
       "Celebrate the soulful folk songs, Maithili language, literature, poetry and storytelling traditions that reflect the emotions, wisdom and cultural heritage of Mithila.",
     href: "/mithila-heritage/homepage/folk-music-literature",
@@ -88,7 +88,7 @@ const initiatives: Initiative[] = [
   {
     id: "crafts-local-heritage",
     category: "CRAFTS & HERITAGE",
-    // title: "Crafts & Local Heritage",
+    title: "Crafts & Local Heritage",
     description:
       "Explore the traditional craftsmanship of Mithila, including bamboo work, sikki grass crafts, handmade creations and indigenous skills passed down through generations.",
     href: "/mithila-heritage/crafts-local-heritage",
