@@ -73,7 +73,7 @@ export default function ProgrammeDetailPage({ programme }: Props) {
   const heroSlides: ProgrammeSlide[] = [
     {
       src: programme.image,
-      alt: `${t(programme.shortTitle)} ${t("programme")}`,
+      alt: `${t(programme.title)} ${t("programme")}`,
       label: t(programme.category),
     },
     ...design.supportingSlides,
@@ -104,7 +104,6 @@ export default function ProgrammeDetailPage({ programme }: Props) {
 
         <div className="relative mx-auto grid max-w-[1400px] items-center gap-16 px-5 sm:px-8 lg:grid-cols-[1fr_0.95fr] lg:gap-16 lg:px-12">
           <motion.div {...reveal} className={design.copyOrder}>
-            <ProgrammeEyebrow>{programme.category}</ProgrammeEyebrow>
 
             <h1 className="mt-6 max-w-[680px] font-[var(--font-heading)] text-[clamp(2.9rem,6vw,5.7rem)] font-semibold leading-[1.02] tracking-[-0.045em] text-[var(--programme-deep)]">
               {t(programme.title)}

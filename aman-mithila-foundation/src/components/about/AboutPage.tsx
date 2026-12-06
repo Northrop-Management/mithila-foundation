@@ -59,8 +59,7 @@ const focusAreas = [
     category: "HEALTH & WELL-BEING",
     description:
       "Promoting healthcare services and awareness through health camps, maternal and child care, nutrition, sanitation and disease prevention.",
-    image:
-      "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1000&q=85",
+    image: "/images/a4.webp",
     icon: Stethoscope,
     size: "large",
   },
@@ -71,8 +70,7 @@ const focusAreas = [
     category: "KNOWLEDGE & OPPORTUNITY",
     description:
       "Supporting literacy, scholarships, digital learning, vocational skills and preservation of Mithila's language, art and culture.",
-    image:
-      "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1000&q=85",
+    image: "/images/a5.webp",
     icon: GraduationCap,
     size: "small",
   },
@@ -83,9 +81,8 @@ const focusAreas = [
     category: "CHILDREN & FUTURE",
     description:
       "Promoting children's protection, education, nutrition and development, including prevention of child labour and child marriage.",
-    image:
-      "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1000&q=85",
-    icon: Baby,
+    image: "/images/a6.webp",
+        icon: Baby,
     size: "small",
   },
   {
@@ -95,9 +92,8 @@ const focusAreas = [
     category: "EQUALITY & EMPOWERMENT",
     description:
       "Encouraging equality, skills, livelihoods, self-help groups and legal and health awareness.",
-    image:
-      "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=1000&q=85",
-    icon: Users,
+    image: "/images/a7.webp",
+        icon: Users,
     size: "small",
   },
   {
@@ -107,8 +103,7 @@ const focusAreas = [
     category: "COMMUNITY & CARE",
     description:
       "Supporting disaster relief, older people, people with disabilities and communities in need through social services.",
-    image:
-      "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=1000&q=85",
+    image: "/images/a8.webp",
     icon: HandHeart,
     size: "large",
   },
@@ -270,13 +265,11 @@ function SectionLabel({
 }
 
 function SectionHeading({
-  label,
   title,
   description,
   light = false,
   centered = false,
 }: {
-  label: string;
   title: React.ReactNode;
   description?: string;
   light?: boolean;
@@ -290,7 +283,6 @@ function SectionHeading({
         centered ? "mx-auto text-center" : ""
       }`}
     >
-      <SectionLabel light={light}>{label}</SectionLabel>
 
       <h2
         className={`mt-5 font-serif text-[clamp(36px,4.5vw,58px)] font-medium leading-[1.12] tracking-[-1.2px] ${
@@ -407,9 +399,6 @@ export default function AboutPage() {
             animate="visible"
             className="relative z-10 py-8"
           >
-            <motion.div variants={fadeUp}>
-              <SectionLabel>ABOUT OUR FOUNDATION</SectionLabel>
-            </motion.div>
 
             <motion.h1
               variants={fadeUp}
@@ -453,15 +442,6 @@ export default function AboutPage() {
               </Link>
             </motion.div>
 
-            <motion.div
-              variants={fadeUp}
-              className="mt-14 flex items-center gap-4"
-            >
-              <div className="h-px w-12 bg-[#F5BE3F]" />
-              <span className="text-[10px] font-bold tracking-[2px] text-[#772523]">
-                {t("ROOTED IN PURPOSE. DRIVEN BY SERVICE.")}
-              </span>
-            </motion.div>
           </motion.div>
 
           {/* Hero image composition */}
@@ -470,8 +450,7 @@ export default function AboutPage() {
             <div className="absolute -right-5 -top-5 h-full w-[85%] border border-[#F5BE3F]/50 max-sm:right-0" />
 
             <ImageReveal
-              src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=1200&q=90"
-              alt="Community members connecting and supporting one another"
+              src="/images/a1.webp"              alt="Community members connecting and supporting one another"
               priority
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="relative h-[540px] w-full md:h-[600px] max-sm:h-[390px]"
@@ -525,14 +504,14 @@ export default function AboutPage() {
           <div className="relative min-h-[570px] max-sm:min-h-[430px]">
 
             <ImageReveal
-              src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1000&q=85"
+              src="/images/a2.webp"
               alt="People coming together as a community"
               className="absolute left-0 top-0 h-[470px] w-[83%] max-sm:h-[350px]"
               sizes="(max-width: 768px) 85vw, 45vw"
             />
 
             <ImageReveal
-              src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=700&q=85"
+              src="/images/a3.webp"
               alt="Volunteers participating in community support"
               className="absolute bottom-0 right-0 h-[240px] w-[49%] border-[8px] border-white max-sm:h-[170px]"
               sizes="(max-width: 768px) 50vw, 25vw"
@@ -561,8 +540,6 @@ export default function AboutPage() {
           </div>
 
           <div>
-            <SectionLabel>OUR STORY</SectionLabel>
-
             <Reveal>
               <h2 className="mt-6 font-serif text-[clamp(38px,4.5vw,58px)] leading-[1.12] text-[#321613]">
                 {t("Inspired by our roots.")}
@@ -589,7 +566,8 @@ export default function AboutPage() {
               <p className="mt-5 text-[14px] leading-[2] text-[#735A53]">
                 {t("With a wider vision of serving communities across India, the foundation focuses on healthcare, education, child welfare, women's welfare and other social services.")}
               </p>
-            </Reveal>
+     
+       </Reveal>
 
             <Reveal delay={0.25}>
               <div className="mt-9 border-l-[3px] border-[#F5BE3F] bg-[#FCF6E9] p-6">
@@ -613,7 +591,6 @@ export default function AboutPage() {
 
         <div className={container}>
           <SectionHeading
-            label="ORGANIZATION PROFILE"
             title={
               <>
                 {t("The foundation.")}
@@ -696,7 +673,6 @@ export default function AboutPage() {
 
         <div className={`${container} relative`}>
           <SectionHeading
-            label="OUR PURPOSE"
             light
             centered
             title={
@@ -714,10 +690,6 @@ export default function AboutPage() {
 
             <Reveal>
               <article className="group relative min-h-[370px] overflow-hidden border border-white/15 bg-white/[0.045] p-10 transition-all duration-500 hover:-translate-y-2 hover:border-[#F5BE3F]/60 hover:bg-white/[0.08] max-sm:p-7">
-
-                <span className="absolute right-7 top-0 font-serif text-[130px] leading-none text-white/[0.035]">
-                  01
-                </span>
 
                 <div className="flex h-16 w-16 items-center justify-center rounded-full border border-[#F5BE3F]/50 text-[#F5BE3F] transition-transform duration-500 group-hover:rotate-12 group-hover:scale-110">
                   <Eye size={29} strokeWidth={1.3} />
@@ -739,10 +711,6 @@ export default function AboutPage() {
 
             <Reveal delay={0.12}>
               <article className="group relative min-h-[370px] overflow-hidden border border-white/15 bg-white/[0.045] p-10 transition-all duration-500 hover:-translate-y-2 hover:border-[#F5BE3F]/60 hover:bg-white/[0.08] max-sm:p-7">
-
-                <span className="absolute right-7 top-0 font-serif text-[130px] leading-none text-white/[0.035]">
-                  02
-                </span>
 
                 <div className="flex h-16 w-16 items-center justify-center rounded-full border border-[#F5BE3F]/50 text-[#F5BE3F] transition-transform duration-500 group-hover:rotate-12 group-hover:scale-110">
                   <Target size={29} strokeWidth={1.3} />
@@ -766,7 +734,6 @@ export default function AboutPage() {
           {/* Objectives */}
           <div className="mt-24 grid grid-cols-[0.7fr_1.3fr] gap-16 max-lg:grid-cols-1 max-lg:gap-8">
             <Reveal>
-              <SectionLabel light>OUR OBJECTIVES</SectionLabel>
 
               <h3 className="mt-6 max-w-[400px] font-serif text-[clamp(36px,4vw,51px)] leading-[1.15]">
                 {t("Turning our purpose into meaningful action.")}
@@ -811,7 +778,6 @@ export default function AboutPage() {
         <div className={container}>
           <div className="flex items-end justify-between gap-8 max-md:flex-col max-md:items-start">
             <SectionHeading
-              label="OUR FOCUS AREAS"
               title={
                 <>
                   {t("Where our purpose")}
@@ -823,11 +789,6 @@ export default function AboutPage() {
               description="Our areas of focus reflect important social priorities and the foundation's intended contribution to community welfare."
             />
 
-            <Reveal>
-              <p className="max-w-[220px] border-l border-[#F5BE3F] pl-5 text-[11px] leading-[1.9] text-[#735A53]">
-                {t("Five areas of focus. One shared commitment to a better society.")}
-              </p>
-            </Reveal>
           </div>
 
           <div className="mt-16 grid grid-cols-12 gap-5 max-md:grid-cols-1">
@@ -863,16 +824,6 @@ export default function AboutPage() {
 
                     <div className="absolute inset-0 bg-gradient-to-t from-[#321613] via-[#321613]/30 to-transparent opacity-90 transition-opacity duration-500 group-hover:opacity-100" />
 
-                    <div className="absolute left-7 top-7 flex items-center gap-3">
-                      <span className="font-serif text-[20px] text-[#F5BE3F]">
-                        {area.number}
-                      </span>
-                      <span className="h-px w-8 bg-[#F5BE3F]/70" />
-                      <span className="text-[9px] font-bold tracking-[1.5px] text-white/80">
-                        {t(area.category)}
-                      </span>
-                    </div>
-
                     <div className="absolute inset-x-0 bottom-0 p-8 max-sm:p-6">
                       <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full border border-white/45 text-[#F5BE3F] backdrop-blur-sm transition-all duration-500 group-hover:border-[#F5BE3F] group-hover:bg-[#F5BE3F] group-hover:text-[#321613]">
                         <Icon size={23} strokeWidth={1.5} />
@@ -891,10 +842,6 @@ export default function AboutPage() {
                         <ArrowRight size={14} />
                       </span>
                     </div>
-
-                    <span className="pointer-events-none absolute right-7 top-7 text-white/60 transition-transform duration-500 group-hover:-translate-y-1 group-hover:translate-x-1">
-                      <ArrowUpRight size={24} />
-                    </span>
                   </Link>
                 </Reveal>
               );
@@ -915,7 +862,6 @@ export default function AboutPage() {
 
         <div className={container}>
           <SectionHeading
-            label="OUR LEADERSHIP"
             title={
               <>
                 {t("Guided by responsibility.")}
@@ -931,10 +877,6 @@ export default function AboutPage() {
             {directors.map((director, index) => (
               <Reveal key={director.name} delay={index * 0.12}>
                 <article className="group relative flex min-h-[320px] items-center gap-8 overflow-hidden border border-[#321613]/10 bg-[#FCF6E9] p-9 transition-all duration-500 hover:border-[#F5BE3F]/70 hover:shadow-[0_20px_50px_rgba(50,22,19,0.08)] max-sm:flex-col max-sm:items-start">
-
-                  <span className="absolute -right-2 -top-12 font-serif text-[170px] leading-none text-[#321613]/[0.035]">
-                    {director.number}
-                  </span>
 
                   <div className="relative grid h-[150px] w-[150px] shrink-0 place-items-center rounded-full border border-[#F5BE3F]/50 bg-[#F4EDE1] transition-transform duration-500 group-hover:scale-105">
                     <div className="grid h-[125px] w-[125px] place-items-center rounded-full border border-[#F5BE3F]/40 bg-[#FCF6E9] text-[#772523]">
@@ -965,10 +907,6 @@ export default function AboutPage() {
               </Reveal>
             ))}
           </div>
-
-          <p className="mt-7 text-center text-[10px] leading-[1.8] text-[#735A53]">
-            {t("Official photographs and biographies can be added after approval from the directors.")}
-          </p>
         </div>
       </section>
 
@@ -979,7 +917,6 @@ export default function AboutPage() {
       <section className="relative overflow-hidden bg-[#F4EDE1] py-24 md:py-32">
         <div className={container}>
           <SectionHeading
-            label="OUR CORE VALUES"
             centered
             title={
               <>
@@ -1009,9 +946,6 @@ export default function AboutPage() {
                   className="group relative min-h-[250px] overflow-hidden border-b border-r border-[#321613]/15 p-8 transition-colors duration-500 hover:bg-[#772523] max-sm:min-h-[220px]"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="font-serif text-[17px] text-[#772523] transition-colors group-hover:text-[#F5BE3F]">
-                      {value.number}
-                    </span>
 
                     <Icon
                       size={27}
@@ -1047,7 +981,6 @@ export default function AboutPage() {
         <div className={`${container} relative grid grid-cols-[1fr_0.85fr] items-center gap-16 max-md:grid-cols-1`}>
 
           <div>
-            <SectionLabel light>OUR GEOGRAPHIC SCOPE</SectionLabel>
 
             <Reveal>
               <h2 className="mt-6 max-w-[630px] font-serif text-[clamp(40px,5vw,65px)] leading-[1.1]">
@@ -1137,7 +1070,6 @@ export default function AboutPage() {
             <div className="pointer-events-none absolute -right-5 -top-12 h-[260px] w-[260px] rounded-full border border-[#F5BE3F]/30" />
 
             <div className="relative z-10 max-w-[730px]">
-              <SectionLabel>CONNECT WITH US</SectionLabel>
 
               <Reveal>
                 <h2 className="mt-6 font-serif text-[clamp(40px,5vw,64px)] leading-[1.1] text-[#321613]">

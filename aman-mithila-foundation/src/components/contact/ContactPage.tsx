@@ -359,9 +359,6 @@ export default function ContactPage() {
 
         <div className="relative mx-auto grid max-w-[1320px] items-center gap-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
           <div className="relative z-10">
-            <Reveal>
-              <Eyebrow>WE WOULD LOVE TO HEAR FROM YOU</Eyebrow>
-            </Reveal>
 
             <Reveal delay={0.1}>
               <h1 className="mt-8 max-w-[720px] font-serif text-[clamp(3.5rem,7vw,6.8rem)] leading-[0.94] tracking-[-0.045em] text-[#321613]">
@@ -487,9 +484,6 @@ export default function ContactPage() {
         <div className="mx-auto max-w-[1320px]">
           <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
             <div>
-              <Reveal>
-                <Eyebrow>CONNECT WITH US</Eyebrow>
-              </Reveal>
 
               <Reveal delay={0.1}>
                 <h2 className="mt-7 max-w-[430px] font-serif text-5xl leading-[1.05] tracking-[-0.035em] text-[#321613] sm:text-6xl">
@@ -575,9 +569,6 @@ export default function ContactPage() {
         <div className="relative mx-auto grid max-w-[1320px] items-start gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
           {/* Left content */}
           <div className="lg:sticky lg:top-28">
-            <Reveal>
-              <Eyebrow>WRITE TO US</Eyebrow>
-            </Reveal>
 
             <Reveal delay={0.1}>
               <h2 className="mt-7 max-w-[440px] font-serif text-5xl leading-[1.04] tracking-[-0.04em] text-[#321613] sm:text-6xl">
@@ -781,9 +772,6 @@ export default function ContactPage() {
         <div className="mx-auto max-w-[1320px]">
           <div className="grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:items-end">
             <div>
-              <Reveal>
-                <Eyebrow>FIND OUR OFFICE</Eyebrow>
-              </Reveal>
 
               <Reveal delay={0.1}>
                 <h2 className="mt-7 font-serif text-5xl leading-[1.05] tracking-[-0.04em] text-[#321613] sm:text-6xl">
@@ -861,9 +849,6 @@ export default function ContactPage() {
         <div className="relative mx-auto grid max-w-[1320px] gap-14 lg:grid-cols-[0.75fr_1.25fr] lg:gap-24">
           {/* FAQ heading */}
           <div>
-            <Reveal>
-              <Eyebrow light>GOOD TO KNOW</Eyebrow>
-            </Reveal>
 
             <Reveal delay={0.1}>
               <h2 className="mt-7 max-w-[430px] font-serif text-5xl leading-[1.04] tracking-[-0.04em] sm:text-6xl">
@@ -997,12 +982,6 @@ export default function ContactPage() {
             <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-[#F5BE3F]/60 text-[#772523]">
               <HeartHandshake size={25} strokeWidth={1.4} />
             </div>
-          </Reveal>
-
-          <Reveal delay={0.1}>
-            <Eyebrow>
-              <span className="mx-auto">              {t("LET'S MAKE A DIFFERENCE")}</span>
-            </Eyebrow>
           </Reveal>
 
           <Reveal delay={0.2}>

@@ -41,13 +41,11 @@ export function ProgrammeEyebrow({
 }
 
 export function ProgrammeSectionHeading({
-  eyebrow,
   title,
   description,
   centered = false,
   light = false,
 }: {
-  eyebrow: string;
   title: string;
   description?: string;
   centered?: boolean;
@@ -57,7 +55,6 @@ export function ProgrammeSectionHeading({
 
   return (
     <div className={centered ? "mx-auto max-w-[740px] text-center" : ""}>
-      <ProgrammeEyebrow light={light}>{eyebrow}</ProgrammeEyebrow>
       <h2
         className={`mt-5 font-[var(--font-heading)] text-4xl font-semibold leading-[1.13] tracking-[-0.035em] sm:text-5xl lg:text-[3.6rem] ${
           light ? "text-white" : "text-[var(--programme-deep)]"
@@ -261,7 +258,6 @@ function GalleryPhoto({
 
 export function ProgrammePhotoGallery({
   reducedMotion,
-  eyebrow,
   title,
   description,
   images,
@@ -360,7 +356,6 @@ export function ProgrammePhotoGallery({
       <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
         <div className="mb-10">
           <ProgrammeSectionHeading
-            eyebrow={eyebrow}
             title={title}
             description={description}
           />

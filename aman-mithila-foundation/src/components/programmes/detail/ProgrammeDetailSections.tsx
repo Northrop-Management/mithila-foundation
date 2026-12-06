@@ -18,7 +18,6 @@ import {
 } from "@/data/programmes";
 import { useLanguage } from "@/lib/i18n";
 import {
-  ProgrammeEyebrow,
   ProgrammeSectionHeading,
 } from "@/components/programmes/detail/ProgrammeDetailMedia";
 
@@ -52,7 +51,6 @@ export function ProgrammeIntroductionSection({
         {...getReveal(reducedMotion)}
         className="mx-auto max-w-[880px] text-center"
       >
-        <ProgrammeEyebrow>About this focus area</ProgrammeEyebrow>
         <h2 className="mt-6 font-[var(--font-heading)] text-4xl font-semibold leading-[1.15] tracking-[-0.035em] text-[var(--programme-deep)] sm:text-5xl lg:text-[3.8rem]">
           {t(design.introTitle)}
         </h2>
@@ -85,7 +83,6 @@ export function ProgrammeObjectivesSection({
           {...reveal}
           className="lg:sticky lg:top-28 lg:self-start"
         >
-          <ProgrammeEyebrow>Our objectives</ProgrammeEyebrow>
           <h2 className="mt-5 font-[var(--font-heading)] text-4xl font-semibold leading-[1.12] tracking-[-0.035em] text-[var(--programme-deep)] sm:text-5xl">
             {t("What We Aim to Work Towards")}
           </h2>
@@ -96,7 +93,7 @@ export function ProgrammeObjectivesSection({
           <div className="relative mt-10 hidden aspect-[4/3] max-w-[390px] overflow-hidden rounded-[45%_55%_8px_8px] lg:block">
             <Image
               src={programme.image}
-              alt={t(`${programme.shortTitle} community initiative`)}
+              alt={t(`${programme.title} community initiative`)}
               fill
               sizes="390px"
               className="object-cover"
@@ -123,9 +120,6 @@ export function ProgrammeObjectivesSection({
                 <CheckCircle2 size={20} />
               </span>
               <div>
-                <span className="text-[10px] font-bold tracking-[0.18em] text-[var(--programme-accent)]">
-                  {t("OBJECTIVE ")}{String(index + 1).padStart(2, "0")}
-                </span>
                 <p className="mt-2 text-[15px] leading-7 text-[#735A53]">
                   {t(objective)}
                 </p>
@@ -154,7 +148,6 @@ export function ProgrammeActivitiesSection({
       <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
         <motion.div {...getReveal(reducedMotion)} className="mb-14">
           <ProgrammeSectionHeading
-            eyebrow="Proposed activities"
             title={design.activitiesTitle}
             description="Activities are indicative and subject to planning, resources, partnerships and applicable approvals."
             centered
@@ -176,9 +169,6 @@ export function ProgrammeActivitiesSection({
               whileHover={reducedMotion ? undefined : { y: -7 }}
               className="group relative min-h-[205px] overflow-hidden rounded-[18px] border border-[var(--programme-accent)]/15 bg-white/80 p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[var(--programme-accent)]/50 hover:shadow-[0_20px_45px_rgba(50,22,19,0.08)] sm:p-9"
             >
-              <span className="absolute -right-5 -top-10 font-[var(--font-heading)] text-[150px] leading-none text-[var(--programme-accent)] opacity-[0.08] transition-transform duration-500 group-hover:scale-110">
-                {String(index + 1).padStart(2, "0")}
-              </span>
               <div className="relative z-10">
                 <div className="mb-7 flex h-11 w-11 items-center justify-center rounded-full border border-[var(--programme-accent)]/40 text-[var(--programme-accent)] transition-all duration-300 group-hover:bg-[var(--programme-deep)] group-hover:text-white">
                   <Sparkles size={19} />
@@ -221,8 +211,6 @@ export function ProgrammeBeneficiariesSection({
             <Users size={32} />
           </div>
 
-          <ProgrammeEyebrow light>Intended reach</ProgrammeEyebrow>
-
           <h2 className="mt-5 max-w-[590px] font-[var(--font-heading)] text-4xl font-semibold leading-[1.13] tracking-[-0.035em] text-white sm:text-5xl">
             {t(design.beneficiaryTitle)}
           </h2>
@@ -234,7 +222,7 @@ export function ProgrammeBeneficiariesSection({
           <div className="relative mt-10 hidden h-[230px] max-w-[440px] overflow-hidden rounded-[8px_90px_8px_90px] sm:block">
             <Image
               src={programme.image}
-              alt={t(`${programme.shortTitle} programme`)}
+              alt={t(`${programme.title} programme`)}
               fill
               sizes="440px"
               className="object-cover"
@@ -289,7 +277,6 @@ export function ProgrammeCommitmentSection({
         </div>
 
         <div>
-          <ProgrammeEyebrow>Our commitment</ProgrammeEyebrow>
           <h2 className="mt-3 font-[var(--font-heading)] text-3xl font-semibold leading-tight text-[#492E43] sm:text-4xl">
             {t(design.commitmentTitle)}
           </h2>
@@ -323,7 +310,6 @@ export function OtherProgrammesSection({
       <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
         <div className="mb-12 flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
           <div>
-            <ProgrammeEyebrow>Explore more</ProgrammeEyebrow>
             <h2 className="mt-4 font-[var(--font-heading)] text-4xl font-semibold tracking-[-0.035em] text-[#40283D] sm:text-5xl">
               {t("Other Focus Areas")}
             </h2>
@@ -411,7 +397,6 @@ export function ProgrammeCallToAction({
         className="relative mx-auto flex max-w-[1400px] flex-col items-start justify-between gap-10 px-5 sm:px-8 md:flex-row md:items-center lg:px-12"
       >
         <div className="max-w-[700px]">
-          <ProgrammeEyebrow light>Stay connected</ProgrammeEyebrow>
           <h2 className="mt-5 font-[var(--font-heading)] text-4xl font-semibold leading-[1.12] tracking-[-0.03em] text-white sm:text-5xl lg:text-[3.7rem]">
             {t("Would You Like to Know More?")}
           </h2>

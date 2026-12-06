@@ -77,7 +77,12 @@ export default function Header() {
               current || item.children?.some((child) => isPathActive(child.href));
 
             return (
-            <div className='nav-item [position:relative]' key={item.label}>
+            <div
+              className={`nav-item [position:relative] ${
+                activeDropdown === item.label ? "dropdown-open" : ""
+              }`}
+              key={item.label}
+            >
               <div className='nav-link-row [display:flex] [align-items:center] [gap:2px] max-[900px]:[justify-content:space-between]'>
                 <Link
                   href={item.href}
@@ -108,9 +113,7 @@ export default function Header() {
 
               {item.children && (
                 <div
-                  className={`nav-dropdown [position:absolute] [top:calc(100%_-_8px)] [left:0] [min-width:220px] [display:none] [padding:10px] [border:1px_solid_var(--border)] [background:white] [box-shadow:0_15px_35px_rgba(53,_22,_41,_0.12)] [.nav-item:hover_&]:[display:block] [.nav-item:focus-within_&]:[display:block] [&_a]:[display:block] [&_a]:[padding:11px_12px] [&_a]:[color:var(--text-primary)] [&_a]:[font-size:13px] [&_a]:[transition:background_0.2s_ease,_color_0.2s_ease] [&_a:hover]:[background:var(--surface-soft)] [&_a:hover]:[color:var(--primary)] max-[900px]:[position:static] max-[900px]:[min-width:0] max-[900px]:[padding:0_0_8px_15px] max-[900px]:[border:0] max-[900px]:[background:transparent] max-[900px]:[box-shadow:none] max-[900px]:[.nav-item:hover_&]:[display:none] max-[900px]:[.nav-item:focus-within_&]:[display:block] max-[900px]:[&_a]:[padding:10px] ${
-                    activeDropdown === item.label ? "dropdown-open [.nav-dropdown&]:[display:block] max-[900px]:[.nav-dropdown&]:[display:block]" : ""
-                  }`}
+                  className="nav-dropdown [position:absolute] [top:calc(100%_-_8px)] [left:0] [min-width:220px] [display:none] [padding:10px] [border:1px_solid_var(--border)] [background:white] [box-shadow:0_15px_35px_rgba(53,_22,_41,_0.12)] min-[901px]:[.nav-item:hover_&]:[display:block] min-[901px]:[.nav-item:focus-within_&]:[display:block] [&_a]:[display:block] [&_a]:[padding:11px_12px] [&_a]:[color:var(--text-primary)] [&_a]:[font-size:13px] [&_a]:[transition:background_0.2s_ease,_color_0.2s_ease] [&_a:hover]:[background:var(--surface-soft)] [&_a:hover]:[color:var(--primary)] max-[900px]:[position:static] max-[900px]:[min-width:0] max-[900px]:[padding:0_0_8px_15px] max-[900px]:[border:0] max-[900px]:[background:transparent] max-[900px]:[box-shadow:none] max-[900px]:[.nav-item.dropdown-open_&]:[display:block] max-[900px]:[&_a]:[padding:10px]"
                 >
                   {item.children.map((child) => (
                     <Link

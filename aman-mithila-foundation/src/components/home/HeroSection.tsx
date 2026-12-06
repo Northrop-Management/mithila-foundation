@@ -182,17 +182,6 @@ export default function HeroSection() {
             transition={{ duration: reducedMotion ? 0 : 0.45 }}
             className="max-w-3xl"
           >
-            <motion.div
-              initial={reducedMotion ? false : { opacity: 0, y: 15 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ ...textTransition, delay: reducedMotion ? 0 : 0.1 }}
-              className="mb-7 flex items-center gap-4"
-            >
-              <span className="h-px w-10 bg-[#C49A52]" />
-              <span className="text-xs font-semibold tracking-[0.25em] text-[#E4BF7D] sm:text-sm">
-                {activeSlide.eyebrow}
-              </span>
-            </motion.div>
 
             <motion.h1
               initial={reducedMotion ? false : { opacity: 0, y: 20 }}

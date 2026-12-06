@@ -351,13 +351,13 @@ function StoriesSection() {
 
                         <div className="relative mx-auto flex h-full min-h-[90svh] w-full max-w-[1400px] items-center px-6 py-16 sm:px-10 lg:px-20">
                             <div data-content className="max-w-[690px]">
-                                <div
+                                {/* <div
                                     data-eyebrow
                                     className="mb-7 flex items-center gap-3 text-[11px] font-bold tracking-[3px] text-home-gold drop-shadow-[0_1px_5px_rgba(0,0,0,0.8)]"
                                 >
                                     <span data-line className="h-[2px] w-9 bg-home-gold" />
                                     {t(story.category)}
-                                </div>
+                                </div> */}
 
                                 <Heading
                                     id={`story-slide-${story.id}`}

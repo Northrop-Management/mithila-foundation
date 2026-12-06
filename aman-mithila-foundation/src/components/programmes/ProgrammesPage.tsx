@@ -60,22 +60,19 @@ const priorities = [
 
 const heroSlides = [
   {
-    image:
-      "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=1600&q=85",
-    alt: "People collaborating in a community setting",
+    image: "/images/homepage/programees/w1.jpg", alt: "People collaborating in a community setting",
     label: "Shared Purpose",
     title: "Building stronger communities together",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1600&q=85",
-    alt: "A group working together around a table",
+      "/images/homepage/programees/w2.jpg", alt: "A group working together around a table",
     label: "Working Together",
     title: "Creating possibilities through collaboration",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1600&q=85",
+      "/images/homepage/programees/w4.jpg",
     alt: "Volunteers participating in community work",
     label: "Collective Action",
     title: "Every contribution can create an opportunity",
@@ -124,14 +121,12 @@ function Eyebrow({
 
   return (
     <span
-      className={`inline-flex items-center gap-3 text-[11px] font-bold uppercase tracking-[2.5px] ${
-        light ? "text-[#E4C58E]" : "text-[#946B42]"
-      }`}
+      className={`inline-flex items-center gap-3 text-[11px] font-bold uppercase tracking-[2.5px] ${light ? "text-[#E4C58E]" : "text-[#946B42]"
+        }`}
     >
       <span
-        className={`h-px w-8 ${
-          light ? "bg-[#D8B77D]" : "bg-[#C49A52]"
-        }`}
+        className={`h-px w-8 ${light ? "bg-[#D8B77D]" : "bg-[#C49A52]"
+          }`}
       />
       {typeof children === "string" ? t(children) : children}
     </span>
@@ -178,11 +173,10 @@ function PhotoSlider({
   return (
     <div className="relative w-full">
       <div
-        className={`relative isolate overflow-hidden ${
-          isHero
+        className={`relative isolate overflow-hidden ${isHero
             ? "aspect-[4/4.5] rounded-[42%_58%_48%_52%/39%_38%_62%_61%] sm:aspect-[5/5] lg:aspect-[5/5.4]"
             : "aspect-[16/10] rounded-[35px_8px_35px_8px] sm:aspect-[16/8]"
-        }`}
+          }`}
       >
         <AnimatePresence mode="wait">
           <motion.div
@@ -225,89 +219,12 @@ function PhotoSlider({
             />
 
             <div className="absolute inset-0 bg-gradient-to-t from-[#241521]/75 via-[#241521]/5 to-transparent" />
-
-            <div
-              className={`absolute z-10 text-white ${
-                isHero
-                  ? "bottom-12 left-7 right-7 sm:bottom-16 sm:left-10"
-                  : "bottom-6 left-6 right-6 sm:bottom-10 sm:left-10"
-              }`}
-            >
-              {slides[active].label && (
-                <span className="mb-3 block text-[10px] font-bold uppercase tracking-[2.5px] text-[#E8C990]">
-                  {t(slides[active].label)}
-                </span>
-              )}
-
-              <h3
-                className={`max-w-[480px] font-[var(--font-heading,Georgia,serif)] leading-[1.15] ${
-                  isHero
-                    ? "text-2xl sm:text-3xl"
-                    : "text-xl sm:text-3xl"
-                }`}
-              >
-                {t(slides[active].title)}
-              </h3>
-
-              {slides[active].subtitle && (
-                <p className="mt-2 text-sm text-white/80">
-                  {t(slides[active].subtitle)}
-                </p>
-              )}
-            </div>
           </motion.div>
         </AnimatePresence>
 
         {isHero && (
           <div className="pointer-events-none absolute inset-0 rounded-[inherit] border border-white/20" />
         )}
-      </div>
-
-      <div
-        className={`absolute z-20 flex items-center gap-3 ${
-          isHero
-            ? "bottom-0 right-0 translate-y-1/2"
-            : "bottom-5 right-5"
-        }`}
-      >
-        <button
-          type="button"
-          onClick={previous}
-          aria-label={t("Previous image")}
-          className="flex h-11 w-11 items-center justify-center rounded-full border border-[#E8DDCE] bg-[#F7F2E9] text-[#492C40] shadow-lg transition hover:-translate-y-1 hover:bg-[#492C40] hover:text-white"
-        >
-          <ArrowLeft size={17} />
-        </button>
-
-        <button
-          type="button"
-          onClick={next}
-          aria-label={t("Next image")}
-          className="flex h-11 w-11 items-center justify-center rounded-full bg-[#492C40] text-white shadow-lg transition hover:-translate-y-1 hover:bg-[#80533D]"
-        >
-          <ArrowRight size={17} />
-        </button>
-      </div>
-
-      <div
-        className={`absolute z-20 flex items-center gap-2 ${
-          isHero ? "bottom-[-34px] left-5" : "bottom-[-28px] left-2"
-        }`}
-      >
-        {slides.map((slide, index) => (
-          <button
-            key={slide.title}
-            type="button"
-            onClick={() => setActive(index)}
-            aria-label={`${t("Show image")} ${index + 1}`}
-            aria-current={active === index}
-            className={`h-[5px] rounded-full transition-all duration-300 ${
-              active === index
-                ? "w-9 bg-[#A77B43]"
-                : "w-4 bg-[#C9BBAA] hover:bg-[#80533D]"
-            }`}
-          />
-        ))}
       </div>
     </div>
   );
@@ -320,7 +237,7 @@ export default function ProgrammesPage() {
   return (
     <main className="overflow-hidden bg-[#F7F2E9] text-[#302A2B]">
       {/* HERO */}
-      <section className="relative isolate overflow-hidden bg-[#F4EDE1] py-20 sm:py-24 lg:py-28">
+      <section className="relative isolate overflow-hidden bg-[#F4EDE1] py-20 sm:py-24 lg:py-10">
         <div className="pointer-events-none absolute -right-32 -top-32 h-[430px] w-[430px] rounded-full border border-[#C49A52]/15" />
         <div className="pointer-events-none absolute -right-20 -top-20 h-[310px] w-[310px] rounded-full border border-[#C49A52]/20" />
         <div className="pointer-events-none absolute bottom-0 left-0 h-72 w-72 rounded-full bg-[#E8DDCE]/40 blur-3xl" />
@@ -331,7 +248,6 @@ export default function ProgrammesPage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: reducedMotion ? 0 : 0.8 }}
           >
-            <Eyebrow>What We Do</Eyebrow>
 
             <h1 className="mt-7 max-w-[650px] font-[var(--font-heading,Georgia,serif)] text-[clamp(2.8rem,5.5vw,5rem)] font-semibold leading-[1.08] tracking-[-1.8px] text-[#402039]">
               {t("Working Towards a More")}{" "}
@@ -372,31 +288,7 @@ export default function ProgrammesPage() {
               {t("Programme areas are planned and under development.")}
             </div>
 
-            <div className="mt-12 flex items-center gap-5 border-t border-[#DCCDBB] pt-7">
-              <div className="flex -space-x-3">
-                {[
-                  "photo-1534528741775-53994a69daeb",
-                  "photo-1500648767791-00dcc994a43e",
-                  "photo-1531123897727-8f129e1688ce",
-                ].map((photo) => (
-                  <div
-                    key={photo}
-                    className="relative h-10 w-10 overflow-hidden rounded-full border-[3px] border-[#F4EDE1]"
-                  >
-                    <Image
-                      src={`https://images.unsplash.com/${photo}?auto=format&fit=crop&w=100&q=80`}
-                      alt={t("Community portrait")}
-                      fill
-                      sizes="40px"
-                      className="object-cover"
-                    />
-                  </div>
-                ))}
-              </div>
-              <p className="max-w-[230px] text-xs leading-relaxed text-[#766B6B]">
-                {t("A vision rooted in people, participation and shared progress.")}
-              </p>
-            </div>
+
           </motion.div>
 
           <motion.div
@@ -409,40 +301,8 @@ export default function ProgrammesPage() {
             transition={{ duration: reducedMotion ? 0 : 1, delay: 0.15 }}
             className="relative mx-auto w-full max-w-[550px] px-2 pb-8 sm:px-5"
           >
-            <div className="absolute -left-4 top-10 h-28 w-28 rounded-full bg-[#D7B77E]/20 blur-2xl" />
+            <div className="absolute -left-4 top-6 h-28 w-28 rounded-full bg-[#D7B77E]/20 blur-2xl" />
             <PhotoSlider slides={heroSlides} />
-
-            <motion.div
-              animate={
-                reducedMotion
-                  ? {}
-                  : { y: [0, -10, 0], rotate: [0, 2, 0] }
-              }
-              transition={{
-                duration: 6,
-                repeat: Infinity,
-                ease: "easeInOut",
-              }}
-              className="absolute -left-2 top-[15%] z-20 hidden rounded-[20px] border border-white/70 bg-[#FBF7F0]/95 p-4 shadow-xl shadow-[#492C40]/10 sm:block"
-            >
-              <div className="flex items-center gap-3">
-                <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#E9DCC9] text-[#80533D]">
-                  <HandHeart size={22} />
-                </div>
-                <div>
-                  <p className="font-[var(--font-heading,Georgia,serif)] text-lg text-[#492C40]">
-                    {t("People First")}
-                  </p>
-                  <p className="text-[10px] uppercase tracking-wider text-[#8C7C72]">
-                    {t("Our guiding approach")}
-                  </p>
-                </div>
-              </div>
-            </motion.div>
-
-            <div className="absolute -bottom-1 right-2 z-20 rounded-full border border-[#DCCCB5] bg-[#F7F2E9] px-4 py-2 text-[10px] font-semibold uppercase tracking-[1.5px] text-[#806044] shadow-md">
-              {t("Illustrative imagery")}
-            </div>
           </motion.div>
         </div>
       </section>
@@ -456,7 +316,6 @@ export default function ProgrammesPage() {
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.7 }}
           >
-            <Eyebrow>Our Approach</Eyebrow>
             <h2 className="mt-5 max-w-[600px] font-[var(--font-heading,Georgia,serif)] text-[clamp(2.2rem,4.2vw,3.7rem)] font-semibold leading-[1.15] text-[#402039]">
               {t("Social development begins with")}{" "}
               <span className="italic text-[#A77B43]">
@@ -495,17 +354,12 @@ export default function ProgrammesPage() {
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <Eyebrow>Our Areas of Interest</Eyebrow>
             <h2 className="mt-5 font-[var(--font-heading,Georgia,serif)] text-[clamp(2.3rem,4vw,3.7rem)] font-semibold leading-[1.13] text-[#402039]">
               {t("Every community has a story worth supporting.")}
             </h2>
             <p className="mt-6 max-w-[420px] text-sm leading-[2] text-[#76696A]">
               {t("Our proposed work spans different aspects of social well-being. Explore the themes that shape our approach.")}
             </p>
-            <div className="mt-8 flex items-center gap-3 text-xs font-bold uppercase tracking-[1.5px] text-[#80533D]">
-              <Sparkles size={17} />
-              {t("A shared vision for progress")}
-            </div>
           </motion.div>
 
           <motion.div
@@ -516,9 +370,9 @@ export default function ProgrammesPage() {
             className="px-1 pb-8 sm:px-2"
           >
             <PhotoSlider slides={gallerySlides} variant="gallery" />
-            <p className="mt-9 text-center text-[10px] uppercase tracking-[1.5px] text-[#8A7970]">
+            {/* <p className="mt-9 text-center text-[10px] uppercase tracking-[1.5px] text-[#8A7970]">
               {t("Illustrative imagery · Swipe or use the arrows to explore")}
-            </p>
+            </p> */}
           </motion.div>
         </div>
       </section>
@@ -536,7 +390,6 @@ export default function ProgrammesPage() {
             transition={{ duration: 0.7 }}
             className="mx-auto mb-14 max-w-[740px] text-center"
           >
-            <Eyebrow>Our Focus Areas</Eyebrow>
             <h2 className="mt-5 font-[var(--font-heading,Georgia,serif)] text-[clamp(2.2rem,4.2vw,3.7rem)] font-semibold leading-[1.15] text-[#402039]">
               {t("Areas Where We Aim to")}{" "}
               <span className="italic text-[#A77B43]">
@@ -653,7 +506,6 @@ export default function ProgrammesPage() {
             viewport={{ once: true }}
             className="mb-14 text-center"
           >
-            <Eyebrow>Our Principles</Eyebrow>
             <h2 className="mt-5 font-[var(--font-heading,Georgia,serif)] text-[clamp(2.2rem,4.2vw,3.5rem)] font-semibold leading-tight text-[#402039]">
               {t("How We Aim to Serve Communities")}
             </h2>
@@ -669,39 +521,18 @@ export default function ProgrammesPage() {
             >
               <div className="relative aspect-[4/4.5] overflow-hidden rounded-[48%_52%_8%_8%/38%_38%_12%_12%]">
                 <Image
-                  src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=85"
+                  src="/images/homepage/programees/w4.jpg"
                   alt={t("People discussing ideas and working together")}
                   fill
                   sizes="(max-width: 1024px) 100vw, 45vw"
                   className="object-cover"
                 />
               </div>
-
-              <motion.div
-                animate={
-                  reducedMotion ? {} : { y: [0, -9, 0], rotate: [0, 2, 0] }
-                }
-                transition={{
-                  duration: 5,
-                  repeat: Infinity,
-                  ease: "easeInOut",
-                }}
-                className="absolute -bottom-1 -right-1 max-w-[230px] rounded-[4px_25px_4px_4px] border border-[#E8DDCE] bg-[#F7F2E9] p-5 shadow-xl"
-              >
-                <HandHeart className="mb-3 text-[#946B42]" size={25} />
-                <p className="font-[var(--font-heading,Georgia,serif)] text-xl text-[#492C40]">
-                  {t("Purposeful action")}
-                </p>
-                <p className="mt-1 text-xs leading-relaxed text-[#82746F]">
-                  {t("Guided by care, accountability and respect.")}
-                </p>
-              </motion.div>
             </motion.div>
 
             <div className="space-y-0">
               {[
                 {
-                  number: "01",
                   title: "Clear Objectives",
                   description:
                     "Define meaningful objectives and establish clear responsibilities for proposed activities.",
@@ -736,9 +567,9 @@ export default function ProgrammesPage() {
                   }}
                   className="group flex gap-5 border-b border-[#E9DFD2] py-7 first:pt-0 last:border-0"
                 >
-                  <span className="pt-1 font-[var(--font-heading,Georgia,serif)] text-2xl italic text-[#B48A54] transition-colors group-hover:text-[#492C40]">
+                  {/* <span className="pt-1 font-[var(--font-heading,Georgia,serif)] text-2xl italic text-[#B48A54] transition-colors group-hover:text-[#492C40]">
                     {item.number}
-                  </span>
+                  </span> */}
                   <div>
                     <h3 className="font-[var(--font-heading,Georgia,serif)] text-2xl font-semibold text-[#492C40]">
                       {t(item.title)}
@@ -758,7 +589,6 @@ export default function ProgrammesPage() {
       <section className="bg-[#EDE3D5] py-20 sm:py-24">
         <div className="mx-auto w-[min(calc(100%-40px),1150px)] md:w-[min(calc(100%-64px),1150px)]">
           <div className="mx-auto mb-14 max-w-[700px] text-center">
-            <Eyebrow>What Guides Us</Eyebrow>
             <h2 className="mt-5 font-[var(--font-heading,Georgia,serif)] text-[clamp(2.2rem,4vw,3.5rem)] font-semibold leading-tight text-[#402039]">
               {t("The Values Behind Our Vision")}
             </h2>
@@ -778,9 +608,9 @@ export default function ProgrammesPage() {
                   whileHover={reducedMotion ? {} : { y: -8 }}
                   className="group relative overflow-hidden border border-[#E2D4C2] bg-[#F9F5EE] p-8 transition-shadow duration-300 hover:shadow-xl hover:shadow-[#492C40]/10 sm:p-9"
                 >
-                  <span className="absolute -right-4 -top-8 font-[var(--font-heading,Georgia,serif)] text-[110px] leading-none text-[#EDE3D5] transition-colors group-hover:text-[#E6D8C6]">
+                  {/* <span className="absolute -right-4 -top-8 font-[var(--font-heading,Georgia,serif)] text-[110px] leading-none text-[#EDE3D5] transition-colors group-hover:text-[#E6D8C6]">
                     {item.number}
-                  </span>
+                  </span> */}
 
                   <div className="relative z-10">
                     <div className="mb-7 flex h-14 w-14 items-center justify-center rounded-full bg-[#EDE3D5] text-[#80533D] transition-all duration-300 group-hover:rotate-[-8deg] group-hover:bg-[#492C40] group-hover:text-white">
@@ -818,7 +648,6 @@ export default function ProgrammesPage() {
             transition={{ duration: 0.7 }}
             className="max-w-[700px]"
           >
-            <Eyebrow light>Connect With Us</Eyebrow>
             <h2 className="mt-5 font-[var(--font-heading,Georgia,serif)] text-[clamp(2.3rem,4.2vw,3.8rem)] font-semibold leading-[1.13] text-white">
               {t("Interested in Supporting Our")}{" "}
               <span className="italic text-[#D9B77D]">{t("Purpose?")}</span>
