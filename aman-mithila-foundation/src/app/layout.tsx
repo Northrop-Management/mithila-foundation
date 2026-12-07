@@ -24,6 +24,9 @@ const bodyFont = DM_Sans({
 
 export const metadata: Metadata = {
   metadataBase: SITE_URL,
+  icons: {
+    icon: "/images/faviconicon.png",
+  },
   title: {
     default: ORGANIZATION_NAME,
     template: "%s | Aman Mithila Seva Foundation",

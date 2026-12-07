@@ -79,22 +79,18 @@ const partnershipTypes = [
 
 const heroSlides = [
   {
-    image:
-      "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1500&q=85",
-    alt: "People working together on a collaborative project",
+    image:"/images/p1.webp",    alt: "People working together on a collaborative project",
     eyebrow: "Shared purpose, collective action",
     title: "Better Together",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1500&q=85",
+    image:"/images/p2.webp",
     alt: "Team members sharing ideas around a table",
     eyebrow: "Ideas become possibilities",
     title: "Ideas in Action",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1500&q=85",
+    image:"/images/v3.webp",
     alt: "People collaborating in a community initiative",
     eyebrow: "Working towards stronger communities",
     title: "Together We Grow",
@@ -103,15 +99,15 @@ const heroSlides = [
 
 const collaborationImages = [
   {
-    src: "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=85",
+    src: "/images/p3.webp",
     alt: "People planning a collaborative initiative",
   },
   {
-    src: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85",
+    src: "/images/v1.webp",
     alt: "Colleagues discussing ideas",
   },
   {
-    src: "https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1000&q=85",
+    src: "/images/v5.webp",
     alt: "People working together",
   },
 ];
@@ -293,7 +289,6 @@ export default function PartnershipPage() {
         <div className="relative mx-auto grid min-h-[690px] max-w-[1400px] grid-cols-2 items-center gap-14 px-8 py-24 lg:px-16 max-md:grid-cols-1 max-md:gap-12 max-md:py-16">
 
           <Reveal className="relative z-10 max-w-[610px]">
-            <SectionLabel>Partnerships & Collaboration</SectionLabel>
 
             <h1 className="mt-7 font-[var(--font-heading)] text-[clamp(44px,6vw,78px)] font-medium leading-[1.04] tracking-[-2px] text-[#351D32]">
               Creating
@@ -451,32 +446,7 @@ export default function PartnershipPage() {
                 </div>
               </motion.div>
 
-              {/* Slider controls */}
-              <div className="absolute -bottom-16 right-5 z-20 flex items-center gap-3">
-                <span className="mr-2 text-xs font-medium tabular-nums text-[#806D62]">
-                  0{activeSlide + 1}
-                  <span className="mx-2 text-[#B7A99A]">/</span>
-                  0{heroSlides.length}
-                </span>
 
-                <button
-                  type="button"
-                  onClick={previousSlide}
-                  aria-label="Previous image"
-                  className="flex h-11 w-11 items-center justify-center rounded-full border border-[#CFC0AD] text-[#351D32] transition-all hover:bg-[#351D32] hover:text-white"
-                >
-                  <ArrowLeft size={17} />
-                </button>
-
-                <button
-                  type="button"
-                  onClick={nextSlide}
-                  aria-label="Next image"
-                  className="flex h-11 w-11 items-center justify-center rounded-full bg-[#351D32] text-white transition-all hover:bg-[#6B3C5E]"
-                >
-                  <ArrowRight size={17} />
-                </button>
-              </div>
 
               <div className="absolute -right-4 top-1/2 z-20 flex -translate-y-1/2 flex-col gap-2">
                 {heroSlides.map((item, index) => (
@@ -503,7 +473,6 @@ export default function PartnershipPage() {
       <section className="relative bg-[#FCF8F1] px-6 py-28 lg:px-12">
         <div className="mx-auto max-w-[1250px]">
           <Reveal className="mx-auto mb-16 max-w-[720px] text-center">
-            <SectionLabel>Potential Collaboration Areas</SectionLabel>
             <h2 className="mt-5 font-[var(--font-heading)] text-[clamp(36px,4.5vw,58px)] font-medium leading-tight text-[#351D32]">
               Different strengths.
               <span className="block italic text-[#8A5148]">
@@ -551,9 +520,7 @@ export default function PartnershipPage() {
                     >
                       <Icon size={25} strokeWidth={1.6} />
                     </motion.div>
-                    <span className="font-[var(--font-heading)] text-2xl text-[#C8B59C]">
-                      {item.number}
-                    </span>
+              
                   </div>
 
                   <div className="relative z-10 mt-8">
@@ -630,8 +597,7 @@ export default function PartnershipPage() {
                 className="absolute -bottom-1 right-0 h-[205px] w-[185px] overflow-hidden rounded-[42%_58%_56%_44%/52%_43%_57%_48%] border-[7px] border-[#F0E9DE] shadow-xl max-sm:h-[155px] max-sm:w-[145px]"
               >
                 <Image
-                  src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=600&q=85"
-                  alt="A group of people connecting"
+                  src="/images/v4.webp"                  alt="A group of people connecting"
                   fill
                   sizes="185px"
                   className="object-cover"
@@ -662,8 +628,6 @@ export default function PartnershipPage() {
           </Reveal>
 
           <Reveal delay={0.15}>
-            <SectionLabel>Our Approach</SectionLabel>
-
             <h2 className="mt-6 font-[var(--font-heading)] text-[clamp(38px,4.5vw,58px)] font-medium leading-[1.12] text-[#351D32]">
               Collaboration built on
               <span className="block italic text-[#8A5148]">
@@ -717,8 +681,6 @@ export default function PartnershipPage() {
         <div className="mx-auto grid max-w-[1200px] grid-cols-[0.85fr_1.15fr] items-start gap-16 max-lg:grid-cols-1">
 
           <Reveal>
-            <SectionLabel>{t("Partnership Enquiry")}</SectionLabel>
-
             <h2 className="mt-6 font-[var(--font-heading)] text-[clamp(38px,4.5vw,58px)] font-medium leading-[1.12] text-[#351D32]">
               {t("Let's explore a")}
               <span className="block italic text-[#8A5148]">
@@ -913,8 +875,6 @@ export default function PartnershipPage() {
         </OrganicFloat>
 
         <Reveal className="relative mx-auto max-w-[750px]">
-          <SectionLabel>Take the Next Step</SectionLabel>
-
           <h2 className="mt-6 font-[var(--font-heading)] text-[clamp(38px,5vw,62px)] font-medium leading-tight">
             Meaningful change
             <span className="block italic text-[#D9B77B]">

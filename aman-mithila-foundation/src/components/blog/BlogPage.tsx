@@ -51,15 +51,16 @@ export default function BlogPage() {
   }, [activeCategory, searchQuery, regularPosts, t]);
 
   return (
-    <main className='blog-page [background:var(--color-ivory,_#faf7f0)]'>
-      <section className='blog-hero [position:relative] [overflow:hidden] [padding:115px_0_105px] [color:#fff] [background:radial-gradient(_circle_at_85%_20%,_rgba(190,_151,_87,_0.2),_transparent_32%_),_linear-gradient(120deg,_#351426,_#51213a)] [&::after]:[content:""] [&::after]:[position:absolute] [&::after]:[right:-100px] [&::after]:[bottom:-220px] [&::after]:[width:500px] [&::after]:[height:500px] [&::after]:[border:1px_solid_rgba(255,_255,_255,_0.12)] [&::after]:[border-radius:50%] [&::after]:[box-shadow:0_0_0_35px_rgba(255,_255,_255,_0.025),_0_0_0_70px_rgba(255,_255,_255,_0.025)] [&::after]:[pointer-events:none] [&_h1]:[margin:18px_0] [&_h1]:[color:#fff] [&_h1]:[font-family:Georgia,_"Times New Roman",_serif] [&_h1]:[font-size:clamp(3rem,_7vw,_5.5rem)] [&_h1]:[font-weight:500] [&_h1]:[line-height:1.05] [&_h1_span]:[color:#d7b778] [&_p]:[max-width:650px] [&_p]:[color:rgba(255,_255,_255,_0.78)] [&_p]:[font-size:1.08rem] [&_p]:[line-height:1.9] max-[760px]:[padding:85px_0_75px]'>
-        <div className='container blog-hero-inner [width:min(_calc(100%_-_48px),_var(--container-width)_)] [margin-inline:auto] max-[768px]:[width:min(calc(100%_-_32px),_var(--container-width))] [.volunteer-bottom-note_&]:[display:flex] [.volunteer-bottom-note_&]:[align-items:center] [.volunteer-bottom-note_&]:[justify-content:space-between] [.volunteer-bottom-note_&]:[gap:20px] max-[720px]:[.volunteer-bottom-note_&]:[align-items:flex-start] max-[720px]:[.volunteer-bottom-note_&]:[flex-direction:column] [position:relative] [z-index:1] [max-width:900px]'>
+    <div className='blog-page [background:var(--color-ivory,_#faf7f0)]'>
+      <section className='blog-hero [position:relative] [overflow:hidden] [padding:88px_0] [color:#fff] [background:radial-gradient(_circle_at_85%_20%,_rgba(190,_151,_87,_0.2),_transparent_32%_),_linear-gradient(120deg,_#351426,_#51213a)] [&::after]:[content:""] [&::after]:[position:absolute] [&::after]:[right:-100px] [&::after]:[bottom:-220px] [&::after]:[width:500px] [&::after]:[height:500px] [&::after]:[border:1px_solid_rgba(255,_255,_255,_0.12)] [&::after]:[border-radius:50%] [&::after]:[box-shadow:0_0_0_35px_rgba(255,_255,_255,_0.025),_0_0_0_70px_rgba(255,_255,_255,_0.025)] [&::after]:[pointer-events:none] [&_h1]:[margin:20px_0] [&_h1]:[color:#fff] [&_h1]:[font-family:Georgia,_"Times New Roman",_serif] [&_h1]:[font-size:clamp(3rem,_6vw,_5rem)] [&_h1]:[font-weight:500] [&_h1]:[line-height:1.05] [&_h1_span]:[color:#d7b778] [&_p]:[max-width:650px] [&_p]:[color:rgba(255,_255,_255,_0.82)] [&_p]:[font-size:1.05rem] [&_p]:[line-height:1.85] max-[760px]:[padding:65px_0]'>
+        <div className='container blog-hero-inner [width:min(_calc(100%_-_48px),_var(--container-width)_)] [margin-inline:auto] max-[768px]:[width:min(calc(100%_-_32px),_var(--container-width))] [position:relative] [z-index:1] [display:grid] [grid-template-columns:1.05fr_0.95fr] [align-items:center] [gap:clamp(32px,_6vw,_80px)] max-[760px]:[grid-template-columns:1fr]'>
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
           >
-            <span className='section-label blog-hero-label [display:inline-flex] [align-items:center] [gap:10px] [color:var(--primary)] [font-size:12px] [font-weight:700] [letter-spacing:2px] [text-transform:uppercase] [&::before]:[content:""] [&::before]:[width:28px] [&::before]:[height:2px] [&::before]:[background:var(--accent)] [.beneficiaries-visual_&]:[color:#e1bd7d] [.programmes-cta_&]:[color:#e1bd7d] [.gallery-heritage-banner_&]:[color:#e1bd7d] [.blog-subscribe-inner_&]:[color:#d7b778] [.blog-sidebar-card_&]:[color:#a67c3f] [color:#e3c58e]'>
+            <span className='blog-hero-label [display:inline-flex] [align-items:center] [gap:9px] [border:1px_solid_rgba(255,_255,_255,_0.24)] [border-radius:999px] [background:rgba(255,_255,_255,_0.1)] [padding:8px_13px] [color:#fff0c9] [font-size:0.72rem] [font-weight:700] [letter-spacing:0.14em] [text-transform:uppercase]'>
+              <BookOpen size={15} />
               {t("Stories, Ideas & Perspectives")}
             </span>
 
@@ -82,19 +83,37 @@ export default function BlogPage() {
               </span>
             </div>
           </motion.div>
+
+          <div className='blog-hero-visual [position:relative] [min-height:400px] [overflow:hidden] [border:1px_solid_rgba(255,_255,_255,_0.18)] [border-radius:18px] [box-shadow:0_24px_65px_rgba(17,_8,_18,_0.3)] max-[760px]:[min-height:300px] max-[480px]:[min-height:250px]'>
+            <Image
+              src="/images/homepage/herosection/HeroSection3.jpg"
+              alt={t("Community members gathered outdoors for a discussion")}
+              fill
+              priority
+              sizes="(max-width: 760px) 100vw, 45vw"
+              className="[object-fit:cover]"
+            />
+            <div
+              aria-hidden="true"
+              className='[position:absolute] [inset:0] [background:linear-gradient(_to_top,_rgba(35,_15,_31,_0.82),_transparent_58%_)]'
+            />
+            <div className='[position:absolute] [right:20px] [bottom:20px] [left:20px] [&_span]:[display:block] [&_span]:[color:#f3d9a5] [&_span]:[font-size:0.72rem] [&_span]:[font-weight:700] [&_span]:[letter-spacing:0.14em] [&_span]:[text-transform:uppercase] [&_strong]:[display:block] [&_strong]:[margin-top:5px] [&_strong]:[color:#fff] [&_strong]:[font-family:Georgia,_serif] [&_strong]:[font-size:1.45rem]'>
+              <span>{t("Community perspectives")}</span>
+              <strong>{t("Ideas for a stronger tomorrow")}</strong>
+            </div>
+          </div>
         </div>
       </section>
 
       <section className='section blog-content-section [padding-block:100px] max-[768px]:[padding-block:65px] [padding-top:85px] [padding-bottom:95px] max-[760px]:[padding-top:55px] max-[760px]:[padding-bottom:65px]'>
         <div className='container [width:min(_calc(100%_-_48px),_var(--container-width)_)] [margin-inline:auto] max-[768px]:[width:min(calc(100%_-_32px),_var(--container-width))] [.volunteer-bottom-note_&]:[display:flex] [.volunteer-bottom-note_&]:[align-items:center] [.volunteer-bottom-note_&]:[justify-content:space-between] [.volunteer-bottom-note_&]:[gap:20px] max-[720px]:[.volunteer-bottom-note_&]:[align-items:flex-start] max-[720px]:[.volunteer-bottom-note_&]:[flex-direction:column]'>
           {featuredPost && (
-            <div className='blog-featured [display:grid] [grid-template-columns:1.1fr_0.9fr] [overflow:hidden] [margin-bottom:100px] [background:#fff] [border:1px_solid_#eee6d9] [border-radius:14px] [box-shadow:0_14px_45px_rgba(48,_27,_35,_0.06)] max-[760px]:[grid-template-columns:1fr] max-[760px]:[margin-bottom:65px]'>
+            <div className='blog-featured [display:grid] [grid-template-columns:1.1fr_0.9fr] [overflow:hidden] [margin-bottom:76px] [background:#fff] [border:1px_solid_#eee6d9] [border-radius:16px] [box-shadow:0_18px_50px_rgba(48,_27,_35,_0.08)] max-[760px]:[grid-template-columns:1fr] max-[760px]:[margin-bottom:58px]'>
               <div className='blog-featured-image [position:relative] [min-height:420px] [&_img]:[object-fit:cover] [&_img]:[transition:transform_0.6s_ease] [.blog-featured:hover_&_img]:[transform:scale(1.04)] max-[760px]:[min-height:280px]'>
                 <Image
                   src={featuredPost.image}
                   alt={t(featuredPost.title)}
                   fill
-                  priority
                   sizes="(max-width: 900px) 100vw, 50vw"
                 />
                 <span className='blog-featured-tag [position:absolute] [top:22px] [left:22px] [z-index:1] [padding:9px_15px] [color:#fff] [background:#51213a] [border-radius:30px] [font-size:0.78rem] [letter-spacing:0.04em]'>
@@ -261,6 +280,6 @@ export default function BlogPage() {
           </Link>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

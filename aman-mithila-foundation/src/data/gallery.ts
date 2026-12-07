@@ -27,108 +27,96 @@ export const galleryImages: GalleryImage[] = [
     id: 1,
     title: "Community Connections",
     category: "Community",
-    image:
-      "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8",
+    image: "/images/s2.webp",
     description:
-      "An illustrative photograph representing community participation and collaboration.",
+      "Community members gathered for an outdoor discussion.",
   },
   {
     id: 2,
     title: "Learning Together",
     category: "Education",
-    image:
-      "https://images.unsplash.com/photo-1509062522246-3755977927d7",
+    image: "/images/a1.webp",
     description:
-      "An illustrative photograph representing learning and educational opportunity.",
+      "A teacher supporting children as they learn together.",
   },
   {
     id: 3,
     title: "Health and Well-being",
     category: "Healthcare",
-    image:
-      "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d",
+    image: "/images/h1.webp",
     description:
-      "An illustrative photograph representing healthcare awareness and well-being.",
+      "A community healthcare setting.",
   },
   {
     id: 4,
     title: "A Culture of Togetherness",
     category: "Community",
-    image:
-      "https://images.unsplash.com/photo-1511632765486-a01980e01a18",
+    image: "/images/c1.webp",
     description:
-      "An illustrative photograph representing human connection and community.",
+      "Children gathered together outdoors.",
   },
   {
     id: 5,
     title: "Knowledge for Tomorrow",
     category: "Education",
-    image:
-      "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45",
+    image: "/images/e1.webp",
     description:
-      "An illustrative photograph representing education and learning.",
+      "Children working together on a learning activity.",
   },
   {
     id: 6,
     title: "Care and Compassion",
     category: "Healthcare",
-    image:
-      "https://images.unsplash.com/photo-1559757175-0eb30cd8c063",
+    image: "/images/h2.webp",
     description:
-      "An illustrative photograph representing care and health awareness.",
+      "A busy hospital ward providing patient care.",
   },
   {
     id: 7,
     title: "Mithila-Inspired Art",
     category: "Mithila Heritage",
-    image:
-      "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5",
+    image: "/images/homepage/mithilla/1.jpg",
     description:
-      "A temporary illustrative art image. Replace with an approved Mithila art photograph.",
+      "Traditional Mithila artwork featuring figures and birds.",
   },
   {
     id: 8,
     title: "Traditions and Creativity",
     category: "Mithila Heritage",
-    image:
-      "https://images.unsplash.com/photo-1577083552431-6e5fd01aa342",
+    image: "/images/homepage/mithilla/2.1.jpg",
     description:
-      "A temporary illustrative art image. Replace with authentic Mithila cultural imagery.",
+      "Colorful traditional Mithila artwork.",
   },
   {
     id: 9,
     title: "People and Possibilities",
     category: "Community",
-    image:
-      "https://images.unsplash.com/photo-1529156069898-49953e39b3ac",
+    image: "/images/s1.webp",
     description:
-      "An illustrative photograph representing people coming together.",
+      "Community members meeting together outdoors.",
   },
   {
     id: 10,
     title: "A World of Learning",
     category: "Education",
-    image:
-      "https://images.unsplash.com/photo-1503676260728-1c00da094a0b",
+    image: "/images/e2.webp",
     description:
-      "An illustrative photograph representing children's learning.",
+      "A teacher leading an outdoor class for children.",
   },
   {
     id: 11,
     title: "Artistic Expression",
     category: "Mithila Heritage",
-    image:
-      "https://images.unsplash.com/photo-1513364776144-60967b0f800f",
+    image: "/images/homepage/mithilla/3.jpg",
     description:
-      "A temporary illustrative art image. Replace with authentic Mithila artwork.",
+      "Traditional Mithila artwork depicting scenes from everyday life.",
   },
   {
     id: 12,
     title: "Building Connections",
     category: "Community",
-    image:
-      "https://images.unsplash.com/photo-1527529482837-4698179dc6ce",
+    image: "/images/v1.webp",
     description:
-      "An illustrative photograph representing community connection.",
+      "A community outreach visit taking place outdoors.",
   },
 ];

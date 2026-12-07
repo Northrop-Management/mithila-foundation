@@ -23,25 +23,21 @@ const traditions = [
     title: "Madhubani Painting",
     description:
       "A celebrated visual art tradition associated with the Mithila region, known for its intricate lines, expressive figures and decorative compositions.",
-    image:
-      "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5",
-  },
+    image: "/images/m3.webp" },
   {
     icon: Flower2,
     title: "Nature-Inspired Motifs",
     description:
       "Flowers, plants, animals and natural forms are recurring inspirations in traditional Mithila artistic expression.",
-    image:
-      "https://images.unsplash.com/photo-1577083552431-6e5fd01aa342",
+    image: "/images/m4.webp",
   },
   {
     icon: BookOpen,
     title: "Stories and Traditions",
     description:
       "Regional stories, customs, celebrations and shared knowledge contribute to the cultural identity of Mithila.",
-    image:
-      "https://images.unsplash.com/photo-1513364776144-60967b0f800f",
-  },
+    image: "/images/m5.webp",
+   },
 ];
 
 const values = [
@@ -81,9 +77,6 @@ export default function HeritagePage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
           >
-            <span className='section-label heritage-label [display:inline-flex] [align-items:center] [gap:10px] [color:var(--primary)] [font-size:12px] [font-weight:700] [letter-spacing:2px] [text-transform:uppercase] [&::before]:[content:""] [&::before]:[width:28px] [&::before]:[height:2px] [&::before]:[background:var(--accent)] [.beneficiaries-visual_&]:[color:#e1bd7d] [.programmes-cta_&]:[color:#e1bd7d] [.gallery-heritage-banner_&]:[color:#e1bd7d] [.blog-subscribe-inner_&]:[color:#d7b778] [.blog-sidebar-card_&]:[color:#a67c3f] [color:#a77b38]'>
-              {t("Our Cultural Roots")}
-            </span>
 
             <h1>
               {t("The Living Heritage")}
@@ -107,7 +100,7 @@ export default function HeritagePage() {
           >
             <div className='heritage-art-frame [height:420px] [position:relative] [overflow:hidden] [&_img]:[object-fit:cover] max-[768px]:[height:340px]'>
               <Image
-                src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342"
+                src="/images/m1.jpg"
                 alt={t("Decorative artwork representing artistic expression")}
                 fill
                 priority
@@ -129,7 +122,7 @@ export default function HeritagePage() {
         <div className='container heritage-story-grid [width:min(_calc(100%_-_48px),_var(--container-width)_)] [margin-inline:auto] max-[768px]:[width:min(calc(100%_-_32px),_var(--container-width))] [.volunteer-bottom-note_&]:[display:flex] [.volunteer-bottom-note_&]:[align-items:center] [.volunteer-bottom-note_&]:[justify-content:space-between] [.volunteer-bottom-note_&]:[gap:20px] max-[720px]:[.volunteer-bottom-note_&]:[align-items:flex-start] max-[720px]:[.volunteer-bottom-note_&]:[flex-direction:column] [display:grid] [grid-template-columns:0.9fr_1.1fr] [gap:75px] [align-items:center] max-[1000px]:[gap:35px] max-[768px]:[grid-template-columns:1fr]'>
           <div className='heritage-story-image [position:relative] [height:490px] [border-radius:5px_70px_5px_5px] [overflow:hidden] [&_img]:[object-fit:cover] max-[768px]:[height:350px]'>
             <Image
-              src="https://images.unsplash.com/photo-1513364776144-60967b0f800f"
+              src="/images/m2.webp"
               alt={t("Artistic creative work")}
               fill
               sizes="(max-width: 768px) 100vw, 50vw"
@@ -141,7 +134,6 @@ export default function HeritagePage() {
           </div>
 
           <div className='heritage-story-content [&_h2]:[margin:15px_0_23px] [&_>_p]:[color:#756970] [&_>_p]:[line-height:1.9] [&_>_p]:[margin-bottom:16px]'>
-            <span className='section-label [display:inline-flex] [align-items:center] [gap:10px] [color:var(--primary)] [font-size:12px] [font-weight:700] [letter-spacing:2px] [text-transform:uppercase] [&::before]:[content:""] [&::before]:[width:28px] [&::before]:[height:2px] [&::before]:[background:var(--accent)] [.beneficiaries-visual_&]:[color:#e1bd7d] [.programmes-cta_&]:[color:#e1bd7d] [.gallery-heritage-banner_&]:[color:#e1bd7d] [.blog-subscribe-inner_&]:[color:#d7b778] [.blog-sidebar-card_&]:[color:#a67c3f]'>{t("A Cultural Legacy")}</span>
             <h2 className='heading-lg [font-family:var(--font-heading)] [font-size:clamp(34px,_4vw,_54px)] [font-weight:600] [line-height:1.15] [.section-heading-centered_&]:[margin:14px_0] [.other-programmes-heading_&]:[margin-top:12px]'>
               {t("A Heritage of Art, Stories and Shared Traditions")}
             </h2>
@@ -168,7 +160,6 @@ export default function HeritagePage() {
       <section className='section heritage-traditions [padding-block:100px] max-[768px]:[padding-block:65px] [background:#faf7f2]'>
         <div className='container [width:min(_calc(100%_-_48px),_var(--container-width)_)] [margin-inline:auto] max-[768px]:[width:min(calc(100%_-_32px),_var(--container-width))] [.volunteer-bottom-note_&]:[display:flex] [.volunteer-bottom-note_&]:[align-items:center] [.volunteer-bottom-note_&]:[justify-content:space-between] [.volunteer-bottom-note_&]:[gap:20px] max-[720px]:[.volunteer-bottom-note_&]:[align-items:flex-start] max-[720px]:[.volunteer-bottom-note_&]:[flex-direction:column]'>
           <div className='section-heading-centered [text-align:center] [max-width:720px] [margin:0_auto_50px] [&_>_p]:[line-height:1.8]'>
-            <span className='section-label [display:inline-flex] [align-items:center] [gap:10px] [color:var(--primary)] [font-size:12px] [font-weight:700] [letter-spacing:2px] [text-transform:uppercase] [&::before]:[content:""] [&::before]:[width:28px] [&::before]:[height:2px] [&::before]:[background:var(--accent)] [.beneficiaries-visual_&]:[color:#e1bd7d] [.programmes-cta_&]:[color:#e1bd7d] [.gallery-heritage-banner_&]:[color:#e1bd7d] [.blog-subscribe-inner_&]:[color:#d7b778] [.blog-sidebar-card_&]:[color:#a67c3f]'>{t("Cultural Expressions")}</span>
             <h2 className='heading-lg [font-family:var(--font-heading)] [font-size:clamp(34px,_4vw,_54px)] [font-weight:600] [line-height:1.15] [.section-heading-centered_&]:[margin:14px_0] [.other-programmes-heading_&]:[margin-top:12px]'>
               {t("Celebrating the Traditions of Mithila")}
             </h2>
@@ -220,7 +211,6 @@ export default function HeritagePage() {
       <section className='section heritage-values [padding-block:100px] max-[768px]:[padding-block:65px] [background:#fff]'>
         <div className='container [width:min(_calc(100%_-_48px),_var(--container-width)_)] [margin-inline:auto] max-[768px]:[width:min(calc(100%_-_32px),_var(--container-width))] [.volunteer-bottom-note_&]:[display:flex] [.volunteer-bottom-note_&]:[align-items:center] [.volunteer-bottom-note_&]:[justify-content:space-between] [.volunteer-bottom-note_&]:[gap:20px] max-[720px]:[.volunteer-bottom-note_&]:[align-items:flex-start] max-[720px]:[.volunteer-bottom-note_&]:[flex-direction:column]'>
           <div className='section-heading-centered [text-align:center] [max-width:720px] [margin:0_auto_50px] [&_>_p]:[line-height:1.8]'>
-            <span className='section-label [display:inline-flex] [align-items:center] [gap:10px] [color:var(--primary)] [font-size:12px] [font-weight:700] [letter-spacing:2px] [text-transform:uppercase] [&::before]:[content:""] [&::before]:[width:28px] [&::before]:[height:2px] [&::before]:[background:var(--accent)] [.beneficiaries-visual_&]:[color:#e1bd7d] [.programmes-cta_&]:[color:#e1bd7d] [.gallery-heritage-banner_&]:[color:#e1bd7d] [.blog-subscribe-inner_&]:[color:#d7b778] [.blog-sidebar-card_&]:[color:#a67c3f]'>{t("What Heritage Means to Us")}</span>
             <h2 className='heading-lg [font-family:var(--font-heading)] [font-size:clamp(34px,_4vw,_54px)] [font-weight:600] [line-height:1.15] [.section-heading-centered_&]:[margin:14px_0] [.other-programmes-heading_&]:[margin-top:12px]'>
               {t("Keeping Cultural Identity Meaningful")}
             </h2>
@@ -266,7 +256,6 @@ export default function HeritagePage() {
       <section className='heritage-cta [background:#f3e9dc] [padding:70px_0] [&_h2]:[color:#492c40] [&_h2]:[font-family:Georgia,_serif] [&_h2]:[font-size:clamp(2rem,_3.5vw,_3rem)] [&_h2]:[margin:12px_0] [&_p]:[color:#756970] [&_p]:[line-height:1.8] [&_p]:[max-width:650px]'>
         <div className='container heritage-cta-inner [width:min(_calc(100%_-_48px),_var(--container-width)_)] [margin-inline:auto] max-[768px]:[width:min(calc(100%_-_32px),_var(--container-width))] [.volunteer-bottom-note_&]:[display:flex] [.volunteer-bottom-note_&]:[align-items:center] [.volunteer-bottom-note_&]:[justify-content:space-between] [.volunteer-bottom-note_&]:[gap:20px] max-[720px]:[.volunteer-bottom-note_&]:[align-items:flex-start] max-[720px]:[.volunteer-bottom-note_&]:[flex-direction:column] [display:flex] [align-items:center] [justify-content:space-between] [gap:35px] max-[768px]:[flex-direction:column] max-[768px]:[align-items:flex-start]'>
           <div>
-            <span className='section-label [display:inline-flex] [align-items:center] [gap:10px] [color:var(--primary)] [font-size:12px] [font-weight:700] [letter-spacing:2px] [text-transform:uppercase] [&::before]:[content:""] [&::before]:[width:28px] [&::before]:[height:2px] [&::before]:[background:var(--accent)] [.beneficiaries-visual_&]:[color:#e1bd7d] [.programmes-cta_&]:[color:#e1bd7d] [.gallery-heritage-banner_&]:[color:#e1bd7d] [.blog-subscribe-inner_&]:[color:#d7b778] [.blog-sidebar-card_&]:[color:#a67c3f]'>{t("Explore More")}</span>
             <h2>{t("Discover Our Purpose and Work")}</h2>
             <p>
               {t("Learn more about the foundation, its objectives and its proposed areas of social development.")}

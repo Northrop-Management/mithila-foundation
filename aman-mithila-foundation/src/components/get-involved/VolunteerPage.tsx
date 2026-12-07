@@ -100,17 +100,15 @@ const roles = [
 
 const volunteerSlides = [
   {
-    image:
-      "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=1500&q=85",
-    alt: "Volunteers working together around a table",
+    image:"/images/v1.webp" ,
+       alt: "Volunteers working together around a table",
     category: "COMMUNITY PARTICIPATION",
     title: "Together, we can create change.",
     description:
       "People coming together, sharing ideas and supporting meaningful community work.",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1500&q=85",
+    image:"/images/v2.webp",
     alt: "Children participating in a learning activity",
     category: "EDUCATION SUPPORT",
     title: "Encouraging every young mind.",
@@ -118,8 +116,7 @@ const volunteerSlides = [
       "Supporting learning, educational awareness and opportunities for children.",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1500&q=85",
+    image:"/images/v3.webp",
     alt: "People participating in community volunteering",
     category: "SOCIAL ENGAGEMENT",
     title: "Small efforts. Shared purpose.",
@@ -127,8 +124,7 @@ const volunteerSlides = [
       "Building connections through participation, cooperation and local engagement.",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1500&q=85",
+    image:"/images/v4.webp",
     alt: "Volunteers helping with community activities",
     category: "VOLUNTEER ACTION",
     title: "Be part of something meaningful.",
@@ -279,11 +275,7 @@ function VolunteerImageSlider() {
           </AnimatePresence>
         </div>
 
-        {/* Slide count */}
-        <div className="absolute right-7 top-7 z-20 rounded-full border border-white/30 bg-black/20 px-4 py-2 text-xs font-medium text-white backdrop-blur-md">
-          {String(activeIndex + 1).padStart(2, "0")} /{" "}
-          {String(volunteerSlides.length).padStart(2, "0")}
-        </div>
+
       </div>
 
       {/* Floating badge */}
@@ -302,54 +294,6 @@ function VolunteerImageSlider() {
         </div>
       </OrganicFloat>
 
-      {/* Slider controls */}
-      <div className="relative z-20 mt-7 flex items-center justify-between gap-5">
-        <div className="flex items-center gap-2">
-          {volunteerSlides.map((slide, index) => (
-            <button
-              key={slide.category}
-              type="button"
-              onClick={() => setActiveIndex(index)}
-              aria-label={`Show slide ${index + 1}`}
-              aria-current={activeIndex === index}
-              className={`h-[5px] rounded-full transition-all duration-500 ${
-                activeIndex === index
-                  ? "w-10 bg-[#C49A52]"
-                  : "w-5 bg-[#351D32]/20 hover:bg-[#351D32]/50"
-              }`}
-            />
-          ))}
-        </div>
-
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={() => setIsPaused((value) => !value)}
-            aria-label={isPaused ? "Play slideshow" : "Pause slideshow"}
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-[#351D32]/20 text-[#351D32] transition hover:bg-[#351D32] hover:text-white"
-          >
-            {isPaused ? <Play size={15} /> : <Pause size={15} />}
-          </button>
-
-          <button
-            type="button"
-            onClick={previousSlide}
-            aria-label="Previous image"
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-[#351D32]/20 text-[#351D32] transition hover:bg-[#351D32] hover:text-white"
-          >
-            <ChevronLeft size={19} />
-          </button>
-
-          <button
-            type="button"
-            onClick={nextSlide}
-            aria-label="Next image"
-            className="flex h-10 w-10 items-center justify-center rounded-full bg-[#351D32] text-white transition hover:bg-[#692D49]"
-          >
-            <ChevronRight size={19} />
-          </button>
-        </div>
-      </div>
     </div>
   );
 }
@@ -369,7 +313,6 @@ function VolunteerHero() {
 
       <div className="relative mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-[0.95fr_1.05fr]">
         <Reveal>
-          <SectionLabel>Volunteer with us</SectionLabel>
 
           <h1 className="mt-6 max-w-2xl font-serif text-5xl font-medium leading-[1.08] tracking-tight text-[#321613] sm:text-6xl lg:text-[76px]">
             Your time and skills can support a
@@ -406,24 +349,7 @@ function VolunteerHero() {
           </div>
 
           {/* Small trust note */}
-          <div className="mt-12 flex items-center gap-4 border-t border-[#351D32]/10 pt-6">
-            <div className="flex -space-x-3">
-              {["#C49A52", "#A66D76", "#66816A"].map((color) => (
-                <span
-                  key={color}
-                  className="h-9 w-9 rounded-full border-[3px] border-[#F4EDE1]"
-                  style={{ backgroundColor: color }}
-                />
-              ))}
-            </div>
 
-            <p className="text-xs leading-5 text-[#735A53]">
-              <span className="block font-semibold text-[#351D32]">
-                Skills. Compassion. Participation.
-              </span>
-              Every contribution can make a difference.
-            </p>
-          </div>
         </Reveal>
 
         <Reveal delay={0.15} className="relative">
@@ -445,7 +371,6 @@ function VolunteerRoles() {
     <section className="bg-[#FCF8F1] px-5 py-24 md:px-10 md:py-32">
       <div className="mx-auto max-w-7xl">
         <Reveal className="mx-auto mb-16 max-w-3xl text-center">
-          <SectionLabel>Potential areas</SectionLabel>
 
           <h2 className="mt-5 font-serif text-4xl leading-tight text-[#321613] sm:text-5xl md:text-6xl">
             Where could you
@@ -492,9 +417,6 @@ function VolunteerRoles() {
                   />
 
                   <div className="relative flex items-center justify-between">
-                    <span className="font-serif text-3xl text-[#D7C6B3]">
-                      {role.number}
-                    </span>
 
                     <motion.div
                       whileHover={
@@ -584,7 +506,6 @@ function VolunteerProcess() {
 
       <div className="relative mx-auto max-w-7xl">
         <Reveal className="mx-auto mb-16 max-w-3xl text-center">
-          <SectionLabel>How participation may work</SectionLabel>
 
           <h2 className="mt-5 font-serif text-4xl leading-tight text-[#321613] sm:text-5xl md:text-6xl">
             A responsible
@@ -726,7 +647,6 @@ function VolunteerInterest() {
     >
       <div className="mx-auto grid max-w-7xl items-start gap-14 lg:grid-cols-[0.9fr_1.1fr]">
         <Reveal>
-          <SectionLabel>{t("Volunteer interest")}</SectionLabel>
 
           <h2 className="mt-5 font-serif text-4xl leading-tight text-[#321613] sm:text-5xl md:text-6xl">
             {t("Tell us about")}
@@ -759,7 +679,7 @@ function VolunteerInterest() {
           {/* Organic secondary image */}
           <div className="relative mt-9 h-[270px] overflow-hidden rounded-[38%_62%_50%_50%/45%_40%_60%_55%]">
             <Image
-              src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1200&q=85"
+              src="/images/v3.webp"
               alt={t("People working together in a volunteering activity")}
               fill
               sizes="(max-width: 1024px) 100vw, 45vw"
@@ -774,7 +694,6 @@ function VolunteerInterest() {
           <div className="rounded-[26px] border border-[#E8DDCE] bg-white p-6 shadow-[0_20px_60px_rgba(50,22,19,0.07)] sm:p-9">
             <div className="mb-8 flex items-center justify-between gap-4">
               <div>
-                <SectionLabel>{t("Get involved")}</SectionLabel>
                 <h3 className="mt-3 font-serif text-3xl text-[#321613]">
                   {t("Volunteer Enquiry")}
                 </h3>

@@ -59,9 +59,10 @@ export default function GalleryPage() {
   }
 
   return (
-    <main className="gallery-page">
-      <section className='gallery-hero [padding:90px_0] [background:#f6f0e8] [overflow:hidden] [&_h1]:[color:#402039] [&_h1]:[font-family:Georgia,_serif] [&_h1]:[font-size:clamp(3rem,_5.5vw,_5rem)] [&_h1]:[line-height:1.1] [&_h1]:[margin:20px_0] [&_h1_span]:[display:block] [&_h1_span]:[color:#a77b38] max-[768px]:[padding:60px_0] max-[480px]:[&_h1]:[font-size:2.6rem]'>
-        <div className='container gallery-hero-content [width:min(_calc(100%_-_48px),_var(--container-width)_)] [margin-inline:auto] max-[768px]:[width:min(calc(100%_-_32px),_var(--container-width))] [.volunteer-bottom-note_&]:[display:flex] [.volunteer-bottom-note_&]:[align-items:center] [.volunteer-bottom-note_&]:[justify-content:space-between] [.volunteer-bottom-note_&]:[gap:20px] max-[720px]:[.volunteer-bottom-note_&]:[align-items:flex-start] max-[720px]:[.volunteer-bottom-note_&]:[flex-direction:column] [max-width:750px] [&_p]:[max-width:620px] [&_p]:[color:#756970] [&_p]:[font-size:1.05rem] [&_p]:[line-height:1.9] [&_p]:[margin-bottom:27px]'>
+    <div className="gallery-page">
+      <section className='gallery-hero [overflow:hidden] [padding:82px_0] [background:linear-gradient(120deg,_#f8f2e8_0%,_#f4e9d8_100%)] max-[768px]:[padding:56px_0] [&_h1]:[color:#402039] [&_h1]:[font-family:Georgia,_serif] [&_h1]:[font-size:clamp(3rem,_5.5vw,_5rem)] [&_h1]:[line-height:1.04] [&_h1]:[margin:20px_0] [&_h1_span]:[display:block] [&_h1_span]:[color:#a77b38] max-[480px]:[&_h1]:[font-size:2.6rem]'>
+        <div className='container gallery-hero-content [width:min(_calc(100%_-_48px),_var(--container-width)_)] [margin-inline:auto] max-[768px]:[width:min(calc(100%_-_32px),_var(--container-width))] [display:grid] [grid-template-columns:1.05fr_0.95fr] [align-items:center] [gap:clamp(32px,_6vw,_84px)] max-[768px]:[grid-template-columns:1fr]'>
+          <div className="gallery-hero-copy">
           <motion.div
             initial={{ opacity: 0, y: 25 }}
             animate={{ opacity: 1, y: 0 }}
@@ -93,19 +94,39 @@ export default function GalleryPage() {
             <span>{t("Community")}</span>
             <span>{t("Connection")}</span>
           </div>
+          </div>
+
+          <div className='gallery-hero-image [position:relative] [min-height:470px] [overflow:hidden] [border-radius:18px] [box-shadow:0_24px_65px_rgba(54,_28,_42,_0.2)] max-[768px]:[min-height:360px] max-[480px]:[min-height:290px]'>
+            <Image
+              src="/images/homepage/mithilla/4.jpg"
+              alt={t("Mithila folk art depicting a community beneath a tree")}
+              fill
+              priority
+              sizes="(max-width: 768px) 100vw, 45vw"
+              className="[object-fit:cover]"
+            />
+            <div
+              aria-hidden="true"
+              className='[position:absolute] [inset:0] [background:linear-gradient(_to_top,_rgba(44,_22,_39,_0.75),_transparent_55%_)]'
+            />
+            <span className='[position:absolute] [right:18px] [bottom:18px] [left:18px] [display:flex] [align-items:center] [gap:10px] [color:#fff] [font-family:Georgia,_serif] [font-size:1.15rem] [&_svg]:[color:#f1ce8e]'>
+              <Images size={19} />
+              {t("Art, culture and community")}
+            </span>
+          </div>
         </div>
       </section>
 
-      <section className='gallery-notice-section [background:#fff] [padding:28px_0]'>
+      <section className='gallery-notice-section [background:#fff] [padding:18px_0]'>
         <div className='container [width:min(_calc(100%_-_48px),_var(--container-width)_)] [margin-inline:auto] max-[768px]:[width:min(calc(100%_-_32px),_var(--container-width))] [.volunteer-bottom-note_&]:[display:flex] [.volunteer-bottom-note_&]:[align-items:center] [.volunteer-bottom-note_&]:[justify-content:space-between] [.volunteer-bottom-note_&]:[gap:20px] max-[720px]:[.volunteer-bottom-note_&]:[align-items:flex-start] max-[720px]:[.volunteer-bottom-note_&]:[flex-direction:column]'>
-          <div className='gallery-placeholder-notice [display:flex] [align-items:flex-start] [gap:16px] [background:#f8f2e8] [border-left:3px_solid_#b38b4b] [padding:20px_23px] [&_strong]:[display:block] [&_strong]:[color:#4a3044] [&_strong]:[margin-bottom:5px] [&_p]:[color:#756970] [&_p]:[font-size:0.9rem] [&_p]:[line-height:1.7] max-[480px]:[padding:15px]'>
+          <div className='gallery-placeholder-notice [display:flex] [align-items:center] [gap:12px] [background:#f8f2e8] [border:1px_solid_#eadfcf] [border-radius:8px] [padding:13px_18px] [&_strong]:[display:block] [&_strong]:[color:#4a3044] [&_strong]:[margin-bottom:3px] [&_p]:[color:#756970] [&_p]:[font-size:0.84rem] [&_p]:[line-height:1.55] max-[480px]:[align-items:flex-start] max-[480px]:[padding:13px]'>
             <span className='gallery-notice-icon [color:#916a36] [flex-shrink:0]'>
               <Images size={21} />
             </span>
             <div>
-              <strong>{t("Illustrative image collection")}</strong>
+              <strong>{t("About these photographs")}</strong>
               <p>
-                {t("These are temporary stock images used for website design. They do not represent actual foundation activities, beneficiaries or events. Replace them with approved photographs before publication.")}
+                {t("Images are illustrative and may not depict a specific completed foundation programme.")}
               </p>
             </div>
           </div>
@@ -280,6 +301,6 @@ export default function GalleryPage() {
           </motion.div>
         )}
       </AnimatePresence>
-    </main>
+    </div>
   );
 }
