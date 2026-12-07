@@ -63,7 +63,7 @@ const focusAreas: FocusArea[] = [
     description:
       "Promoting women's welfare, awareness, dignity and opportunities for participation.",
     href: "/our-work/women-welfare",
-    image:"/images/homepage/Section4/WomenWelfare.jpg",
+    image:"/images/homepage/Section4/Womenwelfare.jpg",
     imageAlt: "Women participating in a community initiative",
     icon: UsersRound,
     layout: "md:col-span-3 lg:col-span-5",
@@ -76,7 +76,7 @@ const focusAreas: FocusArea[] = [
       "Supporting proposed initiatives focused on children's wellbeing, care, protection and development.",
     href: "/our-work/child-welfare",
     image:
-      "/images/homepage/Section4/ChildWelfare.jpg",
+      "/images/homepage/Section4/Childwelfare.jpg",
     imageAlt: "Children spending time together",
     icon: Baby,
     layout: "md:col-span-3 lg:col-span-6",
