@@ -57,7 +57,7 @@ export const programmes: Programme[] = [
       "Promoting awareness, access to essential health information and community well-being through proposed healthcare initiatives.",
     heroDescription:
       "A healthier community begins with awareness, access to information and support for people who need it.",
-    image:"/images/h1.webp",
+    image:"/images/phealth.avif",
     icon: "HeartPulse",
     objectives: [
       "Encourage awareness of preventive healthcare and healthy living.",
@@ -91,7 +91,7 @@ export const programmes: Programme[] = [
     heroDescription:
       "Education can open doors to opportunity. We aim to encourage learning, curiosity and access to knowledge.",
     image:
-      "/images/e1.webp",
+      "/images/progedu.jpg",
     icon: "BookOpen",
     objectives: [
       "Encourage access to educational opportunities.",
@@ -126,7 +126,7 @@ export const programmes: Programme[] = [
     heroDescription:
       "Every child deserves dignity, safety, care and an opportunity to grow in a supportive environment.",
     image:
-      "/images/c1.webp",
+      "/images/p2socialwelfare.jpg",
     icon: "Baby",
     objectives: [
       "Promote awareness of child rights, safety and well-being.",
@@ -160,7 +160,7 @@ export const programmes: Programme[] = [
     heroDescription:
       "Stronger communities grow when women have access to knowledge, opportunity and support.",
     image:
-      "/images/wo1.webp",
+      "/images/pwomen.jpg",
     icon: "Users",
     objectives: [
       "Encourage awareness of women's rights and available support resources.",
@@ -194,7 +194,7 @@ export const programmes: Programme[] = [
       "Exploring community-focused support initiatives that promote dignity, inclusion and social well-being.",
     heroDescription:
       "Positive social change starts with understanding community needs and working together responsibly.",
-    image: "/images/s1.webp",
+    image: "/images/psocialwelfare.jpg",
     icon: "HandHeart",
     objectives: [
       "Encourage community participation and social responsibility.",

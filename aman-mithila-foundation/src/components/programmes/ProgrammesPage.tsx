@@ -60,13 +60,13 @@ const priorities = [
 
 const heroSlides = [
   {
-    image: "/images/homepage/programees/w1.jpg", alt: "People collaborating in a community setting",
+    image: "/images/p4.jpg", alt: "People collaborating in a community setting",
     label: "Shared Purpose",
     title: "Building stronger communities together",
   },
   {
     image:
-      "/images/homepage/programees/w2.jpg", alt: "A group working together around a table",
+      "/images/p2.jpg", alt: "A group working together around a table",
     label: "Working Together",
     title: "Creating possibilities through collaboration",
   },
@@ -81,29 +81,25 @@ const heroSlides = [
 
 const gallerySlides = [
   {
-    image:
-      "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1400&q=85",
+    image:"/images/gp1.jpg",
     alt: "Students learning together in a classroom",
     title: "Learning & Education",
     subtitle: "Creating pathways to knowledge and opportunity",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1400&q=85",
+    image:"/images/gp2.jpg",
     alt: "Healthcare professional supporting a patient",
     title: "Health & Well-being",
     subtitle: "Encouraging awareness and access to care",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1400&q=85",
+    image:"/images/gp3.jpg",
     alt: "Children participating in a group activity",
     title: "Child Welfare",
     subtitle: "Supporting a nurturing environment for children",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=1400&q=85",
+    image:"/images/gp2.jpg",
     alt: "People participating in a community initiative",
     title: "Community Support",
     subtitle: "Encouraging participation and collective progress",
