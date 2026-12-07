@@ -3,7 +3,9 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ProgrammeDetailPage from "@/components/programmes/ProgrammeDetailPage";
+import JsonLd from "@/components/seo/JsonLd";
 import { getProgramme, programmes } from "@/data/programmes";
+import { createPageMetadata, SITE_URL } from "@/lib/seo";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -20,13 +22,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const programme = getProgramme(slug);
 
   if (!programme) {
-    return { title: "Programme Not Found" };
+    return {
+      title: "Programme Not Found",
+      robots: { index: false, follow: true },
+    };
   }
 
-  return {
+  return createPageMetadata({
     title: programme.title,
     description: programme.description,
-  };
+    path: `/our-work/${programme.slug}`,
+  });
 }
 
 export default async function Page({ params }: Props) {
@@ -37,5 +43,40 @@ export default async function Page({ params }: Props) {
     notFound();
   }
 
-  return <ProgrammeDetailPage programme={programme} />;
+  const pageUrl = new URL(`/our-work/${programme.slug}`, SITE_URL).href;
+
+  return (
+    <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              name: programme.title,
+              description: programme.description,
+              url: pageUrl,
+              inLanguage: "en-IN",
+            },
+            {
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                { name: "Home", item: SITE_URL.href },
+                {
+                  name: "What We Do",
+                  item: new URL("/programmes", SITE_URL).href,
+                },
+                { name: programme.title, item: pageUrl },
+              ].map((item, index) => ({
+                "@type": "ListItem",
+                position: index + 1,
+                ...item,
+              })),
+            },
+          ],
+        }}
+      />
+      <ProgrammeDetailPage programme={programme} />
+    </>
+  );
 }

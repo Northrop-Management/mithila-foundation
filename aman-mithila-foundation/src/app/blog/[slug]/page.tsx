@@ -2,7 +2,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import BlogArticlePage from "@/components/blog/BlogArticlePage";
+import JsonLd from "@/components/seo/JsonLd";
 import { blogPosts, getBlogPost } from "@/data/blog";
+import {
+  createPageMetadata,
+  ORGANIZATION_NAME,
+  SITE_URL,
+} from "@/lib/seo";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -21,13 +27,20 @@ export async function generateMetadata({
   const post = getBlogPost(slug);
 
   if (!post) {
-    return { title: "Article Not Found" };
+    return {
+      title: "Article Not Found",
+      robots: { index: false, follow: true },
+    };
   }
 
-  return {
+  return createPageMetadata({
     title: post.title,
     description: post.excerpt,
-  };
+    path: `/blog/${post.slug}`,
+    image: post.image,
+    imageAlt: post.title,
+    type: "article",
+  });
 }
 
 export default async function Page({ params }: Props) {
@@ -38,5 +51,55 @@ export default async function Page({ params }: Props) {
     notFound();
   }
 
-  return <BlogArticlePage post={post} />;
+  const articleUrl = new URL(`/blog/${post.slug}`, SITE_URL).href;
+  const breadcrumbItems = [
+    { name: "Home", item: SITE_URL.href },
+    { name: "Blog & News", item: new URL("/blog", SITE_URL).href },
+    { name: post.title, item: articleUrl },
+  ];
+
+  return (
+    <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              name: post.title,
+              url: articleUrl,
+              inLanguage: "en-IN",
+            },
+            {
+              "@type": "Article",
+              headline: post.title,
+              description: post.excerpt,
+              image: post.image,
+              author: {
+                "@type": "Organization",
+                name: ORGANIZATION_NAME,
+              },
+              publisher: {
+                "@type": "Organization",
+                name: ORGANIZATION_NAME,
+                url: SITE_URL.href,
+              },
+              mainEntityOfPage: articleUrl,
+              inLanguage: "en-IN",
+            },
+            {
+              "@type": "BreadcrumbList",
+              itemListElement: breadcrumbItems.map((item, index) => ({
+                "@type": "ListItem",
+                position: index + 1,
+                name: item.name,
+                item: item.item,
+              })),
+            },
+          ],
+        }}
+      />
+      <BlogArticlePage post={post} />
+    </>
+  );
 }

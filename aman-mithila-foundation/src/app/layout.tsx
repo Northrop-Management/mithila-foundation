@@ -1,6 +1,8 @@
 
 import type { Metadata } from "next";
 import SiteLayout from "@/components/layout/SiteLayout";
+import SiteStructuredData from "@/components/seo/SiteStructuredData";
+import { ORGANIZATION_NAME, SITE_URL } from "@/lib/seo";
 import {
   Cormorant_Garamond,
   DM_Sans,
@@ -21,8 +23,9 @@ const bodyFont = DM_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: SITE_URL,
   title: {
-    default: "Aman Mithila Seva Foundation",
+    default: ORGANIZATION_NAME,
     template: "%s | Aman Mithila Seva Foundation",
   },
   description:
@@ -36,6 +39,31 @@ export const metadata: Metadata = {
     "Women's Welfare",
     "Social Development",
   ],
+  openGraph: {
+    type: "website",
+    siteName: ORGANIZATION_NAME,
+    locale: "en_IN",
+    title: ORGANIZATION_NAME,
+    description:
+      "Aman Mithila Seva Foundation works towards social development through healthcare, education, child welfare, women's welfare and community services.",
+    images: [
+      {
+        url: "/images/homepage/herosection/HeroSection1.jpg",
+        alt: "Community members gathered outdoors for a community meeting.",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: ORGANIZATION_NAME,
+    description:
+      "Aman Mithila Seva Foundation works towards social development through healthcare, education, child welfare, women's welfare and community services.",
+    images: ["/images/homepage/herosection/HeroSection1.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({
@@ -48,6 +76,7 @@ export default function RootLayout({
       <body
         className={`${headingFont.variable} ${bodyFont.variable} bg-background [color:var(--text-primary)] font-sans [font-size:16px] [line-height:1.7] overflow-x-hidden [&_button]:cursor-pointer selection:bg-[var(--accent-light)] selection:text-[var(--primary-dark)]`}
       >
+        <SiteStructuredData />
         <SiteLayout>{children}</SiteLayout>
       </body>
     </html>

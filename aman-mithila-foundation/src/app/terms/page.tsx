@@ -1,18 +1,24 @@
 import type { Metadata } from "next";
 import LegalDocumentPage from "@/components/legal/LegalDocumentPage";
+import PageStructuredData from "@/components/seo/PageStructuredData";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Terms & Conditions",
+const title = "Terms & Conditions";
+export const metadata: Metadata = createPageMetadata({
+  title,
   description:
     "Read the terms for using the Aman Mithila Seva Foundation website.",
-};
+  path: "/terms",
+});
 
 export default function TermsPage() {
   return (
-    <LegalDocumentPage
-      title="Terms & Conditions"
-      intro="By accessing this website, you agree to use it responsibly and in accordance with these terms. If you do not agree, please discontinue use of the site."
-      sections={[
+    <>
+      <PageStructuredData name={title} path="/terms" />
+      <LegalDocumentPage
+        title={title}
+        intro="By accessing this website, you agree to use it responsibly and in accordance with these terms. If you do not agree, please discontinue use of the site."
+        sections={[
         {
           heading: "Website information",
           content: (
@@ -83,7 +89,8 @@ export default function TermsPage() {
             </p>
           ),
         },
-      ]}
-    />
+        ]}
+      />
+    </>
   );
 }

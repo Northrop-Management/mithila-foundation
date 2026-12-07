@@ -1,18 +1,24 @@
 import type { Metadata } from "next";
 import LegalDocumentPage from "@/components/legal/LegalDocumentPage";
+import PageStructuredData from "@/components/seo/PageStructuredData";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy",
+const title = "Privacy Policy";
+export const metadata: Metadata = createPageMetadata({
+  title,
   description:
     "Learn how Aman Mithila Seva Foundation handles information submitted through this website.",
-};
+  path: "/privacy-policy",
+});
 
 export default function PrivacyPolicyPage() {
   return (
-    <LegalDocumentPage
-      title="Privacy Policy"
-      intro="This policy explains what information may be processed when you visit this website or contact Aman Mithila Seva Foundation, and how that information is used."
-      sections={[
+    <>
+      <PageStructuredData name={title} path="/privacy-policy" />
+      <LegalDocumentPage
+        title={title}
+        intro="This policy explains what information may be processed when you visit this website or contact Aman Mithila Seva Foundation, and how that information is used."
+        sections={[
         {
           heading: "Information you provide",
           content: (
@@ -71,7 +77,8 @@ export default function PrivacyPolicyPage() {
             </p>
           ),
         },
-      ]}
-    />
+        ]}
+      />
+    </>
   );
 }
