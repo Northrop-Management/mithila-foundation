@@ -91,7 +91,7 @@ export default function VisionMissionSection() {
             className="relative min-h-[400px] overflow-hidden rounded-xl bg-home-plum lg:col-span-5 lg:min-h-0"
           >
             <Image
-              src="/images/section8.jpg"
+              src="/images/s42.jpg"
               alt={t("Illustrative stock photograph of people connecting at a community gathering")}
               fill
               sizes="(max-width: 1024px) 100vw, 40vw"

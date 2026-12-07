@@ -7,13 +7,13 @@ import { motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, MoveRight } from "lucide-react";
 import { useLanguage } from "@/lib/i18n";
 
-const communityImage = "/images/homepage/WhoWeAre/Section2.2.jpg";
+const communityImage = "/images/sec2.1.webp";
 
 const communityArtImage = "/images/homepage/WhoWeAre/Section2.1.jpg";
 
 const cultureImage = "/images/homepage/WhoWeAre/Section2.3.jpg";
 
-const heritageImage = "/images/homepage/WhoWeAre/RootedInMithilla.jpg";
+const heritageImage = "/images/sec2.41.jpg";
 
 const reveal = {
   hidden: { opacity: 0, y: 35 },
@@ -150,9 +150,9 @@ export default function IntroductionSection() {
 
                 <div className="absolute inset-0 bg-gradient-to-t from-home-plum/30 via-transparent to-transparent" />
 
-                <div className="absolute bottom-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-white/50 bg-white/15 px-5 py-2 text-[9px] font-bold tracking-[0.2em] text-white backdrop-blur-md">
+                {/* <div className="absolute bottom-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-white/50 bg-white/15 px-5 py-2 text-[9px] font-bold tracking-[0.2em] text-white backdrop-blur-md">
                   PEOPLE · PURPOSE · POSSIBILITY
-                </div>
+                </div> */}
 
                 <div className="pointer-events-none absolute inset-0 rounded-[inherit] ring-1 ring-inset ring-home-gold/30" />
               </div>

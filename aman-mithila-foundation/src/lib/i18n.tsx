@@ -9,7 +9,7 @@ import {
   type ReactNode,
 } from "react";
 
-export type SiteLanguage = "en" | "hi";
+export type SiteLanguage = "en" | "hi" | "mai";
 
 const hindiTranslations: Record<string, string> = {
   Home: "होम",
@@ -37,7 +37,9 @@ const hindiTranslations: Record<string, string> = {
   Hindi: "हिन्दी",
   "Switch language to English": "भाषा अंग्रेज़ी करें",
   "Switch language to Hindi": "भाषा हिन्दी करें",
+  "Switch language to Maithili": "भाषा मैथिली करें",
   "Website language": "वेबसाइट की भाषा",
+  "Choose your language": "अपनी भाषा चुनें",
   "Main navigation": "मुख्य नेविगेशन",
   Toggle: "टॉगल करें",
   submenu: "उप-मेन्यू",
@@ -1082,6 +1084,1282 @@ const hindiTranslations: Record<string, string> = {
   "All rights reserved.": "सर्वाधिकार सुरक्षित।",
 };
 
+const maithiliTranslations: Record<string, string> = {
+  Home: "मुख्य पृष्ठ",
+  "Who We Are": "हम के छी",
+  "What We Do": "हम की करैत छी",
+  "Our Story": "हमर कथा",
+  "Vision & Mission": "दृष्टि आ मिशन",
+  "Our Leadership": "हमर नेतृत्व",
+  Healthcare: "स्वास्थ्य सेवा",
+  Education: "शिक्षा",
+  "Child Welfare": "बाल कल्याण",
+  "Women's Welfare": "महिला कल्याण",
+  "Social Services": "सामाजिक सेवा",
+  Programmes: "कार्यक्रम",
+  Resources: "संसाधन",
+  "Mithila Heritage": "मिथिलाक धरोहर",
+  "Blog & News": "ब्लॉग आ समाचार",
+  Gallery: "चित्र दीर्घा",
+  "Get Involved": "हमरा संग जुड़ू",
+  Volunteer: "स्वयंसेवक बनू",
+  Partnerships: "साझेदारी",
+  Contact: "संपर्क",
+  Donate: "दान करू",
+  English: "अंग्रेजी",
+  Hindi: "हिन्दी",
+  Maithili: "मैथिली",
+  "Switch language to English": "भाषा अंग्रेजी करू",
+  "Switch language to Hindi": "भाषा हिन्दी करू",
+  "Switch language to Maithili": "भाषा मैथिली करू",
+  "Website language": "वेबसाइटक भाषा",
+  "Choose your language": "अपन भाषा चुनू",
+  "Main navigation": "मुख्य नेविगेशन",
+  Toggle: "बदलू",
+  submenu: "उप-मेनू",
+  "Open navigation": "नेविगेशन खोलू",
+  "Close navigation": "नेविगेशन बन्न करू",
+  "Aman Mithila Seva Foundation home": "अमन मिथिला सेवा फाउंडेशनक मुख्य पृष्ठ",
+  "Working towards a more inclusive society through initiatives focused on healthcare, education, child welfare, women's welfare and social development.":
+    "स्वास्थ्य सेवा, शिक्षा, बाल कल्याण, महिला कल्याण आ सामाजिक विकाससँ जुड़ल पहलसभक माध्यमे समावेशी समाज बनेबाक प्रयास।",
+  "Contact Us": "हमरा संपर्क करू",
+  "Contact the foundation": "फाउंडेशनसँ संपर्क करू",
+  "Contact details": "संपर्क विवरण",
+  "Impact & Gallery": "प्रभाव आ चित्र दीर्घा",
+  "Explore What We Do": "हमर काज देखू",
+  "Explore Education": "शिक्षाक बारेमे जानू",
+  "Discover Our Heritage": "अपन धरोहर जानू",
+  "A journey of care, dignity and service": "सेवा, सम्मान आ देखभालक यात्रा",
+  "EDUCATION & OPPORTUNITY": "शिक्षा आ अवसर",
+  "COMMUNITY WELFARE": "सामुदायिक कल्याण",
+  "MITHILA HERITAGE": "मिथिलाक धरोहर",
+  "Creating hope, empowering lives.": "आशा जगाबी, जीवन सशक्त करी।",
+  "Building stronger communities through compassion, meaningful initiatives and opportunities for a better tomorrow.":
+    "करुणा, सार्थक पहल आ बेहतर भविष्यक अवसरसँ मजबूत समुदाय बनेबाक प्रयास।",
+  "Every child deserves a brighter future.": "हर बच्चा उज्ज्वल भविष्यक अधिकारी अछि।",
+  "Supporting educational opportunities, learning resources and the development of young minds.":
+    "शिक्षाक अवसर, सीखबाक संसाधन आ बच्चासभक विकासकेँ बढ़ावा देबाक प्रयास।",
+  "Stronger communities begin together.": "संगहि आगू बढ़लासँ समुदाय मजबूत होइत अछि।",
+  "Working towards inclusive communities through care, participation and meaningful social support.":
+    "देखभाल, सहभागिता आ सार्थक सामाजिक सहयोगसँ समावेशी समुदाय बनेबाक प्रयास।",
+  "Preserving our roots, inspiring tomorrow.": "अपन जड़ि बचाबी, आगाँक पीढ़ीकेँ प्रेरित करी।",
+  "Recognising the importance of preserving and promoting the language, art, culture and heritage of Mithila.":
+    "मिथिलाक भाषा, कला, संस्कृति आ धरोहरकेँ बचेनाइ आ बढ़ेनाइ महत्वपूर्ण अछि।",
+  "A purpose that": "एहन उद्देश्य जे",
+  "begins with people.": "लोकसभसँ शुरू होइत अछि।",
+  "A society grows stronger when every individual has the opportunity to learn, develop and live with dignity.":
+    "जखन प्रत्येक व्यक्तिकेँ सीखबाक, आगू बढ़बाक आ सम्मानसँ जीबाक अवसर भेटैत अछि, तखन समाज मजबूत होइत अछि।",
+  "Three paths, one shared purpose.": "तीन बाट, एक साझा उद्देश्य।",
+  "Scroll to see each focus area move around a shared centre.":
+    "साझा केंद्रक चारू कात हर कार्यक्षेत्रकेँ देखबाक लेल स्क्रॉल करू।",
+  "CARE & WELLBEING": "देखभाल आ कल्याण",
+  "LEARNING & OPPORTUNITY": "सीखब आ अवसर",
+  "COMMUNITY & SUPPORT": "समुदाय आ सहयोग",
+  "Care that supports healthier communities.": "स्वस्थ समुदाय लेल देखभाल।",
+  "Proposed work focused on health awareness, wellbeing and access to reliable information.":
+    "स्वास्थ्य जागरूकता, कल्याण आ भरोसेमंद जानकारी तक पहुँच पर केंद्रित प्रस्तावित काज।",
+  "Learning that opens new possibilities.": "सीखब जे नव संभावना खोलैत अछि।",
+  "Encouraging learning, curiosity and educational opportunities for individuals and communities.":
+    "व्यक्ति आ समुदाय लेल सीखबाक, जिज्ञासा आ शिक्षाक अवसरकेँ प्रोत्साहित करब।",
+  "Community support rooted in dignity.": "सम्मान पर आधारित सामुदायिक सहयोग।",
+  "Our commitment begins with people.": "हमर प्रतिबद्धता लोकसभसँ शुरू होइत अछि।",
+  "See all programmes": "सभ कार्यक्रम देखू",
+  "Healthier communities, stronger futures.": "स्वस्थ समुदाय, मजबूत भविष्य।",
+  "Opening doors through learning.": "सीखबाक माध्यमे अवसरक दुआर खोलू।",
+  "Building opportunity and confidence.": "अवसर आ आत्मविश्वास बढ़ाउ।",
+  "Every child deserves a chance.": "हर बच्चाकेँ अवसर भेटबाक चाही।",
+  "Programme areas": "कार्यक्रम क्षेत्र",
+  "Core areas of planned work": "प्रस्तावित काजक मुख्य क्षेत्र",
+  Objectives: "उद्देश्य",
+  "Proposed activities": "प्रस्तावित गतिविधि",
+  "OUR FRAMEWORK": "हमर कार्य-रूपरेखा",
+  "A clear plan for meaningful impact.": "सार्थक बदलाव लेल स्पष्ट योजना।",
+  "Slide": "स्लाइड",
+  "of": "मे सँ",
+  "Go to slide": "स्लाइड पर जाउ",
+  Scroll: "स्क्रॉल करू",
+  "Explore this focus area": "ई कार्यक्षेत्र देखू",
+  "A stronger future grows when communities move forward together.":
+    "समुदाय जखन संगहि आगू बढ़ैत अछि, तखन मजबूत भविष्य बनैत अछि।",
+  "We work alongside communities to nurture wellbeing, learning and dignity through thoughtful local initiatives.":
+    "स्थानीय पहलसभक माध्यमे कल्याण, शिक्षा आ सम्मान बढ़ेबाक लेल हम समुदायसभक संग काज करैत छी।",
+  "Our vision": "हमर दृष्टि",
+  "Our mission": "हमर मिशन",
+  "Our belief": "हमर विश्वास",
+  "Our story": "हमर कथा",
+  "Discover our story": "हमर कथा जानू",
+  "Join our community": "हमर समुदायसँ जुड़ू",
+  "Be the reason a child smiles.": "ककरो बच्चाक मुस्कानक कारण बनू।",
+  "Together, we can create opportunities for every child.": "संगहि हम हर बच्चा लेल अवसर बना सकैत छी।",
+  "About Our Foundation": "हमर फाउंडेशनक बारेमे",
+  "Discover our foundation": "हमर फाउंडेशनकेँ जानू",
+  "Learn about our vision, mission and focus areas for social welfare.":
+    "समाज कल्याण लेल हमर दृष्टि, मिशन आ कार्यक्षेत्रक बारेमे जानू।",
+  "Working towards a more inclusive society.": "अधिक समावेशी समाज बनेबाक प्रयास।",
+  "Interested in our work?": "हमर काजमे रुचि अछि?",
+  "Contact the foundation to learn more about its objectives and proposed initiatives.":
+    "फाउंडेशनक उद्देश्य आ प्रस्तावित पहलसभक बारेमे बेसी जानबाक लेल संपर्क करू।",
+  "Explore More": "आओर देखू",
+  "Discover Our Purpose and Work": "हमर उद्देश्य आ काज जानू",
+  "Blog": "ब्लॉग",
+  "News": "समाचार",
+  "Featured Article": "विशेष लेख",
+  "Read Article": "लेख पढ़ू",
+  "Explore Our Articles": "हमर लेखसभ देखू",
+  "Latest from the Blog": "ब्लॉगक नवीनतम लेख",
+  "Search articles...": "लेख खोजू...",
+  "Search articles": "लेख खोजू",
+  "Read More": "आओर पढ़ू",
+  "No articles found": "कोनो लेख नहि भेटल",
+  "Clear Filters": "फिल्टर हटाउ",
+  "Stay Connected": "जुड़ल रहू",
+  "Back to Blog": "ब्लॉग पर वापस जाउ",
+  "Explore Gallery": "चित्र दीर्घा देखू",
+  "Explore Our Gallery": "हमर चित्र दीर्घा देखू",
+  "Browse photographs by theme and category.": "विषय आ श्रेणी अनुसार तस्वीर देखू।",
+  Images: "तस्वीर",
+  "Gallery categories": "चित्र दीर्घाक श्रेणी",
+  All: "सभ",
+  View: "देखू",
+  "View Image": "तस्वीर देखू",
+  "No images are available in this category.": "एहि श्रेणीमे कोनो तस्वीर उपलब्ध नहि अछि।",
+  "Discover the Beauty of Mithila Heritage": "मिथिलाक धरोहरक सुंदरता जानू",
+  "Explore the artistic traditions, cultural expressions and heritage of the Mithila region.":
+    "मिथिला क्षेत्रक कलात्मक परंपरा, सांस्कृतिक अभिव्यक्ति आ धरोहरकेँ जानू।",
+  "Discover Mithila": "मिथिलाकेँ जानू",
+  "Close image viewer": "तस्वीर देखबाक विंडो बन्न करू",
+  "About the foundation": "फाउंडेशनक बारेमे",
+  "Phone number (optional)": "फोन नंबर (वैकल्पिक)",
+  "Enter your phone number": "अपन फोन नंबर लिखू",
+  "I am interested in": "हम एहि विषयमे रुचि रखैत छी",
+  "General enquiry": "सामान्य पूछताछ",
+  "Volunteer enquiry": "स्वयंसेवा संबंधी पूछताछ",
+  "Partnership enquiry": "साझेदारी संबंधी पूछताछ",
+  "Programme information": "कार्यक्रमक जानकारी",
+  "What would you like to discuss?": "अहाँ कोन विषय पर बात करय चाहैत छी?",
+  "Tell us a little about your enquiry...": "अपन पूछताछक बारेमे किछु कहू...",
+  "Send enquiry": "पूछताछ पठाउ",
+  "FIND OUR OFFICE": "हमर कार्यालय खोजू",
+  "A place to": "एहन ठाम जतय",
+  "We welcome meaningful conversations and connections. Find our registered office location below.":
+    "हम सार्थक बातचीत आ जुड़ावक स्वागत करैत छी। नीचा हमर पंजीकृत कार्यालयक पता देखू।",
+  "REGISTERED OFFICE": "पंजीकृत कार्यालय",
+  "GOOD TO KNOW": "जानबाक जरूरी बात",
+  "Frequently asked": "अक्सर पूछल जाएवला",
+  "questions.": "प्रश्न।",
+  "Still have a question?": "अहाँक आओर कोनो प्रश्न अछि?",
+  "LET'S MAKE A DIFFERENCE": "आउ, बदलाव आनी",
+  "Change begins when": "बदलाव तखन शुरू होइत अछि जखन",
+  "we come together.": "हमसभ एकसाथ अबैत छी।",
+  "Organisation Name": "संस्थाक नाम",
+  "Enter organisation name": "संस्थाक नाम लिखू",
+  "Contact Person": "संपर्क व्यक्ति",
+  "Enter contact person's name": "संपर्क व्यक्तिक नाम लिखू",
+  "Business Email": "व्यावसायिक ईमेल",
+  "Enter business email": "व्यावसायिक ईमेल लिखू",
+  "Partnership Type": "साझेदारीक प्रकार",
+  "Select partnership type": "साझेदारीक प्रकार चुनू",
+  Institutional: "संस्थागत",
+  Educational: "शैक्षिक",
+  Community: "समुदाय",
+  "Knowledge sharing": "ज्ञान साझा करब",
+  "Corporate collaboration": "कॉर्पोरेट सहयोग",
+  "Proposal / Message": "प्रस्ताव / संदेश",
+  "Briefly describe your proposed collaboration": "प्रस्तावित सहयोगक संक्षिप्त विवरण दिअ",
+  "Send partnership enquiry": "साझेदारी संबंधी पूछताछ पठाउ",
+  "Volunteer Enquiry": "स्वयंसेवा संबंधी पूछताछ",
+  "Full Name": "पूरा नाम",
+  "Enter your name": "अपन नाम लिखू",
+  "Email Address": "ईमेल पता",
+  "Enter your email": "अपन ईमेल लिखू",
+  "Phone Number": "फोन नंबर",
+  "Enter your phone": "अपन फोन नंबर लिखू",
+  "City / State": "शहर / राज्य",
+  "Enter your location": "अपन स्थान लिखू",
+  "Area of Interest": "रुचिक क्षेत्र",
+  "Select an area": "एकटा क्षेत्र चुनू",
+  "Skills and Experience": "कौशल आ अनुभव",
+  "Briefly describe your skills and interests": "अपन कौशल आ रुचिक संक्षिप्त विवरण दिअ",
+  "Send volunteer enquiry": "स्वयंसेवा संबंधी पूछताछ पठाउ",
+  "Sending enquiry…": "पूछताछ पठाएल जा रहल अछि…",
+  "Your enquiry will be sent to the foundation team for review. Please do not include sensitive personal information.":
+    "अहाँक पूछताछ समीक्षा लेल फाउंडेशनक टीम लग पठाओल जाएत। कृपया संवेदनशील निजी जानकारी नहि लिखू।",
+  "Our team will review it and contact you using the details provided.":
+    "हमर टीम एकर समीक्षा क' देल गेल विवरणक माध्यमे अहाँसँ संपर्क करत।",
+  "Responsible participation": "जिम्मेदारीसँ सहभागिता",
+  "Any role details or screening requirements will be discussed with you before an opportunity is confirmed.":
+    "अवसर निश्चित होयबाक पहिने भूमिकाक विवरण आ जरूरी जाँचक बारेमे अहाँसँ चर्चा कएल जाएत।",
+  "Thank you. Your enquiry has been sent to our team.": "धन्यवाद। अहाँक पूछताछ हमर टीम लग पठा देल गेल अछि।",
+  "We couldn't send your enquiry. Please try again later.":
+    "अहाँक पूछताछ नहि पठा सकल। कृपया बादमे फेर प्रयास करू।",
+  "We couldn't connect. Please try again.": "संपर्क नहि भ' सकल। कृपया फेर प्रयास करू।",
+  "Children's welfare": "बच्चासभक कल्याण",
+  "Women's welfare": "महिलासभक कल्याण",
+  "Child Welfare & Development": "बाल कल्याण आ विकास",
+  "Women's Welfare & Empowerment": "महिला कल्याण आ सशक्तिकरण",
+  "Community Development & Social Services": "सामुदायिक विकास आ सामाजिक सेवा",
+  "Healthcare & Well-being": "स्वास्थ्य सेवा आ कल्याण",
+  "Education & Learning": "शिक्षा आ सीखब",
+  "Learning & Education": "सीखब आ शिक्षा",
+  "Health & Well-being": "स्वास्थ्य आ कल्याण",
+  "Community Support": "सामुदायिक सहयोग",
+  "Our Areas of Interest": "हमर रुचिक क्षेत्र",
+  "Every community has a story worth supporting.": "हर समुदायकेँ सहयोग भेटबाक चाही।",
+  "Our proposed work spans different aspects of social well-being. Explore the themes that shape our approach.":
+    "हमर प्रस्तावित काज सामाजिक कल्याणक विभिन्न पक्षसभसँ जुड़ल अछि। हमर दृष्टिकोण बनाबयवला विषयसभ देखू।",
+  "A shared vision for progress": "प्रगतिक साझा दृष्टि",
+  "Areas Where We Aim to": "ओहि क्षेत्रसभमे जतय हम",
+  "Make a Difference": "बदलाव आनय चाहैत छी",
+  "Explore the objectives and proposed activities of each focus area.":
+    "हर कार्यक्षेत्रक उद्देश्य आ प्रस्तावित गतिविधि देखू।",
+  "These are proposed focus areas. Programme activities and implementation will depend on planning, resources and applicable requirements.":
+    "ई प्रस्तावित कार्यक्षेत्र अछि। कार्यक्रमक गतिविधि आ कार्यान्वयन योजना, संसाधन आ लागू आवश्यकतासभ पर निर्भर करत।",
+  "Our Principles": "हमर सिद्धांत",
+  "How We Aim to Serve Communities": "हम समुदायसभक सेवा कोना करय चाहैत छी",
+  "Purposeful action": "उद्देश्यपूर्ण प्रयास",
+  "Guided by care, accountability and respect.": "देखभाल, जवाबदेही आ सम्मानसँ निर्देशित।",
+  "Clear Objectives": "स्पष्ट उद्देश्य",
+  "Define meaningful objectives and establish clear responsibilities for proposed activities.":
+    "सार्थक उद्देश्य तय करू आ प्रस्तावित गतिविधि लेल स्पष्ट जिम्मेदारी निर्धारित करू।",
+  "Responsible Implementation": "जिम्मेदारीपूर्वक कार्यान्वयन",
+  "Respect applicable laws, regulations and the practical requirements of each initiative.":
+    "लागू कानून, नियम आ हर पहल केर व्यावहारिक आवश्यकताक सम्मान करू।",
+  "Transparent Communication": "पारदर्शी संवाद",
+  "Encourage open communication, appropriate documentation and accountable processes.":
+    "खुलल संवाद, उचित दस्तावेजीकरण आ जवाबदेह प्रक्रियाकेँ बढ़ावा दिअ।",
+  "Thoughtful Review": "विचारपूर्वक समीक्षा",
+  "Review plans, available resources and relevant considerations before making commitments.":
+    "प्रतिबद्धता देबाक पहिने योजना, उपलब्ध संसाधन आ जरूरी पहलूसभक समीक्षा करू।",
+  "What Guides Us": "हमरा की मार्गदर्शन दैत अछि",
+  "The Values Behind Our Vision": "हमर दृष्टिक पाछाँक मूल्य",
+  "Interested in Supporting Our": "हमर उद्देश्यकेँ सहयोग देबामे",
+  "Purpose?": "रुचि अछि?",
+  "We welcome conversations with individuals, institutions and organisations interested in responsible social development.":
+    "जिम्मेदार सामाजिक विकासमे रुचि रखयवला व्यक्ति, संस्था आ संगठनसभसँ बातचीतक स्वागत अछि।",
+  "Contact the Foundation": "फाउंडेशनसँ संपर्क करू",
+  "ABOUT OUR FOUNDATION": "हमर फाउंडेशनक बारेमे",
+  "A purpose rooted in": "एहन उद्देश्य जकर जड़ि अछि",
+  "service and humanity.": "सेवा आ मानवतामे।",
+  "We believe in a society where every individual deserves dignity, opportunity and access to support. Our foundation is committed to working towards that vision through social welfare and community development.":
+    "हम एहन समाजमे विश्वास करैत छी जतय प्रत्येक व्यक्तिकेँ सम्मान, अवसर आ सहयोग भेटय। हमर फाउंडेशन समाज कल्याण आ सामुदायिक विकासक माध्यमे एहि दृष्टिक लेल काज करबाक लेल प्रतिबद्ध अछि।",
+  "ROOTED IN PURPOSE. DRIVEN BY SERVICE.": "उद्देश्यसँ जुड़ल। सेवासँ प्रेरित।",
+  "Service with purpose": "उद्देश्यपूर्ण सेवा",
+  "A vision rooted in people, participation and shared progress.":
+    "लोक, सहभागिता आ साझा प्रगतिमे निहित दृष्टि।",
+  "Our guiding approach": "हमर मार्गदर्शक दृष्टिकोण",
+  "Our Approach": "हमर दृष्टिकोण",
+  "Social development begins with": "सामाजिक विकासक शुरुआत होइत अछि",
+  "understanding people.": "लोकसभकेँ बुझलासँ।",
+  "Aman Mithila Seva Foundation aims to work towards social development by exploring initiatives that address important community needs.":
+    "अमन मिथिला सेवा फाउंडेशन समुदायकेँ जरूरी आवश्यकतासभ पूरा करयवला पहलसभक संभावना खोजि सामाजिक विकास लेल काज करय चाहैत अछि।",
+  "Our proposed focus areas reflect a commitment to education, health awareness, child welfare, women's well-being and community support. Activities will be developed responsibly, based on available resources, partnerships and applicable requirements.":
+    "हमर प्रस्तावित कार्यक्षेत्र शिक्षा, स्वास्थ्य जागरूकता, बाल कल्याण, महिला कल्याण आ सामुदायिक सहयोगक प्रति प्रतिबद्धता देखबैत अछि। गतिविधिसभ उपलब्ध संसाधन, साझेदारी आ लागू आवश्यकताक आधार पर जिम्मेदारीसँ विकसित कएल जाएत।",
+  "Purpose with responsibility": "जिम्मेदारीसँ उद्देश्य",
+  "Programme areas are planned and under development.":
+    "कार्यक्रम क्षेत्रसभक योजना आ विकास भ' रहल अछि।",
+  "Explore Focus Areas": "कार्य क्षेत्र देखू",
+  "Get in Touch": "संपर्क करू",
+  "People First": "लोक पहिने",
+  "Illustrative imagery": "सांकेतिक चित्र",
+  "Every child deserves the chance to thrive.": "हर बच्चाकेँ आगू बढ़बाक अवसर भेटबाक चाही।",
+  "Safety, dignity and care at the heart of every decision.":
+    "हर निर्णयक केंद्रमे सुरक्षा, सम्मान आ देखभाल।",
+  "Children thrive when safety, care and opportunity grow together.":
+    "सुरक्षा, देखभाल आ अवसर संगहि बढ़ैत अछि तखन बच्चासभ नीक जकाँ विकसित होइत अछि।",
+  "Safe, supportive environments help children learn, develop and feel valued.":
+    "सुरक्षित आ सहयोगी वातावरण बच्चासभकेँ सीखय, विकसित होय आ अपन मूल्य बुझयमे मदद करैत अछि।",
+  "Opportunity grows when women are supported.": "महिलासभकेँ सहयोग भेटलासँ अवसर बढ़ैत अछि।",
+  "Skills and support can help unlock new opportunities.":
+    "कौशल आ सहयोग नव अवसरक दुआर खोलि सकैत अछि।",
+  "When women thrive, communities grow.": "महिलासभ आगू बढ़ैत छथि त' समुदाय सेहो विकसित होइत अछि।",
+  "Strong communities grow together.": "मजबूत समुदाय संगहि आगू बढ़ैत अछि।",
+  "Listen first. Build partnerships. Strengthen communities.":
+    "पहिने सुनू। साझेदारी बनाउ। समुदायकेँ मजबूत करू।",
+  "Strong communities grow when people are heard and included.":
+    "लोकसभक बात सुनल जाइत अछि आ हुनका शामिल कएल जाइत अछि तखन समुदाय मजबूत होइत अछि।",
+  "Change grows from community.": "बदलाव समुदायसँ शुरू होइत अछि।",
+  "Listening, connecting and working together.": "सुनब, जुड़ब आ संगहि काज करब।",
+  "Would You Like to Know More?": "अहाँ आओर जानय चाहैत छी?",
+  "Community First": "समुदाय पहिने",
+  "Awareness & Opportunity": "जागरूकता आ अवसर",
+  "Inclusive Development": "समावेशी विकास",
+  "Shared Purpose": "साझा उद्देश्य",
+  "Working Together": "संगहि काज करब",
+  "Collective Action": "सामूहिक प्रयास",
+  "Building stronger communities together": "संगहि मजबूत समुदाय बनायब",
+  "Creating possibilities through collaboration": "सहयोगसँ संभावना बनायब",
+  "Every contribution can create an opportunity": "हर योगदान अवसर बना सकैत अछि",
+  "Explore Our Heritage": "हमर धरोहर देखू",
+  "Cultural Expressions": "सांस्कृतिक अभिव्यक्ति",
+  "Celebrating the Traditions of Mithila": "मिथिलाक परंपराक उत्सव",
+  "Madhubani Painting": "मधुबनी चित्रकला",
+  "Nature-Inspired Motifs": "प्रकृतिसँ प्रेरित आकृति",
+  "Stories and Traditions": "कथा आ परंपरा",
+  "Cultural Identity": "सांस्कृतिक पहचान",
+  "Creative Expression": "रचनात्मक अभिव्यक्ति",
+  "Heritage Awareness": "धरोहरक प्रति जागरूकता",
+  "Keep Reading": "पढ़ैत रहू",
+  "Related Articles": "संबंधित लेख",
+  "Explore More Articles": "आओर लेख देखू",
+  "Article categories": "लेखक श्रेणी",
+  "Healthcare awareness": "स्वास्थ्य जागरूकता",
+  "Child welfare": "बाल कल्याण",
+  "Community support": "सामुदायिक सहयोग",
+  "Digital and communication": "डिजिटल आ संचार",
+  "Other": "अन्य",
+  "Registered Office": "पंजीकृत कार्यालय",
+  "Partnership Enquiry": "साझेदारी संबंधी पूछताछ",
+  "Let's explore a": "आउ, खोजी",
+  "shared opportunity.": "साझा अवसर।",
+  "Organisations and institutions interested in exploring potential collaboration can review this planned enquiry form as a preview of the information intended to be collected.":
+    "संभावित सहयोगक संभावना देखय चाहयवला संगठन आ संस्थासभ एहि योजनाबद्ध पूछताछ फॉर्ममे माँगल जाएवला जानकारीक नमूना देख सकैत अछि।",
+  "Together, we grow.": "संगहि हमसभ बढ़ैत छी।",
+  "COMMUNITY FIRST": "समुदाय पहिने",
+  "Inspired by our roots.": "अपन जड़िसँ प्रेरित।",
+  "Committed to society.": "समाज लेल प्रतिबद्ध।",
+  "Aman Mithila Seva Foundation is a Section 8 non-profit organization based in New Delhi, India. Its identity reflects a commitment to social welfare and the development of communities.":
+    "अमन मिथिला सेवा फाउंडेशन नई दिल्ली, भारतमे स्थित सेक्शन 8 गैर-लाभकारी संस्था अछि। एकर पहचान समाज कल्याण आ समुदायसभक विकासक प्रति प्रतिबद्धता देखबैत अछि।",
+  "The foundation draws cultural inspiration from Mithila, a region known for its artistic heritage, traditions and strong sense of community.":
+    "फाउंडेशन मिथिलासँ सांस्कृतिक प्रेरणा लैत अछि, जे कलात्मक धरोहर, परंपरा आ सामुदायिक एकताक लेल प्रसिद्ध क्षेत्र अछि।",
+  "With a wider vision of serving communities across India, the foundation focuses on healthcare, education, child welfare, women's welfare and other social services.":
+    "भारत भरिक समुदायसभक सेवा करबाक व्यापक दृष्टिसँ फाउंडेशन स्वास्थ्य सेवा, शिक्षा, बाल कल्याण, महिला कल्याण आ अन्य सामाजिक सेवापर ध्यान दैत अछि।",
+  "Meaningful progress begins with care, responsibility and collective effort.":
+    "सार्थक प्रगतिक शुरुआत देखभाल, जिम्मेदारी आ सामूहिक प्रयाससँ होइत अछि।",
+  "The foundation.": "फाउंडेशन।",
+  "By the details.": "विवरणक आधार पर।",
+  "Established with a purpose.": "एकटा उद्देश्यक संग स्थापित।",
+  "Under its Memorandum of Association, the foundation's income and property must be applied solely towards its stated objects and may not be distributed to members as profit.":
+    "अपन संस्था-पत्रक अनुसार, फाउंडेशनक आय आ संपत्तिक उपयोग केवल घोषित उद्देश्य लेल कएल जाएत आ सदस्यसभमे लाभक रूपमे बाँटल नहि जाएत।",
+  "A vision for tomorrow.": "आगाँक लेल एकटा दृष्टि।",
+  "A mission for today.": "आइ लेल एकटा मिशन।",
+  "OUR VISION": "हमर दृष्टि",
+  "A society where opportunity and dignity are accessible to all.":
+    "एहन समाज जतय सभकेँ अवसर आ सम्मान भेटय।",
+  "To work towards an inclusive and supportive society that values well-being, education, equal opportunity and social progress.":
+    "कल्याण, शिक्षा, समान अवसर आ सामाजिक प्रगतिकेँ महत्व देनिहार समावेशी आ सहयोगी समाज लेल काज करब।",
+  "OUR MISSION": "हमर मिशन",
+  "Working towards positive social development through service.":
+    "सेवाक माध्यमे सकारात्मक सामाजिक विकास लेल काज करब।",
+  "To pursue social welfare initiatives in healthcare, education, child welfare, women's welfare and other areas of community support.":
+    "स्वास्थ्य सेवा, शिक्षा, बाल कल्याण, महिला कल्याण आ सामुदायिक सहयोगक अन्य क्षेत्रसभमे समाज कल्याणक पहल करब।",
+  "Turning our purpose into meaningful action.": "अपन उद्देश्यकेँ सार्थक काजमे बदलैत।",
+  "The foundation's objectives cover several interconnected areas of social welfare and community development.":
+    "फाउंडेशनक उद्देश्य समाज कल्याण आ सामुदायिक विकासक कतेको परस्पर जुड़ल क्षेत्रसभकेँ समेटैत अछि।",
+  "Where our purpose": "जतय हमर उद्देश्य",
+  "meets community needs.": "समुदायक आवश्यकतासँ मिलैत अछि।",
+  Explore: "देखू",
+  "Explore this area": "ई क्षेत्र देखू",
+  "Guided by responsibility.": "जिम्मेदारीसँ निर्देशित।",
+  "United by purpose.": "उद्देश्यसँ एकजुट।",
+  "Director of Aman Mithila Seva Foundation": "अमन मिथिला सेवा फाउंडेशनक निदेशक",
+  "What guides us.": "हमरा की मार्गदर्शन दैत अछि।",
+  "What defines us.": "हमर पहचान की अछि।",
+  "A vision that reaches": "एहन दृष्टि जे पहुँचैत अछि",
+  "across India.": "पूरा भारतमे।",
+  "The foundation's stated area of operation is the whole of India. Its work is intended to contribute to social welfare and community development across the country.":
+    "फाउंडेशनक घोषित कार्यक्षेत्र पूरा भारत अछि। एकर काज देशभरिमे समाज कल्याण आ सामुदायिक विकासमे योगदान देबाक उद्देश्य रखैत अछि।",
+  "AREA OF OPERATION": "कार्य क्षेत्र",
+  "Whole of India": "पूरा भारत",
+  INDIA: "भारत",
+  "Be part of a journey": "एकटा यात्राक हिस्सा बनू",
+  "built on service.": "जे सेवापर आधारित अछि।",
+  "Connect with Aman Mithila Seva Foundation to learn more about its purpose and explore opportunities for collaboration.":
+    "अमन मिथिला सेवा फाउंडेशनक उद्देश्य जानबाक आ सहयोगक अवसर खोजबाक लेल संपर्क करू।",
+  "Discover What We Do": "हमर काज जानू",
+  "About this article": "एहि लेखक बारेमे",
+  "This article shares general information and the foundation's stated areas of interest. Proposed activities should not be interpreted as completed projects or verified impact.":
+    "ई लेख सामान्य जानकारी आ फाउंडेशनक घोषित रुचिक क्षेत्रसभ बतबैत अछि। प्रस्तावित गतिविधिकेँ पूरा भेल परियोजना वा सत्यापित प्रभाव नहि मानू।",
+  "Stories, Ideas & Perspectives": "कथा, विचार आ दृष्टिकोण",
+  "Explore perspectives on social welfare, education, healthcare, women's welfare and the cultural heritage of Mithila.":
+    "समाज कल्याण, शिक्षा, स्वास्थ्य सेवा, महिला कल्याण आ मिथिलाक सांस्कृतिक धरोहरसँ जुड़ल विचार जानू।",
+  "Knowledge & awareness": "ज्ञान आ जागरूकता",
+  "Foundation perspectives": "फाउंडेशनक दृष्टिकोण",
+  "Community members gathered outdoors for a discussion": "बाहर चर्चा लेल जुटल समुदाय सदस्य",
+  "Community perspectives": "सामुदायिक दृष्टिकोण",
+  "Ideas for a stronger tomorrow": "मजबूत भविष्य लेल विचार",
+  Read: "पढ़ू",
+  "Try another search term or select a different category.":
+    "दोसर शब्द खोजू वा अलग श्रेणी चुनू।",
+  "Stories that inspire positive change.": "सकारात्मक बदलाव लेल प्रेरित करयवला कथा।",
+  "Visit our website for future articles and verified foundation updates.":
+    "आगाँक लेख आ फाउंडेशनक सत्यापित जानकारी लेल हमर वेबसाइट देखू।",
+  "Every meaningful journey begins with a": "हर सार्थक यात्रा शुरू होइत अछि",
+  "conversation.": "एकटा बातचीतसँ।",
+  "Whether you want to learn about our work, explore ways to contribute, or simply say hello, we're always happy to connect.":
+    "अहाँ हमर काज जानय चाहैत छी, योगदानक तरीका खोजय चाहैत छी वा बस नमस्कार कहय चाहैत छी—हम अहाँसँ जुड़ि प्रसन्न होयब।",
+  "Start a conversation": "बातचीत शुरू करू",
+  "Explore contact details": "संपर्क विवरण देखू",
+  "Children smiling together": "संगहि मुस्कुराइत बच्चासभ",
+  "A little conversation can create a big change.": "छोट बातचीत पैघ बदलाव आनि सकैत अछि।",
+  "There are many ways to": "जुड़बाक बहुत रास तरीका अछि",
+  "connect.": "संपर्क करबाक।",
+  "Every connection starts somewhere. Choose the way that works best for you and let's take the first step together.":
+    "हर जुड़ाव कतहु ने कतहु शुरू होइत अछि। अपन लेल नीक तरीका चुनू आ पहिल कदम संगहि उठाबी।",
+  "How can we": "हम अहाँक",
+  "help you?": "कोना मदद क' सकैत छी?",
+  "We'd love to understand what brings you here. Whether it's a question, a volunteering idea, or a possible collaboration, this is a good place to begin.":
+    "अहाँ एतय किए आएल छी, ई बुझबाक हम चाहब। प्रश्न, स्वयंसेवाक विचार वा संभावित सहयोग—शुरुआत लेल ई नीक जगह अछि।",
+  "Your trust matters": "अहाँक भरोसा महत्वपूर्ण अछि",
+  "Your enquiry will be emailed to the foundation. Please avoid including sensitive personal information.":
+    "अहाँक पूछताछ ईमेल द्वारा फाउंडेशन लग पठाओल जाएत। कृपया संवेदनशील निजी जानकारी नहि लिखू।",
+  TO: "प्रति",
+  "Aman Mithila Seva Foundation": "अमन मिथिला सेवा फाउंडेशन",
+  "Contact form": "संपर्क फॉर्म",
+  "Your name": "अहाँक नाम",
+  "Email address": "ईमेल पता",
+  "you@example.com": "you@example.com",
+  Subject: "विषय",
+  "Your message": "अहाँक संदेश",
+  "Your details will be used to respond to your enquiry. Please don't include sensitive personal information.":
+    "अहाँक विवरणक उपयोग पूछताछक जवाब देबाक लेल कएल जाएत। कृपया संवेदनशील निजी जानकारी नहि लिखू।",
+  "Get directions": "रास्ता देखू",
+  "Aman Mithila Seva Foundation registered office location":
+    "अमन मिथिला सेवा फाउंडेशनक पंजीकृत कार्यालयक पता",
+  "Get in touch": "संपर्क करू",
+  "The foundation's registered office is located at": "फाउंडेशनक पंजीकृत कार्यालय एतय स्थित अछि",
+  "Every conversation, every idea, and every helping hand can become part of something meaningful. We'd be glad to hear from you.":
+    "हर बातचीत, हर विचार आ मददक हर हाथ सार्थक प्रयासक हिस्सा बनि सकैत अछि। अहाँक बात सुनि हमरा खुशी होयत।",
+  "Get involved": "जुड़ू",
+  "Our Gallery": "हमर चित्र दीर्घा",
+  "Stories, Culture": "कथा, संस्कृति",
+  "& Community": "आ समुदाय",
+  "A visual space celebrating community, learning, well-being and the cultural roots that inspire our foundation.":
+    "समुदाय, शिक्षा, कल्याण आ फाउंडेशनकेँ प्रेरित करयवला सांस्कृतिक जड़िक उत्सव मनबैत चित्र दीर्घा।",
+  Culture: "संस्कृति",
+  Connection: "जुड़ाव",
+  "Mithila folk art depicting a community beneath a tree": "गाछ तर समुदाय देखबैत मिथिलाक लोककला",
+  "Art, culture and community": "कला, संस्कृति आ समुदाय",
+  "About these photographs": "एहि तस्वीरसभक बारेमे",
+  "Images are illustrative and may not depict a specific completed foundation programme.":
+    "ई चित्र उदाहरण लेल अछि; संभव अछि जे ई फाउंडेशनक कोनो खास पूरा भेल कार्यक्रम नहि देखबैत हो।",
+  "Visual Collection": "चित्र संग्रह",
+  "Our Cultural Roots": "हमर सांस्कृतिक जड़ि",
+  "Previous image": "पिछला तस्वीर",
+  "Next image": "अगिला तस्वीर",
+  "What we do": "हमर काज",
+  "Small steps.": "छोट कदम।",
+  "Meaningful change.": "सार्थक बदलाव।",
+  "Our work focuses on areas that can help individuals, children and communities move towards a better future.":
+    "हमर काज ओहि क्षेत्रसभपर केंद्रित अछि जे व्यक्ति, बच्चा आ समुदायकेँ बेहतर भविष्य दिस बढ़यमे मदद करैत अछि।",
+  "Learn about": "एहि बारेमे जानू",
+  "Know More": "आओर जानू",
+  "Be part of the change": "बदलावक हिस्सा बनू",
+  "Every contribution": "हर योगदान",
+  "deserves transparency.": "पारदर्शिता योग्य अछि।",
+  "Meaningful change begins with compassion, commitment and collective effort. Explore the areas where Aman Mithila Seva Foundation aims to make a difference.":
+    "सार्थक बदलावक शुरुआत करुणा, प्रतिबद्धता आ सामूहिक प्रयाससँ होइत अछि। ओहि क्षेत्रसभकेँ देखू जतय अमन मिथिला सेवा फाउंडेशन बदलाव आनय चाहैत अछि।",
+  "Explore contribution details": "योगदानक विवरण देखू",
+  "Together for good": "भलाई लेल संगहि",
+  "Building stronger communities": "मजबूत समुदाय बनायब",
+  "Support with purpose": "उद्देश्यपूर्ण सहयोग",
+  "Help good work": "नीक काजकेँ मदद करू",
+  "take root.": "जड़ि पकड़य दिअ।",
+  "We believe every meaningful effort starts with a shared intention to make life better for others. Learn about our focus areas and stay connected with our work.":
+    "हम मानैत छी जे हर सार्थक प्रयास दोसरक जीवन बेहतर बनयबाक साझा इच्छासँ शुरू होइत अछि। हमर कार्यक्षेत्र जानू आ काजसँ जुड़ल रहू।",
+  "Transparent communication and responsible engagement matter to us.":
+    "पारदर्शी संवाद आ जिम्मेदार सहभागिता हमरा लेल महत्वपूर्ण अछि।",
+  "Contribution preview": "योगदानक पूर्वावलोकन",
+  "Choose an amount": "राशि चुनू",
+  "Enter a custom amount": "अपन मनपसंद राशि लिखू",
+  "Custom amount (INR)": "मनपसंद राशि (INR)",
+  "Enter amount": "राशि लिखू",
+  "Contribution frequency preview": "योगदानक आवृत्तिक पूर्वावलोकन",
+  "Your selection preview": "अहाँक चयनक पूर्वावलोकन",
+  "Selected amount": "चुनल गेल राशि",
+  Frequency: "आवृत्ति",
+  "This is an illustrative selection only. Online donations are not currently enabled. Please do not transfer funds to unofficial accounts or payment links.":
+    "ई केवल उदाहरण लेल चयन अछि। ऑनलाइन दान एखन उपलब्ध नहि अछि। कृपया अनधिकृत खाता वा भुगतान लिंक पर राशि नहि पठाउ।",
+  "Donation facility coming soon": "दान सुविधा जल्दे शुरू होयत",
+  "More than financial support": "केवल आर्थिक सहयोग नहि",
+  "Support can take": "सहयोगक रूप भ' सकैत अछि",
+  "more than one form.": "अनेक प्रकार।",
+  "Online donations are not enabled yet. In the meantime, learn about the foundation, explore volunteering, or connect with the team about a partnership.":
+    "ऑनलाइन दान एखन शुरू नहि भेल अछि। एहि बीच फाउंडेशनक बारेमे जानू, स्वयंसेवा देखू वा साझेदारी लेल टीमसँ संपर्क करू।",
+  "Trust & transparency": "भरोसा आ पारदर्शिता",
+  "Trust is built": "भरोसा बनैत अछि",
+  "through clarity.": "स्पष्टतासँ।",
+  "We believe responsible community engagement begins with openness. We aim to communicate clearly about our work, objectives and official channels.":
+    "हम मानैत छी जे जिम्मेदार सामुदायिक सहभागिताक शुरुआत खुलापनसँ होइत अछि। हम अपन काज, उद्देश्य आ आधिकारिक माध्यमक बारेमे स्पष्ट जानकारी देबाक प्रयास करैत छी।",
+  "Change begins with": "बदलावक शुरुआत होइत अछि",
+  "coming together.": "एकसाथ अयलासँ।",
+  "Discover our foundation, understand our objectives and connect with us to learn more about our work.":
+    "हमर फाउंडेशनकेँ जानू, उद्देश्य बुझू आ हमर काजक बारेमे आओर जानबाक लेल संपर्क करू।",
+  "Be Part of Positive Change": "सकारात्मक बदलावक हिस्सा बनू",
+  "Together, We Can Build a More Inclusive Tomorrow": "संगहि हमसभ बेसी समावेशी भविष्य बना सकैत छी",
+  "Meaningful social change begins with people who care. Discover how you may be able to contribute to the objectives of Aman Mithila Seva Foundation.":
+    "सार्थक सामाजिक बदलावक शुरुआत चिंतित लोकसभसँ होइत अछि। जानू जे अहाँ अमन मिथिला सेवा फाउंडेशनक उद्देश्यसभमे कोना योगदान द' सकैत छी।",
+  "Become a Volunteer": "स्वयंसेवक बनू",
+  "Explore Partnerships": "साझेदारी देखू",
+  "People working together in a community setting": "समुदायमे संगहि काज करैत लोक",
+  "Participation. Partnership. Purpose.": "सहभागिता। साझेदारी। उद्देश्य।",
+  "Ways to Participate": "सहभागिताक तरीका",
+  "Find Your Way to Make a Difference": "बदलाव आनबाक अपन तरीका खोजू",
+  "Whether you contribute your time, professional expertise or organisational support, every responsible contribution can help strengthen a shared mission.":
+    "अहाँ समय, पेशेवर विशेषज्ञता वा संस्थागत सहयोग दिअ—हर जिम्मेदार योगदान साझा मिशनकेँ मजबूत क' सकैत अछि।",
+  "Children learning together": "संगहि सीखैत बच्चासभ",
+  "Our Areas of Focus": "हमर कार्यक्षेत्र",
+  "Be Connected to Work That Matters": "महत्वपूर्ण काजसँ जुड़ू",
+  "The foundation's objectives include working towards social welfare across India, with cultural roots in the Mithila region.":
+    "फाउंडेशनक उद्देश्य भारत भरिमे समाज कल्याण लेल काज करब अछि, जकर सांस्कृतिक जड़ि मिथिला क्षेत्रमे अछि।",
+  "Education and learning opportunities": "शिक्षा आ सीखबाक अवसर",
+  "Healthcare and wellbeing": "स्वास्थ्य सेवा आ कल्याण",
+  "Other social services": "अन्य सामाजिक सेवा",
+  "These are focus areas and proposed objectives, not a representation of completed programmes.":
+    "ई कार्यक्षेत्र आ प्रस्तावित उद्देश्य अछि, पूरा भेल कार्यक्रमक विवरण नहि।",
+  "How We Aim to Work": "हम कोना काज करबाक सोचैत छी",
+  "Participation With Purpose": "उद्देश्यपूर्ण सहभागिता",
+  "Start a Conversation": "बातचीत शुरू करू",
+  "Have an Idea or Want to Collaborate?": "कोनो विचार अछि वा सहयोग करय चाहैत छी?",
+  "Explore the available participation routes and learn more about the foundation.":
+    "उपलब्ध सहभागिताक तरीका देखू आ फाउंडेशनक बारेमे बेसी जानू।",
+  "Visit Contact Page": "संपर्क पृष्ठ देखू",
+  "Tell us about": "हमरा बताउ",
+  "your interest.": "अहाँक रुचिक बारेमे।",
+  "Share a little about your interests and experience. Our team will review your enquiry and follow up with you.":
+    "अपन रुचि आ अनुभवक बारेमे किछु बताउ। हमर टीम अहाँक पूछताछ देखत आ फेर संपर्क करत।",
+  "People working together in a volunteering activity": "स्वयंसेवाक गतिविधिमे संगहि काज करैत लोक",
+  "The Living Heritage": "जीवंत धरोहर",
+  "of Mithila": "मिथिलाक",
+  "Rooted in the cultural identity of Mithila, we recognise the importance of preserving traditions, celebrating creativity and passing cultural knowledge to future generations.":
+    "मिथिलाक सांस्कृतिक पहिचानसँ जुड़ल हम परंपरा बचेनाइ, रचनात्मकताक उत्सव मनौनाइ आ सांस्कृतिक ज्ञान अगिला पीढ़ी तक पहुँचेनाइ महत्वपूर्ण मानैत छी।",
+  "Decorative artwork representing artistic expression": "कलात्मक अभिव्यक्ति देखबैत सजावटी कला",
+  Tradition: "परंपरा",
+  Creativity: "रचनात्मकता",
+  Identity: "पहिचान",
+  Mithila: "मिथिला",
+  "A Heritage of Art, Stories and Shared Traditions": "कला, कथाक आ साझा परंपराक धरोहर",
+  "Mithila is a culturally distinctive region associated with northern Bihar and adjoining parts of Nepal. Its identity is reflected in its languages, literature, festivals, customs, traditional knowledge and artistic practices.":
+    "मिथिला उत्तरी बिहार आ नेपालक सटल क्षेत्रसभसँ जुड़ल विशिष्ट सांस्कृतिक क्षेत्र अछि। एकर पहिचान भाषा, साहित्य, पर्व-त्योहार, रीति-रिवाज, पारंपरिक ज्ञान आ कलात्मक अभ्याससभमे देखाइत अछि।",
+  "The region is especially recognised for Madhubani painting, a traditional art form with distinctive patterns, detailed compositions and themes drawn from nature, daily life and cultural narratives.":
+    "ई क्षेत्र खास क' मधुबनी चित्रकलाक लेल प्रसिद्ध अछि, जे विशिष्ट आकृति, बारीक रचना आ प्रकृति, दैनिक जीवन तथा सांस्कृतिक कथासँ प्रेरित विषयवला पारंपरिक कला अछि।",
+  "Aman Mithila Seva Foundation acknowledges these cultural roots as an important part of its identity and seeks to encourage awareness and appreciation of Mithila's heritage.":
+    "अमन मिथिला सेवा फाउंडेशन एहि सांस्कृतिक जड़िसभकेँ अपन पहिचानक महत्वपूर्ण हिस्सा मानैत अछि आ मिथिलाक धरोहरक प्रति जागरूकता आ सम्मान बढ़ेबाक प्रयास करैत अछि।",
+  "An introduction to selected artistic and cultural expressions associated with the region.":
+    "एहि क्षेत्रसँ जुड़ल चुनल कलात्मक आ सांस्कृतिक अभिव्यक्तिसभक परिचय।",
+  "The photographs on this page are illustrative stock imagery, not verified photographs of traditional Mithila artwork.":
+    "एहि पृष्ठक तस्वीर उदाहरण लेल अछि; ई पारंपरिक मिथिला कलाक सत्यापित तस्वीर नहि अछि।",
+  "Keeping Cultural Identity Meaningful": "सांस्कृतिक पहिचानकेँ अर्थपूर्ण बनौने रहब",
+  "Our roots connect us to our past, while our values guide the future we hope to build.":
+    "हमर जड़ि हमरा अतीतसँ जोड़ैत अछि, आ हमर मूल्य ओहि भविष्यक बाट देखबैत अछि जे हम बनयबाक आशा करैत छी।",
+  "Learn more about the foundation, its objectives and its proposed areas of social development.":
+    "फाउंडेशन, एकर उद्देश्य आ सामाजिक विकासक प्रस्तावित क्षेत्रसभक बारेमे बेसी जानू।",
+  "Stories from our community": "हमर समुदायक कथा",
+  "Show previous story": "पिछली कथा देखाउ",
+  "Show next story": "अगिला कथा देखाउ",
+  "Previous story": "पिछली कथा",
+  "Next story": "अगिला कथा",
+  "Go to story": "कथा पर जाउ",
+  "Join 1000 people building a better tomorrow.": "बेहतर भविष्य बनबैत 1000 लोकसभसँ जुड़ू।",
+  "One Child.": "एक बच्चा।",
+  "One Teacher.": "एक शिक्षक।",
+  "One Book.": "एक किताब।",
+  "Can change the world.": "दुनिया बदलि सकैत अछि।",
+  "Students showing improved academic performance.": "बेहतर शैक्षणिक प्रदर्शन करैत विद्यार्थी।",
+  "Foundation stories and hero": "फाउंडेशनक कथा आ मुख्य परिचय",
+  "Story slide navigation": "कथा स्लाइड नेविगेशन",
+  "ROOTED IN COMMUNITY": "समुदायमे जड़ि",
+  "Care today.": "आइ देखभाल।",
+  "Brighter futures tomorrow.": "काल्हि उज्ज्वल भविष्य।",
+  "From learning and wellbeing to community support, progress begins by listening, standing together and making room for possibility.":
+    "शिक्षा आ कल्याणसँ ल' क' सामुदायिक सहयोग धरि, प्रगतिक शुरुआत सुनब, संगहि ठाढ़ होयब आ संभावना लेल जगह बनेबासँ होइत अछि।",
+  "A shared effort can make room for a brighter tomorrow.":
+    "साझा प्रयास उज्ज्वल भविष्यक बाट खोलि सकैत अछि।",
+  "These figures describe the foundation's programme framework and proposed work, not completed beneficiary outcomes.":
+    "ई आँकड़ा फाउंडेशनक कार्यक्रम रूपरेखा आ प्रस्तावित काज बतबैत अछि, पूरा भेल लाभार्थी परिणाम नहि।",
+  "Explore this heritage": "ई धरोहर देखू",
+  "Preserving Mithila's Heritage, Celebrating Its Identity.":
+    "मिथिलाक धरोहर बचाबी, एकर पहिचानक उत्सव मनाबी।",
+  "Discover the traditions, artistic expressions and cultural roots that make Mithila a living heritage worth celebrating and preserving.":
+    "ओहि परंपरा, कलात्मक अभिव्यक्ति आ सांस्कृतिक जड़िसभकेँ जानू जे मिथिलाकेँ उत्सव आ संरक्षण योग्य जीवंत धरोहर बनबैत अछि।",
+  "Explore Mithila Heritage": "मिथिलाक धरोहर देखू",
+  "The Timeless Heritage of Mithila.": "मिथिलाक शाश्वत धरोहर।",
+  "Madhubani art, festivals, folk music and traditional crafts of Mithila":
+    "मिथिलाक मधुबनी कला, पर्व-त्योहार, लोकसंगीत आ पारंपरिक शिल्प",
+  "Mithila heritage highlights": "मिथिलाक धरोहरक खास बात",
+  "A celebration of Mithila's art, traditions, music and cultural identity.":
+    "मिथिलाक कला, परंपरा, संगीत आ सांस्कृतिक पहिचानक उत्सव।",
+  "A future where every life matters.": "एहन भविष्य जतय हर जीवन महत्वपूर्ण अछि।",
+  "We envision a society where compassion, opportunity and collective responsibility help every individual move towards a life of dignity.":
+    "हम एहन समाजक कल्पना करैत छी जतय करुणा, अवसर आ सामूहिक जिम्मेदारी हर व्यक्तिकेँ सम्मानपूर्ण जीवन दिस बढ़यमे मदद करैत अछि।",
+  "Meaningful change begins when we work together.":
+    "सार्थक बदलाव संगहि काज करबासँ शुरू होइत अछि।",
+  "Rooted in compassion. Guided by purpose. Open to all.":
+    "करुणामे जड़ि। उद्देश्यसँ निर्देशित। सभ लेल खुलल।",
+  "A few helpful answers to questions you may have about the foundation and how you can connect with us.":
+    "फाउंडेशन आ हमरा संग जुड़बाक तरीकासभक बारेमे अहाँक संभावित प्रश्नक किछु उपयोगी उत्तर।",
+  "Contact our team": "हमर टीमसँ संपर्क करू",
+  "Artistic creative work": "कलात्मक रचनात्मक काज",
+  "See How Lives Are Changing": "देखू, जीवन कोना बदलि रहल अछि",
+  "We believe stronger communities grow when people have access to opportunity, care and support. Our work is centred around five areas of social welfare.":
+    "हम मानैत छी जे अवसर, देखभाल आ सहयोग भेटलासँ समुदाय मजबूत होइत अछि। हमर काज समाज कल्याणक पाँच क्षेत्रसभपर केंद्रित अछि।",
+  "Illustrative stock photograph of people connecting at a community gathering":
+    "सामुदायिक मिलनमे लोकसभक जुड़ाव देखबैत सांकेतिक तस्वीर",
+  Foundation: "फाउंडेशन",
+  "Women Welfare": "महिला कल्याण",
+  "Why community participation, compassion and long-term commitment matter when working towards a more inclusive society.":
+    "समावेशी समाज लेल काज करैत समय सामुदायिक सहभागिता, करुणा आ दीर्घकालीन प्रतिबद्धता किएक महत्वपूर्ण अछि।",
+  "Strong communities are built when people participate, support one another and work together towards shared goals. Social service is not only about providing assistance. It is also about understanding local needs and creating opportunities for people to contribute.":
+    "जखन लोकसभ भाग लैत छथि, एक-दोसरक सहयोग करैत छथि आ साझा लक्ष्य लेल संगहि काज करैत छथि, तखन मजबूत समुदाय बनैत अछि। सामाजिक सेवा केवल सहायता देब नहि, बल्कि स्थानीय आवश्यकता बुझब आ लोकसभ लेल योगदानक अवसर बनायब सेहो अछि।",
+  "Community participation helps ensure that initiatives are relevant to the people they are intended to support. Listening to local voices can help identify challenges, priorities and practical solutions.":
+    "सामुदायिक सहभागिता सुनिश्चित करैत अछि जे पहल ओहि लोकसभ लेल उपयोगी हो, जिनका सहयोग देबाक उद्देश्य अछि। स्थानीय लोकक बात सुनलासँ चुनौती, प्राथमिकता आ व्यावहारिक समाधान चिन्हबाक मदद भेटैत अछि।",
+  "A people-centred approach": "लोक-केंद्रित दृष्टिकोण",
+  "A people-centred approach begins with dignity, inclusion and respect. Every individual should have the opportunity to access essential services and participate in community life.":
+    "लोक-केंद्रित दृष्टिकोण सम्मान, समावेशन आ आदरसँ शुरू होइत अछि। प्रत्येक व्यक्तिकेँ जरूरी सेवासभ तक पहुँच आ सामुदायिक जीवनमे भाग लेबाक अवसर भेटबाक चाही।",
+  "Organisations working in social welfare can support this approach by developing responsible programmes, building partnerships and maintaining transparency in their work.":
+    "समाज कल्याणमे काज करयवला संगठन जिम्मेदार कार्यक्रम बनाक', साझेदारी क' आ अपन काजमे पारदर्शिता रखि एहि दृष्टिकोणकेँ सहयोग द' सकैत अछि।",
+  "Working towards inclusive development": "समावेशी विकासक दिशा मे काज",
+  "Education, healthcare, child welfare and women's welfare are interconnected areas of social development. Progress in one area can support positive change in others.":
+    "शिक्षा, स्वास्थ्य सेवा, बाल कल्याण आ महिला कल्याण सामाजिक विकासक परस्पर जुड़ल क्षेत्र अछि। एकटा क्षेत्रक प्रगति आन क्षेत्रमे सकारात्मक बदलावकेँ सहयोग द' सकैत अछि।",
+  "Aman Mithila Seva Foundation aims to work towards these areas through planned social welfare initiatives across India.":
+    "अमन मिथिला सेवा फाउंडेशन भारत भरिमे नियोजित समाज कल्याण पहलसभक माध्यमे एहि क्षेत्रसभमे काज करबाक लक्ष्य रखैत अछि।",
+  "Why Access to Education Matters for Every Child": "हर बच्चा लेल शिक्षाक पहुँच किएक जरूरी अछि",
+  "Understanding how accessible, inclusive and supportive learning environments can help children build a stronger future.":
+    "सुलभ, समावेशी आ सहयोगी शिक्षण वातावरण बच्चासभकेँ मजबूत भविष्य बनेबामे कोना मदद करैत अछि, से बुझू।",
+  "Education creates opportunities": "शिक्षा अवसर बनबैत अछि",
+  "Education gives children the knowledge and skills to understand the world around them. It can help them develop confidence, communicate effectively and make informed decisions.":
+    "शिक्षा बच्चासभकेँ अपन आसपासक दुनिया बुझबाक ज्ञान आ कौशल दैत अछि। ई आत्मविश्वास, प्रभावी संवाद आ सोचि-समझि निर्णय लेबाक क्षमता बढ़ेबामे मदद क' सकैत अछि।",
+  "Access to education should not depend on a child's background, location or economic circumstances.":
+    "शिक्षाक पहुँच बच्चाक पृष्ठभूमि, स्थान वा आर्थिक स्थितिपर निर्भर नहि होयबाक चाही।",
+  "Learning beyond the classroom": "कक्षासँ बाहर सेहो सीखब",
+  "A supportive learning environment includes more than textbooks and classrooms. Encouragement, safety, curiosity and access to learning resources all contribute to a child's development.":
+    "सहयोगी शिक्षण वातावरण केवल किताब आ कक्षातक सीमित नहि अछि। प्रोत्साहन, सुरक्षा, जिज्ञासा आ सीखबाक संसाधन तक पहुँच बच्चाक विकासमे योगदान दैत अछि।",
+  "Families, educators and communities can work together to encourage regular learning and help children overcome barriers to education.":
+    "परिवार, शिक्षक आ समुदाय नियमित सीखबाक प्रोत्साहन देबाक आ बच्चासभक शिक्षाक बाधा दूर करबाक लेल संगहि काज क' सकैत छथि।",
+  "A commitment to educational welfare": "शैक्षिक कल्याणक प्रति प्रतिबद्धता",
+  "Educational welfare is one of the focus areas of Aman Mithila Seva Foundation. The foundation intends to explore initiatives that support learning opportunities and educational inclusion.":
+    "शैक्षिक कल्याण अमन मिथिला सेवा फाउंडेशनक कार्यक्षेत्रमे सँ एक अछि। फाउंडेशन सीखबाक अवसर आ शैक्षिक समावेशनकेँ सहयोग देनिहार पहलसभक संभावना देखय चाहैत अछि।",
+  "Community Health: The Foundation of Wellbeing": "सामुदायिक स्वास्थ्य: कल्याणक आधार",
+  "A look at awareness, prevention and the importance of making healthcare information easier to understand.":
+    "जागरूकता, रोकथाम आ स्वास्थ्य जानकारीकेँ सहज रूपेँ बुझबाक महत्वपर एक नजर।",
+  "Health is part of everyday life": "स्वास्थ्य रोजमर्रा जीवनक हिस्सा अछि",
+  "Health and wellbeing influence how individuals learn, work and participate in their communities. Access to reliable health information can help people make informed choices.":
+    "स्वास्थ्य आ कल्याण व्यक्ति केना सीखैत, काज करैत आ समुदायमे भाग लैत छथि, एहि पर असर करैत अछि। भरोसेमंद स्वास्थ्य जानकारी लोकसभकेँ सोचि-समझि विकल्प चुनयमे मदद करैत अछि।",
+  "Awareness, timely medical guidance and appropriate healthcare services all have an important role in community wellbeing.":
+    "जागरूकता, समय पर चिकित्सा सलाह आ उचित स्वास्थ्य सेवा—ई सभ सामुदायिक कल्याणमे महत्वपूर्ण भूमिका निभबैत अछि।",
+  "The role of awareness": "जागरूकताक भूमिका",
+  "Clear and accessible information can help communities better understand preventive healthcare, hygiene and the importance of seeking qualified medical advice when needed.":
+    "स्पष्ट आ सुलभ जानकारी समुदायसभकेँ रोकथाम आधारित स्वास्थ्य सेवा, स्वच्छता आ जरूरत पड़लापर योग्य चिकित्सा सलाह लेबाक महत्व नीक जकाँ बुझयमे मदद करैत अछि।",
+  "Health awareness activities should be responsible, evidence-informed and respectful of individual circumstances.":
+    "स्वास्थ्य जागरूकता गतिविधि जिम्मेदार, प्रमाण आधारित आ प्रत्येक व्यक्तिक परिस्थिति प्रति सम्मानपूर्ण होयबाक चाही।",
+  "Healthcare is a proposed focus area of Aman Mithila Seva Foundation. The foundation aims to explore responsible initiatives that contribute to awareness and access to healthcare support.":
+    "स्वास्थ्य सेवा अमन मिथिला सेवा फाउंडेशनक प्रस्तावित कार्यक्षेत्र अछि। फाउंडेशन जागरूकता आ स्वास्थ्य सहयोग तक पहुँच बढ़ेबाक जिम्मेदार पहलसभक संभावना देखय चाहैत अछि।",
+  "Celebrating the Cultural Heritage of Mithila": "मिथिलाक सांस्कृतिक धरोहरक उत्सव",
+  "Discover the importance of preserving Mithila's artistic traditions, cultural expressions and community knowledge.":
+    "मिथिलाक कलात्मक परंपरा, सांस्कृतिक अभिव्यक्ति आ सामुदायिक ज्ञान बचेनाइ किएक जरूरी अछि, से जानू।",
+  "A rich cultural identity": "समृद्ध सांस्कृतिक पहिचान",
+  "Mithila is associated with a distinctive cultural identity expressed through art, traditions, language, stories and community practices.":
+    "मिथिलाक विशिष्ट सांस्कृतिक पहिचान कला, परंपरा, भाषा, कथा आ सामुदायिक रीति-रिवाजमे देखाइत अछि।",
+  "Cultural heritage connects generations. It helps communities understand their roots while sharing their traditions with a wider audience.":
+    "सांस्कृतिक धरोहर पीढ़ीसभकेँ जोड़ैत अछि। ई समुदायसभकेँ अपन जड़ि बुझय आ परंपरा व्यापक लोक धरि पहुँचाबयमे मदद करैत अछि।",
+  "The significance of Mithila art": "मिथिला कलाक महत्व",
+  "Madhubani painting is one of the best-known artistic traditions associated with the Mithila region. Its visual language includes expressive patterns, natural motifs and themes drawn from cultural life.":
+    "मधुबनी चित्रकला मिथिला क्षेत्रक प्रसिद्ध कलात्मक परंपरासभमे सँ एक अछि। एकर दृश्य भाषा मे भावपूर्ण आकृति, प्राकृतिक रूपांकन आ सांस्कृतिक जीवनसँ जुड़ल विषय शामिल अछि।",
+  "Supporting cultural awareness and respecting traditional knowledge can contribute to the continued appreciation of these artistic practices.":
+    "सांस्कृतिक जागरूकता आ पारंपरिक ज्ञानक सम्मान एहि कलात्मक परंपरासभक निरंतर सराहनामे योगदान द' सकैत अछि।",
+  "Preserving heritage for future generations": "आगाँक पीढ़ी लेल धरोहर बचेनाइ",
+  "Cultural preservation can involve documentation, learning opportunities, intergenerational exchange and platforms that help traditional artists and knowledge holders share their work.":
+    "सांस्कृतिक संरक्षणमे दस्तावेजीकरण, सीखबाक अवसर, पीढ़ीसभक बीच ज्ञान-विनिमय आ पारंपरिक कलाकार तथा जानकार लोकसभकेँ अपन काज साझा करबाक मंच शामिल भ' सकैत अछि।",
+  "Aman Mithila Seva Foundation recognises its cultural roots in the Mithila region and aims to support awareness of this heritage.":
+    "अमन मिथिला सेवा फाउंडेशन मिथिला क्षेत्रमे अपन सांस्कृतिक जड़ि मानैत अछि आ एहि धरोहरक प्रति जागरूकता बढ़ेबाक लक्ष्य रखैत अछि।",
+  "Supporting Women and Building Inclusive Communities": "महिलासभक सहयोग आ समावेशी समुदाय निर्माण",
+  "Why dignity, equal opportunity, participation and access to resources are important for women's welfare.":
+    "महिला कल्याण लेल सम्मान, समान अवसर, सहभागिता आ संसाधन तक पहुँच किएक जरूरी अछि।",
+  "Inclusion begins with opportunity": "समावेशनक शुरुआत अवसरसँ",
+  "Inclusive communities recognise the abilities, experiences and contributions of women. Equal access to opportunities can strengthen families, workplaces and society.":
+    "समावेशी समुदाय महिलासभक क्षमता, अनुभव आ योगदानकेँ मान्यता दैत अछि। अवसरसभ तक समान पहुँच परिवार, कार्यस्थल आ समाजकेँ मजबूत क' सकैत अछि।",
+  "Women's welfare includes access to education, health information, safety, participation and opportunities for personal and economic development.":
+    "महिला कल्याणमे शिक्षा, स्वास्थ्य जानकारी, सुरक्षा, सहभागिता आ व्यक्तिगत तथा आर्थिक विकासक अवसर तक पहुँच शामिल अछि।",
+  "The importance of support systems": "सहयोग प्रणालीक महत्व",
+  "Supportive networks, accessible information and community participation can help women navigate barriers and make informed decisions.":
+    "सहयोगी नेटवर्क, सुलभ जानकारी आ सामुदायिक सहभागिता महिलासभकेँ बाधा पार करय आ सोचि-समझि निर्णय लेबामे मदद क' सकैत अछि।",
+  "Programmes should be designed with respect for individual needs and should encourage meaningful participation rather than making assumptions about communities.":
+    "कार्यक्रम व्यक्ति विशेषक जरूरतक सम्मान करैत बनयबाक चाही आ समुदाय बारे अनुमान लगयबाक बदला सार्थक सहभागिताकेँ प्रोत्साहित करबाक चाही।",
+  "Our proposed focus": "हमर प्रस्तावित कार्यक्षेत्र",
+  "Women's welfare is one of the foundation's proposed focus areas. Future initiatives will be developed with attention to community needs, responsible partnerships and practical implementation.":
+    "महिला कल्याण फाउंडेशनक प्रस्तावित कार्यक्षेत्रसभमे सँ एक अछि। आगाँक पहल समुदायकेँ जरूरत, जिम्मेदार साझेदारी आ व्यावहारिक कार्यान्वयन ध्यानमे राखि विकसित कएल जाएत।",
+  Health: "स्वास्थ्य",
+  "Promoting awareness, access to essential health information and community well-being through proposed healthcare initiatives.":
+    "प्रस्तावित स्वास्थ्य पहलसभक माध्यमे जागरूकता, जरूरी स्वास्थ्य जानकारी तक पहुँच आ सामुदायिक कल्याण बढ़ायब।",
+  "A healthier community begins with awareness, access to information and support for people who need it.":
+    "स्वस्थ समुदायक शुरुआत जागरूकता, जानकारी तक पहुँच आ जरूरतमंद लोककेँ सहयोग देबासँ होइत अछि।",
+  "Encourage awareness of preventive healthcare and healthy living.":
+    "रोकथाम आधारित स्वास्थ्य सेवा आ स्वस्थ जीवनशैलीक जागरूकता बढ़ाउ।",
+  "Promote access to reliable health information.": "भरोसेमंद स्वास्थ्य जानकारी तक पहुँच बढ़ाउ।",
+  "Support community awareness around hygiene and sanitation.":
+    "स्वच्छता आ साफ-सफाई संबंधी सामुदायिक जागरूकता बढ़ाउ।",
+  "Explore initiatives that can help underserved communities connect with healthcare resources.":
+    "वंचित समुदायसभकेँ स्वास्थ्य संसाधनसँ जोड़यवला पहलसभक संभावना देखू।",
+  "Explore equitable access to preventive, diagnostic and affordable healthcare resources, including mobile services.":
+    "मोबाइल सेवा सहित रोकथाम, जाँच आ किफायती स्वास्थ्य संसाधन तक समान पहुँचक उपाय देखू।",
+  "Health awareness and education sessions.": "स्वास्थ्य जागरूकता आ शिक्षा सत्र।",
+  "Community discussions on hygiene, nutrition, sanitation, maternal and child health, and preventive care.":
+    "स्वच्छता, पोषण, साफ-सफाई, मातृ-बाल स्वास्थ्य आ रोकथाम आधारित देखभालपर सामुदायिक चर्चा।",
+  "Information-sharing initiatives about available healthcare resources.":
+    "उपलब्ध स्वास्थ्य संसाधनक जानकारी साझा करबाक पहल।",
+  "Individuals from underserved communities.": "वंचित समुदायसभक व्यक्ति।",
+  "Families requiring health awareness and information.":
+    "स्वास्थ्य जागरूकता आ जानकारी चाहयवला परिवार।",
+  "Children, women and older people who may benefit from community health education.":
+    "बच्चा, महिला आ बुजुर्ग, जे सामुदायिक स्वास्थ्य शिक्षासँ लाभ उठा सकैत छथि।",
+  "Encouraging learning opportunities, educational awareness and access to knowledge for children and young people.":
+    "बच्चा आ युवासभ लेल सीखबाक अवसर, शैक्षिक जागरूकता आ ज्ञान तक पहुँच बढ़ायब।",
+  "Education can open doors to opportunity. We aim to encourage learning, curiosity and access to knowledge.":
+    "शिक्षा अवसरक दुआर खोलि सकैत अछि। हम सीखब, जिज्ञासा आ ज्ञान तक पहुँचकेँ प्रोत्साहित करय चाहैत छी।",
+  "Encourage access to educational opportunities.": "शिक्षाक अवसर तक पहुँच बढ़ाउ।",
+  "Promote foundational learning and curiosity.": "बुनियादी सीखब आ जिज्ञासाकेँ बढ़ावा दिअ।",
+  "Support awareness of digital literacy and practical skills.":
+    "डिजिटल साक्षरता आ व्यावहारिक कौशलक जागरूकता बढ़ाउ।",
+  "Explore ways to reduce barriers that prevent children from learning.":
+    "बच्चासभक सीखबामे बाधा बनेनिहार कारण कम करबाक उपाय देखू।",
+  "Proposed educational awareness sessions.": "प्रस्तावित शैक्षिक जागरूकता सत्र।",
+  "Learning-support and mentoring initiatives.": "सीखबामे सहयोग आ मार्गदर्शनक पहल।",
+  "Digital literacy and basic computer awareness activities.":
+    "डिजिटल साक्षरता आ बुनियादी कंप्यूटर जागरूकता गतिविधि।",
+  "Children from underserved communities.": "वंचित समुदायसभक बच्चा।",
+  "Students who need additional learning support.":
+    "अतिरिक्त शैक्षिक सहयोग चाहयवला विद्यार्थी।",
+  "Young people interested in digital and practical skills.":
+    "डिजिटल आ व्यावहारिक कौशलमे रुचि रखयवला युवा।",
+  "Focusing on children's safety, development, awareness and access to supportive environments.":
+    "बच्चासभक सुरक्षा, विकास, जागरूकता आ सहयोगी वातावरण तक पहुँचपर ध्यान।",
+  "Every child deserves dignity, safety, care and an opportunity to grow in a supportive environment.":
+    "हर बच्चाकेँ सम्मान, सुरक्षा, देखभाल आ सहयोगी वातावरणमे बढ़बाक अवसर भेटबाक चाही।",
+  "Promote awareness of child rights, safety and well-being.":
+    "बाल अधिकार, सुरक्षा आ कल्याणक जागरूकता बढ़ाउ।",
+  "Encourage access to education and healthy development.":
+    "शिक्षा आ स्वस्थ विकास तक पहुँचकेँ प्रोत्साहित करू।",
+  "Support awareness among families and communities.":
+    "परिवार आ समुदायमे जागरूकता बढ़ाउ।",
+  "Explore child-focused community support initiatives.":
+    "बच्चा-केंद्रित सामुदायिक सहयोग पहलसभक संभावना देखू।",
+  "Child rights and safety awareness sessions.": "बाल अधिकार आ सुरक्षा जागरूकता सत्र।",
+  "Educational and developmental awareness activities.":
+    "शिक्षा आ विकास संबंधी जागरूकता गतिविधि।",
+  "Parent and caregiver awareness initiatives.":
+    "माता-पिता आ देखभाल करयवला लोक लेल जागरूकता पहल।",
+  "Families and caregivers.": "परिवार आ देखभाल करयवला लोक।",
+  "Communities seeking greater awareness of child welfare and safety.":
+    "बाल कल्याण आ सुरक्षा संबंधी बेसी जागरूकता चाहयवला समुदाय।",
+  "Encouraging awareness, learning, dignity and opportunities that can support women's participation and well-being.":
+    "महिलासभक सहभागिता आ कल्याणमे मदद करयवला जागरूकता, सीखब, सम्मान आ अवसर बढ़ायब।",
+  "Stronger communities grow when women have access to knowledge, opportunity and support.":
+    "महिलासभकेँ ज्ञान, अवसर आ सहयोग भेटैत अछि तखन समुदाय मजबूत होइत अछि।",
+  "Encourage awareness of women's rights and available support resources.":
+    "महिलासभक अधिकार आ उपलब्ध सहयोग संसाधनक जागरूकता बढ़ाउ।",
+  "Promote learning and skill-development opportunities.":
+    "सीखबाक आ कौशल विकासक अवसर बढ़ाउ।",
+  "Support awareness around health, dignity and well-being.":
+    "स्वास्थ्य, सम्मान आ कल्याण संबंधी जागरूकता बढ़ाउ।",
+  "Explore initiatives that encourage women's participation and economic confidence.":
+    "महिलासभक सहभागिता आ आर्थिक आत्मविश्वास बढ़ेबाक पहल देखू।",
+  "Awareness sessions on rights and available support services.":
+    "अधिकार आ उपलब्ध सहयोग सेवापर जागरूकता सत्र।",
+  "Proposed skill-development and learning workshops.":
+    "प्रस्तावित कौशल विकास आ सीखबाक कार्यशाला।",
+  "Health and well-being awareness activities.":
+    "स्वास्थ्य आ कल्याण जागरूकता गतिविधि।",
+  "Women from underserved communities.": "वंचित समुदायसभक महिला।",
+  "Women interested in learning and skill development.":
+    "सीखब आ कौशल विकासमे रुचि रखयवाली महिला।",
+  "Exploring community-focused support initiatives that promote dignity, inclusion and social well-being.":
+    "सम्मान, समावेशन आ सामाजिक कल्याण बढ़ेबाक सामुदायिक सहयोग पहलसभक संभावना देखब।",
+  "Positive social change starts with understanding community needs and working together responsibly.":
+    "सकारात्मक सामाजिक बदलावक शुरुआत सामुदायिक जरूरत बुझब आ जिम्मेदारीसँ संगहि काज करबासँ होइत अछि।",
+  "Encourage community participation and social responsibility.":
+    "सामुदायिक सहभागिता आ सामाजिक जिम्मेदारी बढ़ाउ।",
+  "Promote awareness of social welfare resources.":
+    "समाज कल्याण संसाधनक जागरूकता बढ़ाउ।",
+  "Explore support initiatives for vulnerable communities.":
+    "असुरक्षित समुदायसभ लेल सहयोग पहलसभक संभावना देखू।",
+  "Encourage collaboration with organisations working towards public welfare.":
+    "जनकल्याण लेल काज करयवला संगठनसभक संग सहयोग बढ़ाउ।",
+  "Community awareness and participation initiatives.":
+    "सामुदायिक जागरूकता आ सहभागिताक पहल।",
+  "Information-sharing about available social welfare resources.":
+    "उपलब्ध समाज कल्याण संसाधनक जानकारी साझा करब।",
+  "Proposed community development activities.":
+    "प्रस्तावित सामुदायिक विकास गतिविधि।",
+  "Underserved and vulnerable communities.":
+    "वंचित आ असुरक्षित समुदाय।",
+  "Families seeking information about social welfare resources.":
+    "समाज कल्याण संसाधनक जानकारी चाहयवला परिवार।",
+  "Community groups interested in collaborative development.":
+    "सहयोगी विकासमे रुचि रखयवला सामुदायिक समूह।",
+  "Explore community health camps that may include eye and dental checks or vaccination, with qualified providers and required approvals.":
+    "योग्य सेवा-प्रदाताक संग आ जरूरी अनुमति ल' क' नेत्र-दंत जाँच वा टीकाकरण शामिल करयवला सामुदायिक स्वास्थ्य शिविरक संभावना देखू।",
+  "Explore partnerships that could connect communities with clinics, hospitals, diagnostic facilities, mobile health services and affordable or subsidised care, subject to professional oversight and required permissions.":
+    "पेशेवर निगरानी आ जरूरी अनुमति अनुसार समुदायसभकेँ क्लिनिक, अस्पताल, जाँच सुविधा, मोबाइल स्वास्थ्य सेवा आ किफायती उपचारसँ जोड़यवला साझेदारी देखू।",
+  "Explore appropriate blood-donation activities with authorised blood banks and required approvals.":
+    "अधिकृत रक्त बैंक आ जरूरी अनुमतिक संग उपयुक्त रक्तदान गतिविधिक संभावना देखू।",
+  "The foundation intends to work with qualified healthcare professionals, institutions and community partners. Any clinical, diagnostic, vaccination, blood-donation or health-camp activity would require appropriately authorised providers, professional oversight and applicable permissions.":
+    "फाउंडेशन योग्य स्वास्थ्य पेशेवर, संस्था आ सामुदायिक साझेदारक संग काज करबाक योजना रखैत अछि। चिकित्सा, जाँच, टीकाकरण, रक्तदान वा स्वास्थ्य शिविर लेल अधिकृत सेवा-प्रदाता, पेशेवर निगरानी आ लागू अनुमति जरूरी होयत।",
+  "Explore literacy, remedial education, scholarships and learning materials, while encouraging digital and vocational skills and Mithila language, art and culture.":
+    "साक्षरता, अतिरिक्त शिक्षा, छात्रवृत्ति आ अध्ययन सामग्रीक उपाय देखू; संगहि डिजिटल आ व्यावसायिक कौशल तथा मिथिलाक भाषा, कला आ संस्कृति बढ़ाउ।",
+  "Exploration of learning material and educational resource support.":
+    "सीखबाक सामग्री आ शैक्षिक संसाधन सहयोगक संभावना।",
+  "Explore literacy, remedial and adult-learning initiatives with schools, libraries and community learning centres.":
+    "स्कूल, पुस्तकालय आ सामुदायिक शिक्षण केंद्रक संग साक्षरता, अतिरिक्त शिक्षा आ प्रौढ़ शिक्षा पहल देखू।",
+  "Explore scholarships and support for books, uniforms, study materials and other learning resources, subject to eligibility and available resources.":
+    "पात्रता आ उपलब्ध संसाधन अनुसार छात्रवृत्ति, किताब, पोशाक, अध्ययन सामग्री आ अन्य शिक्षण संसाधनक सहयोग देखू।",
+  "Explore vocational skills and initiatives that introduce or preserve Mithila language, art and culture through educational partnerships.":
+    "शैक्षिक साझेदारीक माध्यमे व्यावसायिक कौशल तथा मिथिलाक भाषा, कला आ संस्कृति परिचय वा संरक्षण करयवला पहल देखू।",
+  "The foundation aims to explore partnerships with educators, schools, volunteers and community institutions to develop responsible and accessible learning initiatives.":
+    "जिम्मेदार आ सुलभ शिक्षण पहल विकसित करबाक लेल फाउंडेशन शिक्षक, स्कूल, स्वयंसेवक आ सामुदायिक संस्थासभक संग साझेदारी देखय चाहैत अछि।",
+  "Explore early-childhood learning and nutrition support, including preschool or balwadi settings, alongside support for children out of school.":
+    "स्कूल नहि जाइत बच्चासभक सहयोगक संग पूर्व-प्राथमिक वा बालवाड़ी स्तरपर शुरुआती शिक्षा आ पोषण सहयोग देखू।",
+  "Exploration of partnerships with qualified child welfare organisations.":
+    "योग्य बाल कल्याण संगठनसभक संग साझेदारीक संभावना।",
+  "Explore early-childhood learning and nutrition initiatives, including preschool or balwadi settings and meal support, with qualified partners and required approvals.":
+    "योग्य साझेदार आ जरूरी अनुमतिक संग पूर्व-प्राथमिक वा बालवाड़ी शिक्षा तथा भोजन सहयोग सहित शुरुआती शिक्षा आ पोषण पहल देखू।",
+  "Community awareness to prevent child labour and child marriage and connect out-of-school children with appropriate education and support.":
+    "बाल श्रम आ बाल विवाह रोकबाक तथा स्कूलसँ बाहर बच्चासभकेँ उचित शिक्षा आ सहयोगसँ जोड़बाक लेल सामुदायिक जागरूकता।",
+  "All future child-focused activities will need to follow applicable child protection requirements, safeguarding practices and relevant laws. The foundation intends to work with appropriate experts and organisations.":
+    "बच्चासभ पर केंद्रित सभ आगाँक गतिविधिमे लागू बाल संरक्षण नियम, सुरक्षा प्रक्रिया आ संबंधित कानून मानल जाएत। फाउंडेशन उचित विशेषज्ञ आ संगठनसभक संग काज करत।",
+  "Encourage women's participation in self-help groups and livelihood initiatives that support economic opportunity.":
+    "आर्थिक अवसर बढ़ेबाक स्वयं सहायता समूह आ आजीविका पहलमे महिलासभक सहभागिता बढ़ाउ।",
+  "Promote awareness of equal opportunity and of ways to prevent gender discrimination and domestic violence, with links to appropriate support.":
+    "समान अवसर आ लैंगिक भेदभाव तथा घरेलू हिंसा रोकबाक उपाय संबंधी जागरूकता, उचित सहयोग सेवासँ जोड़ैत, बढ़ाउ।",
+  "Exploration of community-based livelihood and self-reliance initiatives.":
+    "समुदाय आधारित आजीविका आ आत्मनिर्भरता पहलसभक संभावना।",
+  "Explore support for women's self-help groups, community livelihoods and self-reliance with suitable partners.":
+    "उचित साझेदारसभक संग महिला स्वयं सहायता समूह, सामुदायिक आजीविका आ आत्मनिर्भरता लेल सहयोग देखू।",
+  "Develop proposed awareness sessions on equality, gender discrimination, domestic violence and available legal, health and support services, with qualified partners.":
+    "योग्य साझेदारसभक संग समानता, लैंगिक भेदभाव, घरेलू हिंसा तथा उपलब्ध कानूनी, स्वास्थ्य आ सहयोग सेवापर प्रस्तावित जागरूकता सत्र बनाउ।",
+  "Women seeking information about support resources and opportunities.":
+    "सहयोग संसाधन आ अवसरक जानकारी चाहयवाली महिला।",
+  "The foundation intends to explore partnerships with trainers, community groups and relevant organisations to develop inclusive and respectful initiatives.":
+    "समावेशी आ सम्मानपूर्ण पहल विकसित करबाक लेल फाउंडेशन प्रशिक्षक, सामुदायिक समूह आ संबंधित संगठनसभक संग साझेदारी देखय चाहैत अछि।",
+  "Explore disaster-relief and inclusive community support for older people, people with disabilities and people in need, excluding housing from this social-services focus.":
+    "बुजुर्ग, दिव्यांगजन आ जरूरतमंद लोक लेल आपदा राहत आ समावेशी सामुदायिक सहयोग देखू; एहि सामाजिक सेवा क्षेत्रमे आवास शामिल नहि अछि।",
+  "Exploration of partnerships for responsible relief and support initiatives.":
+    "जिम्मेदार राहत आ सहयोग पहल लेल साझेदारीक संभावना।",
+  "Explore disaster preparedness and relief initiatives with credible partners and relevant authorities, subject to available resources and applicable permissions.":
+    "उपलब्ध संसाधन आ लागू अनुमतिक अधीन भरोसेमंद साझेदार आ संबंधित अधिकारीसभक संग आपदा तैयारी आ राहत पहल देखू।",
+  "Explore community support for older people, people with disabilities and people in need; housing-related activities are outside this focus area.":
+    "बुजुर्ग, दिव्यांगजन आ जरूरतमंद लोक लेल सामुदायिक सहयोग देखू; आवास संबंधी गतिविधि एहि कार्यक्षेत्रसँ बाहर अछि।",
+  "The foundation aims to understand local needs, identify credible partners and develop initiatives based on available resources, legal requirements and community priorities.":
+    "फाउंडेशन स्थानीय जरूरत बुझबाक, भरोसेमंद साझेदार चिन्हबाक आ उपलब्ध संसाधन, कानूनी आवश्यकता तथा सामुदायिक प्राथमिकताक आधारपर पहल विकसित करबाक लक्ष्य रखैत अछि।",
+  "Care begins with awareness.": "देखभालक शुरुआत जागरूकतासँ।",
+  "Reliable information. Qualified care. Healthier communities.":
+    "भरोसेमंद जानकारी। योग्य देखभाल। स्वस्थ समुदाय।",
+  "Health information can help people make informed choices.":
+    "स्वास्थ्य जानकारी लोकसभकेँ सोचि-समझि विकल्प चुनयमे मदद करैत अछि।",
+  "Small steps towards healthier communities.": "स्वस्थ समुदाय दिस छोट-छोट कदम।",
+  "A look at the people, knowledge and partnerships that can support community well-being.":
+    "सामुदायिक कल्याणमे मदद करयवला लोक, ज्ञान आ साझेदारीपर एक नजर।",
+  "Awareness, information and trusted support.": "जागरूकता, जानकारी आ भरोसेमंद सहयोग।",
+  "Who this work hopes to support": "ई काज ककरा सहयोग देबाक आशा रखैत अछि",
+  "Health initiatives need qualified partners.": "स्वास्थ्य पहल लेल योग्य साझेदार जरूरी छथि।",
+  "Healthcare professional speaking with a patient": "मरीजसँ बात करैत स्वास्थ्य पेशेवर",
+  "COMMUNITY HEALTH": "सामुदायिक स्वास्थ्य",
+  "Medical professional preparing healthcare resources": "स्वास्थ्य संसाधन तैयार करैत चिकित्सा पेशेवर",
+  "HEALTH AWARENESS": "स्वास्थ्य जागरूकता",
+  "Doctor speaking with a patient in a clinic": "क्लिनिकमे मरीजसँ बात करैत डॉक्टर",
+  "PATIENT CARE": "मरीजक देखभाल",
+  "Healthcare worker supporting community health": "सामुदायिक स्वास्थ्यमे सहयोग करैत स्वास्थ्यकर्मी",
+  "HEALTH EDUCATION": "स्वास्थ्य शिक्षा",
+  "Healthcare professional preparing for a consultation": "परामर्श लेल तैयार स्वास्थ्य पेशेवर",
+  "PROFESSIONAL SUPPORT": "पेशेवर सहयोग",
+  "Learning grows through opportunity.": "अवसरसँ सीखब बढ़ैत अछि।",
+  "Curiosity, learning and practical skills for every learner.":
+    "हर शिक्षार्थी लेल जिज्ञासा, सीखब आ व्यावहारिक कौशल।",
+  "Learning opens paths to opportunity and confidence.":
+    "सीखब अवसर आ आत्मविश्वासक बाट खोलैत अछि।",
+  "Curiosity is where learning begins.": "जिज्ञासासँ सीखबाक शुरुआत होइत अछि।",
+  "Learning spaces can encourage curiosity, confidence and new possibilities.":
+    "शिक्षण स्थल जिज्ञासा, आत्मविश्वास आ नव संभावना बढ़ा सकैत अछि।",
+  "Building confidence through learning.": "सीखबाक माध्यमे आत्मविश्वास बढ़ायब।",
+  "Who learning initiatives hope to reach": "शिक्षण पहलसभ ककरा धरि पहुँचबाक आशा रखैत अछि",
+  "Every learner deserves room to grow.": "हर शिक्षार्थीकेँ आगू बढ़बाक अवसर भेटबाक चाही।",
+  "Students learning together in a classroom": "कक्षामे संगहि पढ़ैत विद्यार्थी",
+  "LEARNING TOGETHER": "संगहि सीखब",
+  "Books and learning materials arranged on a table": "मेज पर सजाओल किताब आ शिक्षण सामग्री",
+  "KNOWLEDGE & SKILLS": "ज्ञान आ कौशल",
+  "Students learning together at a table": "मेज पर संगहि पढ़ैत विद्यार्थी",
+  "SHARED LEARNING": "साझा सीखब",
+  "NEW POSSIBILITIES": "नव संभावना",
+  "A welcoming library for study and discovery": "पढ़ाइ आ खोज लेल स्वागतयोग्य पुस्तकालय",
+  "ROOM TO DISCOVER": "खोजबाक अवसर",
+  "A safe, supportive environment helps children grow.":
+    "सुरक्षित आ सहयोगी वातावरण बच्चासभक विकासमे मदद करैत अछि।",
+  "Children and the people who care for them": "बच्चा आ हुनकर देखभाल करयवला लोक",
+  "Child safety comes first.": "बच्चासभक सुरक्षा पहिने।",
+  "Children sharing a positive moment together": "संगहि खुशीक पल बितबैत बच्चासभ",
+  "Child enjoying a playful outdoor moment": "बाहर खेलक आनंद लैत बच्चा",
+  "Children sharing a positive moment": "खुशीक पल साझा करैत बच्चासभ",
+  "Opportunity grows when women have knowledge, skills and support.":
+    "महिलासभ लग ज्ञान, कौशल आ सहयोग रहैत अछि तखन अवसर बढ़ैत अछि।",
+  "Knowledge, skills and supportive networks can open new possibilities.":
+    "ज्ञान, कौशल आ सहयोगी नेटवर्क नव संभावना खोलि सकैत अछि।",
+  "Creating space for learning and participation.": "सीखब आ सहभागिता लेल अवसर बनायब।",
+  "Women and communities at the heart of this work": "एहि काजक केंद्रमे महिला आ समुदाय",
+  "Respect, dignity and opportunity belong together.":
+    "सम्मान, गरिमा आ अवसर एक-दोसरा संग जुड़ल अछि।",
+  "Women collaborating in a community group": "सामुदायिक समूहमे सहयोग करैत महिला",
+  "Woman looking confidently towards the camera": "आत्मविश्वाससँ कैमरा दिस तकैत महिला",
+  "Woman sharing her ideas in a professional setting": "पेशेवर माहौलमे अपन विचार साझा करैत महिला",
+  "Confident woman looking towards the camera": "आत्मविश्वाससँ कैमरा दिस तकैत महिला",
+  "Portrait of a woman": "महिलाक चित्र",
+  "Listening, inclusion and collaboration can help communities shape meaningful support.":
+    "सुनब, समावेशन आ सहयोग समुदायसभकेँ सार्थक सहयोग तय करयमे मदद क' सकैत अछि।",
+  "Listen first. Build support together.": "पहिने सुनू। संगहि सहयोग बनाउ।",
+  "Communities and people seeking support": "सहयोग चाहयवला समुदाय आ लोक",
+  "Community work starts by listening.": "सामुदायिक काज सुनबासँ शुरू होइत अछि।",
+  "Community volunteers working together": "संगहि काज करैत सामुदायिक स्वयंसेवक",
+  "People discussing a community project": "सामुदायिक परियोजनापर चर्चा करैत लोक",
+  "Community members gathering outdoors": "बाहर जुटल सामुदायिक सदस्य",
+  "People connecting and supporting each other": "एक-दोसरसँ जुड़ैत आ सहयोग करैत लोक",
+  "Volunteers helping with a community activity": "सामुदायिक गतिविधिमे मदद करैत स्वयंसेवक",
+  "Exploring inclusive, community-oriented support initiatives that uphold dignity and wellbeing.":
+    "सम्मान आ कल्याण बनौने रखयवला समावेशी, समुदाय-आधारित सहयोग पहलसभक संभावना देखब।",
+  "02 / WHO WE ARE": "०२ / हम के छी",
+  "03 / WHAT WE DO": "०३ / हम की करैत छी",
+  "Our proposed work focuses on health awareness, wellbeing and helping communities connect with reliable information.":
+    "हमर प्रस्तावित काज स्वास्थ्य जागरूकता, कल्याण आ समुदायकेँ भरोसेमंद जानकारीसँ जोड़बापर केंद्रित अछि।",
+  "Encouraging learning opportunities and educational awareness that can help individuals grow.":
+    "व्यक्तिक विकासमे मदद करयवला सीखबाक अवसर आ शैक्षिक जागरूकता बढ़ायब।",
+  "Promoting women's welfare, awareness, dignity and opportunities for participation.":
+    "महिला कल्याण, जागरूकता, सम्मान आ सहभागिताक अवसर बढ़ायब।",
+  "Supporting proposed initiatives focused on children's wellbeing, care, protection and development.":
+    "बच्चासभक कल्याण, देखभाल, सुरक्षा आ विकासपर केंद्रित प्रस्तावित पहलकेँ सहयोग देब।",
+  "Compassion translated into action.": "करुणाकेँ काजमे बदलैत।",
+  "Working towards inclusive social welfare and community-oriented support initiatives.":
+    "समावेशी समाज कल्याण आ समुदाय-केंद्रित सहयोग पहल लेल काज।",
+  "Goals guiding the programme framework": "कार्यक्रम रूपरेखाकेँ दिशा देनिहार लक्ष्य",
+  "Planned activities across the focus areas": "कार्य क्षेत्रसभमे नियोजित गतिविधि",
+  "Illustrative photograph related to community healthcare": "सामुदायिक स्वास्थ्य सेवासँ जुड़ल सांकेतिक तस्वीर",
+  "Illustrative photograph of children learning in a classroom": "कक्षामे सीखैत बच्चासभक सांकेतिक तस्वीर",
+  "Illustrative photograph of people connecting at a community gathering": "सामुदायिक मिलनमे जुड़ैत लोकसभक सांकेतिक तस्वीर",
+  "Children spending time together": "संगहि समय बितबैत बच्चासभ",
+  "Students learning in a classroom": "कक्षामे सीखैत विद्यार्थी",
+  "Children learning and playing together": "संगहि सीखैत आ खेलैत बच्चासभ",
+  "Empowering the next generation.": "आगाँक पीढ़ीकेँ सशक्त बनायब।",
+  "Inspire change. Inspire education.": "बदलाव आ शिक्षाक प्रेरणा दिअ।",
+  "A society built on dignity and opportunity.": "सम्मान आ अवसरपर आधारित समाज।",
+  "To contribute towards an inclusive and compassionate society where people can access opportunities for education, healthcare, wellbeing and social development.":
+    "एहन समावेशी आ करुणामय समाज लेल योगदान देब जतय लोकसभकेँ शिक्षा, स्वास्थ्य सेवा, कल्याण आ सामाजिक विकासक अवसर भेटय।",
+  "Turning shared responsibility into action.": "साझा जिम्मेदारीकेँ काजमे बदलैत।",
+  "To work towards social welfare through initiatives focused on healthcare, education, child welfare, women's welfare and other community-oriented services.":
+    "स्वास्थ्य सेवा, शिक्षा, बाल कल्याण, महिला कल्याण आ अन्य समुदाय-केंद्रित सेवापर आधारित पहलसभसँ समाज कल्याण लेल काज करब।",
+  "LEARNING OPENS DOORS": "सीखब अवसरक दुआर खोलैत अछि",
+  "GROWING STRONGER TOGETHER": "संगहि मजबूत बनब",
+  "CULTURE KEEPS US CONNECTED": "संस्कृति हमरा जोड़ने रखैत अछि",
+  "Our Chairperson's keynote address at AVPN Global Conference in Hong Kong.":
+    "हांगकांगमे AVPN वैश्विक सम्मेलनमे हमर अध्यक्षक मुख्य संबोधन।",
+  "Leadership & Impact": "नेतृत्व आ प्रभाव",
+  "When we empower families, we transform the nation.":
+    "परिवारकेँ सशक्त बनबैत छी त' देश बदलैत छी।",
+  "Community Development": "सामुदायिक विकास",
+  "Building brighter futures through education and opportunity.":
+    "शिक्षा आ अवसरक माध्यमे उज्ज्वल भविष्य बनायब।",
+  "Empowering women to create stronger communities.":
+    "मजबूत समुदाय बनयबाक लेल महिलासभकेँ सशक्त बनायब।",
+  "Women Empowerment": "महिला सशक्तिकरण",
+  "Creating healthier communities through accessible healthcare.":
+    "सुलभ स्वास्थ्य सेवासँ स्वस्थ समुदाय बनायब।",
+  "Healthcare, education and community welfare stories":
+    "स्वास्थ्य सेवा, शिक्षा आ सामुदायिक कल्याणक कथा",
+  "Stories of learning and community growth": "सीखब आ सामुदायिक विकासक कथा",
+  "HEALTHIER COMMUNITIES, STRONGER FUTURES": "स्वस्थ समुदाय, मजबूत भविष्य",
+  "Volunteer interest": "स्वयंसेवा संबंधी रुचि",
+  "The contact service is not configured. Please try again later.":
+    "संपर्क सेवा तैयार नहि अछि। कृपया बादमे फेर प्रयास करू।",
+  "We couldn't send your enquiry right now. Please try again later.":
+    "एखन अहाँक पूछताछ नहि पठा सकल। कृपया बादमे फेर प्रयास करू।",
+  "We received an unexpected response. Please try again.":
+    "अनपेक्षित जवाब भेटल। कृपया फेर प्रयास करू।",
+  "Illustrative image collection": "उदाहरण लेल चित्र संग्रह",
+  "These are temporary stock images used for website design. They do not represent actual foundation activities, beneficiaries or events. Replace them with approved photographs before publication.":
+    "ई वेबसाइट डिजाइन लेल अस्थायी स्टॉक तस्वीर अछि। ई फाउंडेशनक वास्तविक गतिविधि, लाभार्थी वा आयोजन नहि देखबैत अछि। प्रकाशित करबाक पहिने स्वीकृत तस्वीरसँ बदलू।",
+  "Community Connections": "सामुदायिक जुड़ाव",
+  "Learning Together": "संगहि सीखब",
+  "Health and Well-being": "स्वास्थ्य आ कल्याण",
+  "A Culture of Togetherness": "एकताक संस्कृति",
+  "Knowledge for Tomorrow": "आगाँक लेल ज्ञान",
+  "Care and Compassion": "देखभाल आ करुणा",
+  "Mithila-Inspired Art": "मिथिलासँ प्रेरित कला",
+  "Traditions and Creativity": "परंपरा आ रचनात्मकता",
+  "People and Possibilities": "लोक आ संभावना",
+  "A World of Learning": "सीखबाक दुनिया",
+  "Artistic Expression": "कलात्मक अभिव्यक्ति",
+  "Building Connections": "जुड़ाव बनायब",
+  "An illustrative photograph representing community participation and collaboration.":
+    "सामुदायिक सहभागिता आ सहयोग देखबैत उदाहरण लेल तस्वीर।",
+  "An illustrative photograph representing learning and educational opportunity.":
+    "सीखब आ शैक्षिक अवसर देखबैत उदाहरण लेल तस्वीर।",
+  "An illustrative photograph representing healthcare awareness and well-being.":
+    "स्वास्थ्य जागरूकता आ कल्याण देखबैत उदाहरण लेल तस्वीर।",
+  "An illustrative photograph representing human connection and community.":
+    "मानवीय जुड़ाव आ समुदाय देखबैत उदाहरण लेल तस्वीर।",
+  "An illustrative photograph representing education and learning.":
+    "शिक्षा आ सीखब देखबैत उदाहरण लेल तस्वीर।",
+  "An illustrative photograph representing care and health awareness.":
+    "देखभाल आ स्वास्थ्य जागरूकता देखबैत उदाहरण लेल तस्वीर।",
+  "A temporary illustrative art image. Replace with an approved Mithila art photograph.":
+    "ई अस्थायी उदाहरण लेल कला-चित्र अछि। एकरा स्वीकृत मिथिला कलाक तस्वीरसँ बदलू।",
+  "A temporary illustrative art image. Replace with authentic Mithila cultural imagery.":
+    "ई अस्थायी उदाहरण लेल कला-चित्र अछि। एकरा मिथिलाक असली सांस्कृतिक तस्वीरसँ बदलू।",
+  "An illustrative photograph representing people coming together.":
+    "लोकसभक एकसाथ अयबाक दृश्य देखबैत उदाहरण लेल तस्वीर।",
+  "An illustrative photograph representing children's learning.":
+    "बच्चासभक सीखब देखबैत उदाहरण लेल तस्वीर।",
+  "A temporary illustrative art image. Replace with authentic Mithila artwork.":
+    "ई अस्थायी उदाहरण लेल कला-चित्र अछि। एकरा असली मिथिला कलाकृतिसँ बदलू।",
+  "An illustrative photograph representing community connection.":
+    "सामुदायिक जुड़ाव देखबैत उदाहरण लेल तस्वीर।",
+  "A Cultural Legacy": "सांस्कृतिक विरासत",
+  "A celebrated visual art tradition associated with the Mithila region, known for its intricate lines, expressive figures and decorative compositions.":
+    "मिथिला क्षेत्रसँ जुड़ल प्रसिद्ध दृश्य कला परंपरा, जे बारीक रेखा, भावपूर्ण आकृति आ सजावटी रचनाक लेल जानल जाइत अछि।",
+  "Flowers, plants, animals and natural forms are recurring inspirations in traditional Mithila artistic expression.":
+    "फूल, पौधा, पशु आ प्राकृतिक रूप पारंपरिक मिथिला कलाक बारंबार प्रेरणा होइत अछि।",
+  "Regional stories, customs, celebrations and shared knowledge contribute to the cultural identity of Mithila.":
+    "क्षेत्रीय कथा, रीति-रिवाज, उत्सव आ साझा ज्ञान मिथिलाक सांस्कृतिक पहिचान बनबैत अछि।",
+  "What Heritage Means to Us": "हमरा लेल धरोहरक अर्थ",
+  "Respecting the heritage and traditions that connect communities to their roots.":
+    "समुदायकेँ जड़िसँ जोड़यवला धरोहर आ परंपराक सम्मान करब।",
+  "Recognising the value of traditional art, creativity and cultural storytelling.":
+    "पारंपरिक कला, रचनात्मकता आ सांस्कृतिक कथाक मूल्य बुझब।",
+  "Encouraging interest in regional history, cultural knowledge and preservation.":
+    "क्षेत्रीय इतिहास, सांस्कृतिक ज्ञान आ संरक्षणमे रुचि बढ़ायब।",
+  "WE WOULD LOVE TO HEAR FROM YOU": "हम अहाँक बात सुनय चाहैत छी",
+  "CONNECT WITH US": "हमरा संग जुड़ू",
+  "VISIT US": "हमरा देखय आउ",
+  "Come say hello.": "आउ, नमस्कार करू।",
+  "GET IN TOUCH": "संपर्क करू",
+  "Let's start a conversation.": "आउ, बातचीत शुरू करी।",
+  "Have a question, an idea, or want to understand our work? We'd love to hear from you.":
+    "कोनो प्रश्न वा विचार अछि, वा हमर काज बुझय चाहैत छी? अहाँक बात सुनि हमरा खुशी होयत।",
+  "Write to us": "हमरा लिखू",
+  "KNOW US": "हमरा जानू",
+  "Discover our purpose.": "हमर उद्देश्य जानू।",
+  "Learn more about our vision, our approach, and the communities we work alongside.":
+    "हमर दृष्टि, दृष्टिकोण आ जाहि समुदायसभक संग हम काज करैत छी, तिनका बारेमे बेसी जानू।",
+  "Where is Aman Mithila Seva Foundation registered?":
+    "अमन मिथिला सेवा फाउंडेशन कतय पंजीकृत अछि?",
+  "What areas does the foundation focus on?": "फाउंडेशन कोन क्षेत्रसभपर ध्यान दैत अछि?",
+  "The foundation works across areas including healthcare, education, child welfare, women's welfare, and other social services, as set out in its Memorandum of Association.":
+    "फाउंडेशन अपन संस्था-पत्रमे देल स्वास्थ्य सेवा, शिक्षा, बाल कल्याण, महिला कल्याण आ अन्य सामाजिक सेवाक क्षेत्रमे काज करैत अछि।",
+  "Can I explore volunteering opportunities?": "की हम स्वयंसेवाक अवसर देख सकैत छी?",
+  "Yes. If you are interested in contributing your time, skills, or experience, you can explore the volunteering section to learn more.":
+    "हँ। जँ अहाँ अपन समय, कौशल वा अनुभव देबामे रुचि रखैत छी, त' बेसी जानबाक लेल स्वयंसेवा अनुभाग देखू।",
+  "Explore volunteering": "स्वयंसेवाक अवसर देखू",
+  "Can I make an online donation?": "की हम ऑनलाइन दान क' सकैत छी?",
+  "Online donations are not currently enabled on this website. Please visit the donation information page for updates and further details.":
+    "एहि वेबसाइटपर एखन ऑनलाइन दान चालू नहि अछि। नव जानकारी आ विवरण लेल दान जानकारी पृष्ठ देखू।",
+  "Donation information": "दान संबंधी जानकारी",
+  "Building Stronger Communities Through Social Service": "सामाजिक सेवासँ मजबूत समुदाय बनायब",
+  "The importance of community participation": "सामुदायिक सहभागिताक महत्व",
+  "Our focus": "हमर कार्यक्षेत्र",
+  programme: "कार्यक्रम",
+  "The foundation intends to work with qualified healthcare professionals, institutions and community partners. Any medical service or health camp would require appropriate professional oversight and permissions.":
+    "फाउंडेशन योग्य स्वास्थ्य पेशेवर, संस्था आ सामुदायिक साझेदारक संग काज करबाक योजना रखैत अछि। कोनो चिकित्सा सेवा वा स्वास्थ्य शिविर लेल उचित पेशेवर निगरानी आ अनुमति जरूरी होयत।",
+  "Planned Programme": "नियोजित कार्यक्रम",
+  "Explore Our Objectives": "हमर उद्देश्य देखू",
+  "About this focus area": "एहि कार्यक्षेत्रक बारेमे",
+  "Our objectives": "हमर उद्देश्य",
+  "What We Aim to Work Towards": "हम जाहि दिशा मे काज करय चाहैत छी",
+  "These objectives describe the intended direction of this programme, not completed outcomes.":
+    "ई उद्देश्य कार्यक्रमक प्रस्तावित दिशा बतबैत अछि, पूरा भेल परिणाम नहि।",
+  "Activities are indicative and subject to planning, resources, partnerships and applicable approvals.":
+    "ई गतिविधि सांकेतिक अछि आ योजना, संसाधन, साझेदारी तथा लागू अनुमतिपर निर्भर करत।",
+  "Intended reach": "लक्षित पहुँच",
+  "The groups listed here represent the intended focus of the programme. They are not a record of current beneficiaries.":
+    "एतय देल समूह कार्यक्रमक लक्षित क्षेत्र बतबैत अछि, वर्तमान लाभार्थीक सूची नहि।",
+  "Our commitment": "हमर प्रतिबद्धता",
+  "We aim to develop initiatives with care, transparency and respect for the communities they are intended to serve. Programme activities will be undertaken only when the necessary planning, resources and requirements are in place.":
+    "हम सेवा पाबयवला समुदायसभक प्रति देखभाल, पारदर्शिता आ सम्मान रखैत पहल विकसित करय चाहैत छी। जरूरी योजना, संसाधन आ शर्त पूरा भेलापर मात्र कार्यक्रम गतिविधि शुरू होयत।",
+  "Working together": "संगहि काज करब",
+  "Explore more": "आओर देखू",
+  "Other Focus Areas": "अन्य कार्यक्षेत्र",
+  "View All Programmes": "सभ कार्यक्रम देखू",
+  "Stay connected": "जुड़ल रहू",
+  "Show slide": "स्लाइड देखाउ",
+  "Healthcare & Well-being programme": "स्वास्थ्य सेवा आ कल्याण कार्यक्रम",
+  "Education & Learning programme": "शिक्षा आ सीखबाक कार्यक्रम",
+  "Child Welfare & Development programme": "बाल कल्याण आ विकास कार्यक्रम",
+  "Women's Welfare & Empowerment programme": "महिला कल्याण आ सशक्तिकरण कार्यक्रम",
+  "Community Development & Social Services programme": "सामुदायिक विकास आ सामाजिक सेवा कार्यक्रम",
+  "Contact Aman Mithila Seva Foundation to discuss its purpose and proposed areas of work.":
+    "अमन मिथिला सेवा फाउंडेशनक उद्देश्य आ प्रस्तावित कार्यक्षेत्रपर चर्चा करबाक लेल संपर्क करू।",
+  "Understand community needs and develop initiatives around real priorities.":
+    "सामुदायिक जरूरत बुझू आ वास्तविक प्राथमिकताक आधारपर पहल बनाउ।",
+  "Encourage access to knowledge, information and opportunities.":
+    "ज्ञान, जानकारी आ अवसर तक पहुँच बढ़ाउ।",
+  "Explore ways to support dignity, participation and well-being across communities.":
+    "समुदायसभमे सम्मान, सहभागिता आ कल्याण बढ़ेबाक उपाय देखू।",
+  "People collaborating in a community setting": "समुदायमे सहयोग करैत लोक",
+  "A group working together around a table": "मेजक चारू कात संगहि काज करैत समूह",
+  "Volunteers participating in community work": "सामुदायिक काजमे भाग लैत स्वयंसेवक",
+  "Healthcare professional supporting a patient": "मरीजक सहयोग करैत स्वास्थ्य पेशेवर",
+  "Children participating in a group activity": "समूह गतिविधिमे भाग लैत बच्चासभ",
+  "People participating in a community initiative": "सामुदायिक पहलमे भाग लैत लोक",
+  "OBJECTIVE ": "उद्देश्य ",
+  "Every child deserves room to grow.": "हर बच्चाकेँ बढ़बाक अवसर भेटबाक चाही।",
+  "Care, safety and positive development.": "देखभाल, सुरक्षा आ सकारात्मक विकास।",
+  "Children taking part in a group activity": "समूह गतिविधिमे भाग लैत बच्चासभ",
+  "CHILD DEVELOPMENT": "बाल विकास",
+  "SAFE SPACES": "सुरक्षित स्थान",
+  "ROOM TO GROW": "विकासक अवसर",
+  "CARE & CONNECTION": "देखभाल आ जुड़ाव",
+  "COMMUNITY & CONNECTION": "समुदाय आ जुड़ाव",
+  "DIGNITY & OPPORTUNITY": "सम्मान आ अवसर",
+  "VOICE & LEADERSHIP": "आवाज आ नेतृत्व",
+  DIGNITY: "सम्मान",
+  OPPORTUNITY: "अवसर",
+  "COMMUNITY ACTION": "सामुदायिक पहल",
+  "SHARED PURPOSE": "साझा उद्देश्य",
+  CONNECTION: "जुड़ाव",
+  "SHARED ACTION": "साझा पहल",
+  Dignity: "सम्मान",
+  "Volunteer With Us": "हमर संग स्वयंसेवा करू",
+  "Explore ways to contribute your time, knowledge and skills to social welfare initiatives.":
+    "समाज कल्याणक पहलमे अपन समय, ज्ञान आ कौशल देबाक उपाय देखू।",
+  "Explore Volunteering": "स्वयंसेवाक अवसर देखू",
+  "Build a Partnership": "साझेदारी बनाउ",
+  "Explore potential collaborations with organisations, institutions and community groups.":
+    "संस्था, संस्थान आ सामुदायिक समूहक संग संभावित सहयोगक अवसर देखू।",
+  "Support Our Mission": "हमर उद्देश्यकेँ सहयोग करू",
+  "Learn about responsible ways to support the foundation and its proposed objectives.":
+    "फाउंडेशन आ एकर प्रस्तावित उद्देश्यसभकेँ जिम्मेदारीपूर्वक सहयोग देबाक तरीका जानू।",
+  "Donation Information": "दान संबंधी जानकारी",
+  "Approach people and communities with dignity, empathy and respect.":
+    "लोक आ समुदायसँ सम्मान, सहानुभूति आ आदरक संग जुड़ू।",
+  "Communicate clearly about plans, responsibilities and verified activities.":
+    "योजना, जिम्मेदारी आ सत्यापित गतिविधिसभक बारेमे स्पष्ट जानकारी दिअ।",
+  "Encourage meaningful participation and responsible collaboration.":
+    "अर्थपूर्ण सहभागिता आ जिम्मेदार सहयोगकेँ प्रोत्साहित करू।",
+  Transparency: "पारदर्शिता",
+  "Shared Responsibility": "साझा जिम्मेदारी",
+  "5 min read": "पढ़यमे 5 मिनट",
+  "4 min read": "पढ़यमे 4 मिनट",
+  "6 min read": "पढ़यमे 6 मिनट",
+  "Promoting health awareness, nutrition and wellbeing for individuals and families.":
+    "व्यक्ति आ परिवार लेल स्वास्थ्य जागरूकता, पोषण आ कल्याण बढ़ायब।",
+  "Supporting access to learning opportunities and helping children build a brighter future.":
+    "सीखबाक अवसर धरि पहुँचमे सहयोग आ बच्चासभक उज्ज्वल भविष्य गढ़ब।",
+  "Encouraging safe environments, care and protection for children and vulnerable communities.":
+    "बच्चासभ आ संवेदनशील समुदाय लेल सुरक्षित वातावरण, देखभाल आ संरक्षणकेँ प्रोत्साहित करब।",
+  "Supporting community connection, inclusion and access to essential social services.":
+    "सामुदायिक जुड़ाव, समावेशन आ जरूरी सामाजिक सेवासभ धरि पहुँचमे सहयोग देब।",
+  "Supporting dignity, inclusion and opportunities for women and stronger communities.":
+    "महिलासभक सम्मान, समावेशन आ अवसर तथा मजबूत समुदायकेँ सहयोग देब।",
+  "One-time": "एक बेर",
+  Monthly: "मासिक",
+  "Learn about the mission": "उद्देश्यक बारेमे जानू",
+  "Understand the foundation's work and the communities it aims to support.":
+    "फाउंडेशनक काज आ जाहि समुदायकेँ ई सहयोग देबाक लक्ष्य रखैत अछि, से बुझू।",
+  "Explore the foundation": "फाउंडेशनक बारेमे देखू",
+  "Offer your time": "अपन समय दिअ",
+  "Read about volunteering and consider sharing your time, skills, or experience.":
+    "स्वयंसेवाक बारेमे पढ़ू आ अपन समय, कौशल वा अनुभव देबाक विचार करू।",
+  "Volunteer with us": "हमर संग स्वयंसेवा करू",
+  "Explore a partnership": "साझेदारीक संभावना देखू",
+  "See how organisations and groups can connect with the foundation.":
+    "संस्था आ समूह फाउंडेशनसँ कोना जुड़ि सकैत अछि, से देखू।",
+  "View partnerships": "साझेदारी देखू",
+  "Verify the organisation's official identity.": "संगठनक आधिकारिक पहचान सत्यापित करू।",
+  "Review relevant registrations and permissions.": "संबंधित पंजीकरण आ अनुमति जाँचू।",
+  "Use only officially confirmed communication channels.":
+    "केवल आधिकारिक रूपसँ पुष्टि कएल संचार माध्यमक उपयोग करू।",
+  "Request and retain appropriate transaction records.":
+    "उचित लेनदेन रिकॉर्ड मंगाउ आ सुरक्षित राखू।",
+  "Creating pathways to knowledge and opportunity": "ज्ञान आ अवसर धरि पहुँचबाक बाट बनायब",
+  "Encouraging awareness and access to care": "जागरूकता आ देखभाल तक पहुँच बढ़ायब",
+  "Supporting a nurturing environment for children": "बच्चासभ लेल पोषणकारी वातावरणकेँ सहयोग देब",
+  "Encouraging participation and collective progress": "सहभागिता आ सामूहिक प्रगति बढ़ायब",
+  "Working Towards a More": "बेसी समावेशी",
+  "Inclusive Tomorrow": "भविष्यक दिशा मे",
+  "We aim to contribute to social well-being through proposed initiatives in healthcare, education, child welfare, women's welfare and community development.":
+    "हम स्वास्थ्य सेवा, शिक्षा, बाल कल्याण, महिला कल्याण आ सामुदायिक विकासक प्रस्तावित पहलसभसँ सामाजिक कल्याणमे योगदान देबय चाहैत छी।",
+  "Community portrait": "समुदायक चित्र",
+  "Illustrative imagery · Swipe or use the arrows to explore":
+    "उदाहरण लेल चित्र · देखबाक लेल स्वाइप करू वा तीर बटन दबाउ",
+  "People discussing ideas and working together": "विचारपर चर्चा आ संगहि काज करैत लोक",
+  "Show image": "तस्वीर देखाउ",
+  "AMAN MITHILA SEVA FOUNDATION": "अमन मिथिला सेवा फाउंडेशन",
+  "OUR STORY": "हमर कथा",
+  "ORGANIZATION PROFILE": "संगठनक परिचय",
+  "An overview of the foundation's organizational identity and registered information.":
+    "फाउंडेशनक संगठनात्मक पहचान आ पंजीकरण जानकारीक परिचय।",
+  "Legal Name": "कानूनी नाम",
+  "Organization Type": "संगठनक प्रकार",
+  "Section 8 company limited by guarantee, without share capital":
+    "शेयर पूँजी बिना गारंटी द्वारा सीमित सेक्शन 8 कंपनी",
+  "Incorporation Date": "स्थापना तिथि",
+  "Corporate Identity Number": "कॉर्पोरेट पहचान संख्या",
+  "Area of Operation": "कार्य क्षेत्र",
+  "Member Guarantee": "सदस्य गारंटी",
+  "Up to INR 10,000 per member in the event of winding up":
+    "संस्था बंद होयबाक स्थिति मे प्रति सदस्य अधिकतम INR 10,000",
+  "OUR PURPOSE": "हमर उद्देश्य",
+  "Our purpose is grounded in the belief that every individual deserves dignity, opportunity and support.":
+    "हमर उद्देश्य एहि विश्वासपर आधारित अछि जे हर व्यक्तिकेँ सम्मान, अवसर आ सहयोग भेटबाक चाही।",
+  "OUR OBJECTIVES": "हमर उद्देश्यसभ",
+  "Promote healthcare services and awareness, including prevention, maternal and child health, nutrition and sanitation.":
+    "रोकथाम, मातृ-बाल स्वास्थ्य, पोषण आ साफ-सफाई सहित स्वास्थ्य सेवा आ जागरूकता बढ़ायब।",
+  "Support education, literacy, scholarships, skills training and preservation of Mithila's language, art and culture.":
+    "शिक्षा, साक्षरता, छात्रवृत्ति, कौशल प्रशिक्षण तथा मिथिलाक भाषा, कला आ संस्कृतिक संरक्षणमे सहयोग देब।",
+  "Promote children's welfare, protection, education and development, including action against child labour and child marriage.":
+    "बाल श्रम आ बाल विवाह रोकबाक प्रयास सहित बच्चासभक कल्याण, सुरक्षा, शिक्षा आ विकास बढ़ायब।",
+  "Promote women's equality and welfare through skills, livelihoods, self-help groups and awareness.":
+    "कौशल, आजीविका, स्वयं सहायता समूह आ जागरूकताक माध्यमे महिलासभक समानता आ कल्याण बढ़ायब।",
+  "Carry out social services excluding housing, including disaster relief and support for older people, people with disabilities and people in need.":
+    "आवास छोड़ि अन्य सामाजिक सेवा, जाहिमे आपदा राहत आ बुजुर्ग, दिव्यांगजन तथा जरूरतमंद लोककेँ सहयोग शामिल अछि।",
+  "OUR FOCUS AREAS": "हमर कार्यक्षेत्र",
+  "Our areas of focus reflect important social priorities and the foundation's intended contribution to community welfare.":
+    "हमर कार्यक्षेत्र महत्वपूर्ण सामाजिक प्राथमिकता आ सामुदायिक कल्याणमे फाउंडेशनक प्रस्तावित योगदान देखबैत अछि।",
+  "Five areas of focus. One shared commitment to a better society.":
+    "पाँच कार्यक्षेत्र। बेहतर समाज लेल एक साझा प्रतिबद्धता।",
+  "HEALTH & WELL-BEING": "स्वास्थ्य आ कल्याण",
+  "KNOWLEDGE & OPPORTUNITY": "ज्ञान आ अवसर",
+  "CHILDREN & FUTURE": "बच्चा आ भविष्य",
+  "EQUALITY & EMPOWERMENT": "समानता आ सशक्तिकरण",
+  "COMMUNITY & CARE": "समुदाय आ देखभाल",
+  "Promoting healthcare services and awareness through health camps, maternal and child care, nutrition, sanitation and disease prevention.":
+    "स्वास्थ्य शिविर, मातृ-बाल देखभाल, पोषण, साफ-सफाई आ रोग रोकथाम द्वारा स्वास्थ्य सेवा आ जागरूकता बढ़ायब।",
+  "Supporting literacy, scholarships, digital learning, vocational skills and preservation of Mithila's language, art and culture.":
+    "साक्षरता, छात्रवृत्ति, डिजिटल शिक्षा, व्यावसायिक कौशल आ मिथिलाक भाषा, कला-संस्कृतिक संरक्षणमे सहयोग देब।",
+  "Promoting children's protection, education, nutrition and development, including prevention of child labour and child marriage.":
+    "बाल श्रम आ बाल विवाह रोकबाक प्रयास सहित बच्चासभक सुरक्षा, शिक्षा, पोषण आ विकास बढ़ायब।",
+  "Encouraging equality, skills, livelihoods, self-help groups and legal and health awareness.":
+    "समानता, कौशल, आजीविका, स्वयं सहायता समूह तथा कानूनी आ स्वास्थ्य जागरूकता बढ़ायब।",
+  "Supporting disaster relief, older people, people with disabilities and communities in need through social services.":
+    "सामाजिक सेवाक माध्यमे आपदा राहत, बुजुर्ग, दिव्यांगजन आ जरूरतमंद समुदायकेँ सहयोग देब।",
+  "OUR LEADERSHIP": "हमर नेतृत्व",
+  "Meet the first directors named in the company's Articles of Association.":
+    "कंपनीक संस्था नियमावलीमे नामित पहिल निदेशकसभसँ परिचित होऊ।",
+  "First Director": "पहिल निदेशक",
+  "Official photographs and biographies can be added after approval from the directors.":
+    "निदेशकसभक स्वीकृतिक बाद आधिकारिक तस्वीर आ जीवनी जोड़ल जा सकैत अछि।",
+  "OUR CORE VALUES": "हमर मूल मूल्य",
+  "Our values shape the way we approach people, communities and our responsibility towards society.":
+    "हमर मूल्य लोक, समुदाय आ समाज प्रति जिम्मेदारी निभेबाक हमर तरीका तय करैत अछि।",
+  Compassion: "करुणा",
+  "Approaching social welfare with empathy, care and respect for people.":
+    "सहानुभूति, देखभाल आ लोकक सम्मानक संग समाज कल्याणक काज करब।",
+  Integrity: "ईमानदारी",
+  "Valuing honesty, accountability and responsible organizational conduct.":
+    "ईमानदारी, जवाबदेही आ जिम्मेदार संगठनात्मक आचरणकेँ महत्व देब।",
+  Inclusion: "समावेशन",
+  "Respecting people and communities from different backgrounds.":
+    "अलग-अलग पृष्ठभूमिक लोक आ समुदायसभक सम्मान करब।",
+  Service: "सेवा",
+  "Keeping community welfare and social responsibility at the centre of our purpose.":
+    "सामुदायिक कल्याण आ सामाजिक जिम्मेदारीकेँ अपन उद्देश्यक केंद्रमे रखब।",
+  Learning: "सीखब",
+  "Encouraging knowledge, awareness and continuous improvement.":
+    "ज्ञान, जागरूकता आ निरंतर सुधारकेँ प्रोत्साहित करब।",
+  "Recognizing the value, rights and dignity of every individual.":
+    "हर व्यक्तिक मूल्य, अधिकार आ सम्मानकेँ मान्यता देब।",
+  "OUR GEOGRAPHIC SCOPE": "हमर भौगोलिक कार्यक्षेत्र",
+  "Aman Mithila": "अमन मिथिला",
+  "Seva Foundation": "सेवा फाउंडेशन",
+  "New Delhi, India": "नई दिल्ली, भारत",
+  "Privacy Policy": "गोपनीयता नीति",
+  "Terms & Conditions": "नियम आ शर्त",
+  "All rights reserved.": "सभ अधिकार सुरक्षित।",
+};
+
 type LanguageContextValue = {
   language: SiteLanguage;
   setLanguage: (language: SiteLanguage) => void;
@@ -1091,7 +2369,9 @@ type LanguageContextValue = {
 const LanguageContext = createContext<LanguageContextValue | null>(null);
 
 export function translateText(text: string, language: SiteLanguage): string {
-  return language === "hi" ? (hindiTranslations[text] ?? text) : text;
+  if (language === "hi") return hindiTranslations[text] ?? text;
+  if (language === "mai") return maithiliTranslations[text] ?? text;
+  return text;
 }
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
@@ -1100,7 +2380,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     const savedLanguage = window.localStorage.getItem("site-language");
-    if (savedLanguage === "hi" || savedLanguage === "en") {
+    if (savedLanguage === "hi" || savedLanguage === "mai" || savedLanguage === "en") {
       setLanguage(savedLanguage);
     }
     setHasLoadedPreference(true);

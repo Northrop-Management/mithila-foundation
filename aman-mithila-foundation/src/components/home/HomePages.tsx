@@ -41,7 +41,7 @@ const stories: Story[] = [
         title: "Creating hope, empowering lives.",
         description:
             "Building stronger communities through compassion, meaningful initiatives and opportunities for a better tomorrow.",
-        image: "/images/homepage/herosection/HeroSection1.jpg",
+        image: "/images/hero2.jpg",
         link: "/get-involved/donate",
         button: "Donate",
         secondaryLink: "/our-work",
@@ -53,7 +53,7 @@ const stories: Story[] = [
         title: "Every child deserves a brighter future.",
         description:
             "Supporting educational opportunities, learning resources and the development of young minds.",
-        image: "/images/homepage/herosection/HeroSection2.jpg",
+        image: "/images/hero1.jpg",
         link: "/our-work/education",
         button: "Explore Education",
     },
@@ -63,7 +63,7 @@ const stories: Story[] = [
         title: "Stronger communities begin together.",
         description:
             "Working towards inclusive communities through care, participation and meaningful social support.",
-        image: "/images/homepage/herosection/HeroSection3.jpg",
+        image: "/images/hero3.jpg",
         link: "/our-work/social-services",
         button: "Explore What We Do",
     },
@@ -73,7 +73,7 @@ const stories: Story[] = [
         title: "Preserving our roots, inspiring tomorrow.",
         description:
             "Recognising the importance of preserving and promoting the language, art, culture and heritage of Mithila.",
-        image: "/images/homepage/herosection/HeroSection4.jpg",
+        image: "/images/hero421.jpg",
         link: "/mithila-heritage",
         button: "Discover Our Heritage",
     },
@@ -318,12 +318,7 @@ function StoriesSection() {
                         }`}
                     >
                         {/* Keep the image at full section size for a crisp, clean edge. */}
-                        <div
-                            data-bg
-                            className={`absolute inset-0 will-change-transform ${
-                                index === stories.length - 1 ? "bg-black" : ""
-                            }`}
-                        >
+                        <div data-bg className="absolute inset-0 will-change-transform">
                             <Image
                                 src={story.image}
                                 alt=""
@@ -331,11 +326,7 @@ function StoriesSection() {
                                 priority={index === 0}
                                 sizes="100vw"
                                 unoptimized
-                                className={
-                                    index === stories.length - 1
-                                        ? "object-contain object-right"
-                                        : "object-cover object-center"
-                                }
+                                className="object-cover object-center"
                             />
                         </div>
                         <div
