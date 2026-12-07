@@ -12,34 +12,34 @@ const stories = [
     id: 1,
     title: "Our Chairperson's keynote address at AVPN Global Conference in Hong Kong.",
     category: "Leadership & Impact",
-    image: "/images/sectionlast.1.webp",
+    image: "/images/homelast1.webp",
   },
   {
     id: 2,
     title: "When we empower families, we transform the nation.",
     category: "Community Development",
-    image: "/images/sectionlast.2.webp",
+    image: "/images/homelastcomm.webp",
   },
   {
     id: 3,
     title: "Building brighter futures through education and opportunity.",
     category: "Education",
     image:
-      "/images/sectionlast.3.webp",
+      "/images/homelastedu.jpeg",
   },
   {
     id: 4,
     title: "Empowering women to create stronger communities.",
     category: "Women Empowerment",
     image:
-      "/images/sectionlast.4.webp",
+      "/images/homelastwomenemp.jpg",
   },
   {
     id: 5,
     title: "Creating healthier communities through accessible healthcare.",
     category: "Healthcare",
     image:
-      "/images/sectionlast.5.webp",
+      "/images/homelasthealth.jpg",
   },
 ];
 
