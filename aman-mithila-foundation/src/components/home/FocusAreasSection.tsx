@@ -37,7 +37,7 @@ const focusAreas: FocusArea[] = [
       "Our proposed work focuses on health awareness, wellbeing and helping communities connect with reliable information.",
     href: "/our-work/healthcare",
     image:
-      "/images/homepage/Section4/Healthcare.jpg",
+      "/images/health1.png",
     imageAlt: "Healthcare and community wellbeing",
     icon: HeartPulse,
     featured: true,
@@ -51,7 +51,7 @@ const focusAreas: FocusArea[] = [
       "Encouraging learning opportunities and educational awareness that can help individuals grow.",
     href: "/our-work/education",
     image:
-      "/images/homepage/Section4/Education.jpg", 
+      "/images/education1.avif", 
     imageAlt: "Children learning in a classroom",
     icon: GraduationCap,
     layout: "md:col-span-3 lg:col-span-5",
@@ -63,7 +63,7 @@ const focusAreas: FocusArea[] = [
     description:
       "Promoting women's welfare, awareness, dignity and opportunities for participation.",
     href: "/our-work/women-welfare",
-    image:"/images/homepage/Section4/Womenwelfare.jpg",
+    image:"/images/womenwelfare1.jpg",
     imageAlt: "Women participating in a community initiative",
     icon: UsersRound,
     layout: "md:col-span-3 lg:col-span-5",
@@ -76,7 +76,7 @@ const focusAreas: FocusArea[] = [
       "Supporting proposed initiatives focused on children's wellbeing, care, protection and development.",
     href: "/our-work/child-welfare",
     image:
-      "/images/homepage/Section4/Childwelfare.jpg",
+      "/images/childwelfare1.jpg",
     imageAlt: "Children spending time together",
     icon: Baby,
     layout: "md:col-span-3 lg:col-span-6",
