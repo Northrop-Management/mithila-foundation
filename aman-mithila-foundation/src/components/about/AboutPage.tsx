@@ -450,7 +450,7 @@ export default function AboutPage() {
             <div className="absolute -right-5 -top-5 h-full w-[85%] border border-[#F5BE3F]/50 max-sm:right-0" />
 
             <ImageReveal
-              src="/images/a1.webp"              alt="Community members connecting and supporting one another"
+              src="/images/about1.png"              alt="Community members connecting and supporting one another"
               priority
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="relative h-[540px] w-full md:h-[600px] max-sm:h-[390px]"
@@ -504,7 +504,7 @@ export default function AboutPage() {
           <div className="relative min-h-[570px] max-sm:min-h-[430px]">
 
             <ImageReveal
-              src="/images/a2.webp"
+              src="/images/about2.jpg"
               alt="People coming together as a community"
               className="absolute left-0 top-0 h-[470px] w-[83%] max-sm:h-[350px]"
               sizes="(max-width: 768px) 85vw, 45vw"
