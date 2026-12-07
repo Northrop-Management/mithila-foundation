@@ -10,7 +10,7 @@ import { useLanguage } from "@/lib/i18n";
 const stories = [
   {
     id: 1,
-    title: "Our Chairperson's keynote address at AVPN Global Conference in Hong Kong.",
+    title: "Our Chairperson's keynote address at AVPN Global Conference.",
     category: "Leadership & Impact",
     image: "/images/homelast1.webp",
   },

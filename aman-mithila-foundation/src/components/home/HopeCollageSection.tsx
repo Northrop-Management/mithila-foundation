@@ -135,7 +135,7 @@ export default function HopeCollageSection() {
           />
 
           <StoryPhoto
-            image="/images/section9.2.jpg"
+            image="/images/sec9.31.jpg"
             alt="Illustrative stock photograph of colorful folk-style painting"
             caption="GROWING STRONGER TOGETHER"
             delay={0.25}
