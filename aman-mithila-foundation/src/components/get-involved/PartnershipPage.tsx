@@ -3,7 +3,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import {
   AnimatePresence,
   motion,
@@ -79,21 +79,16 @@ const partnershipTypes = [
 
 const heroSlides = [
   {
-    image: "/images/partner1.jpg", alt: "People working together on a collaborative project",
-    eyebrow: "Shared purpose, collective action",
-    title: "Better Together",
+    image: "/images/partner1.jpg",
+    alt: "People working together on a collaborative project",
   },
   {
     image: "/images/partner2.jpg",
     alt: "Team members sharing ideas around a table",
-    eyebrow: "Ideas become possibilities",
-    title: "Ideas in Action",
   },
   {
     image: "/images/partner3.jpg",
     alt: "People collaborating in a community initiative",
-    eyebrow: "Working towards stronger communities",
-    title: "Together We Grow",
   },
 ];
 
@@ -101,14 +96,6 @@ const collaborationImages = [
   {
     src: "/images/partner4.jpeg",
     alt: "People planning a collaborative initiative",
-  },
-  {
-    src: "/images/partner4.jpeg",
-    alt: "Colleagues discussing ideas",
-  },
-  {
-    src: "/images/v5.webp",
-    alt: "People working together",
   },
 ];
 
@@ -176,12 +163,21 @@ export default function PartnershipPage() {
   const { t } = useLanguage();
   const reducedMotion = useReducedMotion();
   const [activeSlide, setActiveSlide] = useState(0);
-  const [activeCollage, setActiveCollage] = useState(0);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submissionStatus, setSubmissionStatus] = useState<{
     type: "success" | "error";
     message: string;
   } | null>(null);
+
+  useEffect(() => {
+    if (reducedMotion) return;
+
+    const timer = window.setInterval(() => {
+      setActiveSlide((current) => (current + 1) % heroSlides.length);
+    }, 5500);
+
+    return () => window.clearInterval(timer);
+  }, [reducedMotion]);
 
   const handlePartnershipSubmit = async (
     event: FormEvent<HTMLFormElement>
@@ -259,12 +255,6 @@ export default function PartnershipPage() {
     setActiveSlide(
       (current) =>
         (current - 1 + heroSlides.length) % heroSlides.length
-    );
-  };
-
-  const nextCollageImage = () => {
-    setActiveCollage(
-      (current) => (current + 1) % collaborationImages.length
     );
   };
 
@@ -405,53 +395,14 @@ export default function PartnershipPage() {
                       draggable={false}
                       className="pointer-events-none select-none object-cover"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#241322]/65 via-transparent to-transparent" />
-
-                    <div className="absolute bottom-14 left-10 right-10 text-white">
-                      <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#E8C98C]">
-                        {slide.eyebrow}
-                      </p>
-                      <h2 className="mt-2 font-[var(--font-heading)] text-4xl font-medium italic">
-                        {slide.title}
-                      </h2>
-                    </div>
                   </motion.div>
                 </AnimatePresence>
               </motion.div>
 
-              {/* Floating image badge */}
-              <motion.div
-                animate={
-                  reducedMotion
-                    ? undefined
-                    : { y: [0, -9, 0], rotate: [0, 2, 0] }
-                }
-                transition={{
-                  duration: 5,
-                  repeat: Infinity,
-                  ease: "easeInOut",
-                }}
-                className="absolute -bottom-2 -left-7 z-20 flex items-center gap-3 rounded-2xl border border-white/70 bg-[#FCF8F1]/95 p-4 shadow-xl backdrop-blur"
-              >
-                <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#E9E0CF] text-[#6E493D]">
-                  <Handshake size={22} />
-                </div>
-                <div>
-                  <p className="text-sm font-semibold text-[#351D32]">
-                    Shared purpose
-                  </p>
-                  <p className="mt-1 text-[10px] text-[#8B786D]">
-                    Collaboration starts here
-                  </p>
-                </div>
-              </motion.div>
-
-
-
               <div className="absolute -right-4 top-1/2 z-20 flex -translate-y-1/2 flex-col gap-2">
                 {heroSlides.map((item, index) => (
                   <button
-                    key={item.title}
+                    key={item.image}
                     type="button"
                     aria-label={`Show slide ${index + 1}`}
                     aria-pressed={activeSlide === index}
@@ -558,51 +509,16 @@ export default function PartnershipPage() {
                 amplitude={4}
                 duration={8}
               >
-                <AnimatePresence mode="wait">
-                  <motion.div
-                    key={activeCollage}
-                    initial={
-                      reducedMotion
-                        ? { opacity: 1 }
-                        : { opacity: 0, scale: 1.08, rotate: 2 }
-                    }
-                    animate={{ opacity: 1, scale: 1, rotate: 0 }}
-                    exit={{ opacity: 0, scale: 0.95, rotate: -2 }}
-                    transition={{ duration: reducedMotion ? 0.15 : 0.65 }}
-                    className="absolute inset-0 overflow-hidden rounded-[48%_52%_40%_60%/42%_40%_60%_58%] shadow-[0_25px_65px_rgba(53,29,50,0.16)]"
-                  >
-                    <Image
-                      src={collaborationImages[activeCollage].src}
-                      alt={collaborationImages[activeCollage].alt}
-                      fill
-                      sizes="(max-width: 768px) 90vw, 40vw"
-                      className="object-cover"
-                    />
-                  </motion.div>
-                </AnimatePresence>
+                <div className="absolute inset-0 overflow-hidden rounded-[48%_52%_40%_60%/42%_40%_60%_58%] shadow-[0_25px_65px_rgba(53,29,50,0.16)]">
+                  <Image
+                    src={collaborationImages[0].src}
+                    alt={collaborationImages[0].alt}
+                    fill
+                    sizes="(max-width: 768px) 90vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
               </OrganicFloat>
-
-              <motion.div
-                animate={
-                  reducedMotion
-                    ? undefined
-                    : { y: [0, 10, 0], rotate: [4, 2, 4] }
-                }
-                transition={{
-                  duration: 6,
-                  repeat: Infinity,
-                  ease: "easeInOut",
-                }}
-                className="absolute -bottom-1 right-0 h-[205px] w-[185px] overflow-hidden rounded-[42%_58%_56%_44%/52%_43%_57%_48%] border-[7px] border-[#F0E9DE] shadow-xl max-sm:h-[155px] max-sm:w-[145px]"
-              >
-                <Image
-                  src="/images/v4.webp"
-                  alt="A group of people connecting"
-                  fill
-                  sizes="185px"
-                  className="object-cover"
-                />
-              </motion.div>
 
               <div className="absolute -bottom-8 left-6 z-10 flex items-center gap-3 rounded-2xl bg-[#351D32] px-5 py-4 text-white shadow-xl">
                 <Sparkles size={20} className="text-[#D8B77B]" />
@@ -614,16 +530,6 @@ export default function PartnershipPage() {
                 </div>
               </div>
 
-              <div className="absolute right-0 top-8 flex flex-col gap-2">
-                <button
-                  type="button"
-                  onClick={nextCollageImage}
-                  aria-label="Show next collaboration photo"
-                  className="flex h-12 w-12 items-center justify-center rounded-full border border-[#BCA98F] bg-[#FCF8F1] text-[#351D32] shadow-md transition hover:bg-[#351D32] hover:text-white"
-                >
-                  <ArrowRight size={19} />
-                </button>
-              </div>
             </div>
           </Reveal>
 

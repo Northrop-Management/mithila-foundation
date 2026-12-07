@@ -38,7 +38,7 @@ const initiatives: Initiative[] = [
     description:
       "Discover the timeless beauty of Madhubani painting, a celebrated folk art tradition known for its intricate patterns, vibrant colours and stories inspired by nature, mythology and everyday life.",
     href: "/mithila-heritage/homepage/madhubani-art",
-    image: "/images/mithfest1.jpg",
+    image: "/images/mithart1.jpg",
     imageAlt: "Traditional Indian folk art and painting",
     surface: "bg-[#F4EDE1]",
     text: "text-[#321613]",
@@ -51,7 +51,7 @@ const initiatives: Initiative[] = [
     description:
       "Experience the cultural richness of Mithila through its traditional festivals, rituals, celebrations and customs that bring generations together and preserve a unique cultural identity.",
     href: "/mithila-heritage/homepage/festivals-traditions",
-    image: "/images/mithart1.jpg",
+    image: "/images/mithfest1.jpg",
     imageAlt: "Traditional Indian cultural celebration",
     surface: "bg-[#FCF6E9]",
     text: "text-[#321613]",

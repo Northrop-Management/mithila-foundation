@@ -445,12 +445,6 @@ export default function ContactPage() {
                 sizes="(max-width: 1024px) 90vw, 45vw"
                 className="object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#321613]/35 via-transparent to-transparent" />
-              <div className="absolute bottom-9 left-8 right-8 text-white">
-                <p className="font-serif text-3xl italic leading-tight sm:text-4xl">
-                  {t("A little conversation can create a big change.")}
-                </p>
-              </div>
             </motion.div>
 
             <FloatingIcon
