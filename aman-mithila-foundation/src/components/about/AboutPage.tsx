@@ -59,7 +59,7 @@ const focusAreas = [
     category: "HEALTH & WELL-BEING",
     description:
       "Promoting healthcare services and awareness through health camps, maternal and child care, nutrition, sanitation and disease prevention.",
-    image: "/images/a4.webp",
+    image: "/images/abouthealth.jpg",
     icon: Stethoscope,
     size: "large",
   },
@@ -70,7 +70,7 @@ const focusAreas = [
     category: "KNOWLEDGE & OPPORTUNITY",
     description:
       "Supporting literacy, scholarships, digital learning, vocational skills and preservation of Mithila's language, art and culture.",
-    image: "/images/a5.webp",
+    image: "/images/aboutedu1.webp",
     icon: GraduationCap,
     size: "small",
   },
@@ -81,7 +81,7 @@ const focusAreas = [
     category: "CHILDREN & FUTURE",
     description:
       "Promoting children's protection, education, nutrition and development, including prevention of child labour and child marriage.",
-    image: "/images/a6.webp",
+    image: "/images/aboutchild.jpg",
         icon: Baby,
     size: "small",
   },
@@ -92,7 +92,7 @@ const focusAreas = [
     category: "EQUALITY & EMPOWERMENT",
     description:
       "Encouraging equality, skills, livelihoods, self-help groups and legal and health awareness.",
-    image: "/images/a7.webp",
+    image: "/images/aboutwomenwelfare.jpg",
         icon: Users,
     size: "small",
   },
@@ -103,7 +103,7 @@ const focusAreas = [
     category: "COMMUNITY & CARE",
     description:
       "Supporting disaster relief, older people, people with disabilities and communities in need through social services.",
-    image: "/images/a8.webp",
+    image: "/images/aboutsocialwelfare.jpeg",
     icon: HandHeart,
     size: "large",
   },

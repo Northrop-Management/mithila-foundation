@@ -41,10 +41,10 @@ export default function Header() {
 
   return (
     <header className='site-header [position:sticky] [top:0] [z-index:50] [background:rgba(252,_246,_233,_0.97)] [border-bottom:1px_solid_var(--border)] [backdrop-filter:blur(14px)]'>
-      <div className='container header-inner relative [width:min(_calc(100%_-_48px),_var(--container-width)_)] [margin-inline:auto] max-[768px]:[width:min(calc(100%_-_32px),_var(--container-width))] [.volunteer-bottom-note_&]:[display:flex] [.volunteer-bottom-note_&]:[align-items:center] [.volunteer-bottom-note_&]:[justify-content:space-between] [.volunteer-bottom-note_&]:[gap:20px] max-[720px]:[.volunteer-bottom-note_&]:[align-items:flex-start] max-[720px]:[.volunteer-bottom-note_&]:[flex-direction:column] [min-height:88px] [display:flex] [align-items:center] [justify-content:space-between] [gap:16px] max-[1000px]:[min-height:76px] max-[1000px]:[gap:4px] max-[340px]:[gap:2px]'>
+      <div className='container header-inner relative [width:min(_calc(100%_-_48px),_var(--container-width)_)] [margin-inline:auto] max-[768px]:[width:min(calc(100%_-_32px),_var(--container-width))] [.volunteer-bottom-note_&]:[display:flex] [.volunteer-bottom-note_&]:[align-items:center] [.volunteer-bottom-note_&]:[justify-content:space-between] [.volunteer-bottom-note_&]:[gap:20px] max-[720px]:[.volunteer-bottom-note_&]:[align-items:flex-start] max-[720px]:[.volunteer-bottom-note_&]:[flex-direction:column] [min-height:88px] [display:flex] [align-items:center] [justify-content:space-between] [gap:16px] max-[1000px]:[min-height:76px] max-[1000px]:[gap:4px] max-[380px]:[gap:2px]'>
         <Link
           href="/"
-          className='brand [display:inline-flex] [align-items:center] [gap:12px] [flex-shrink:0] focus-visible:[outline:3px_solid_var(--accent)] focus-visible:[outline-offset:4px] max-[650px]:[gap:6px]'
+          className='brand whitespace-nowrap [display:inline-flex] [align-items:center] [gap:12px] [flex-shrink:0] focus-visible:[outline:3px_solid_var(--accent)] focus-visible:[outline-offset:4px] max-[650px]:[gap:6px]'
           aria-label={t("Aman Mithila Seva Foundation home")}
           onClick={() => setMobileOpen(false)}
         >
@@ -57,7 +57,7 @@ export default function Header() {
         </Link>
 
         <button
-          className='mobile-menu-button [display:none] [border:0] [border-radius:8px] [background:transparent] [color:var(--primary)] [transition:background-color_0.2s_ease] hover:[background:var(--surface-soft)] focus-visible:[outline:3px_solid_var(--accent)] focus-visible:[outline-offset:3px] max-[1000px]:[order:3] max-[1000px]:[display:grid] max-[1000px]:[place-items:center] max-[1000px]:[padding:6px] max-[380px]:[padding:4px]'
+          className='mobile-menu-button shrink-0 [display:none] [border:0] [border-radius:8px] [background:transparent] [color:var(--primary)] [transition:background-color_0.2s_ease] hover:[background:var(--surface-soft)] focus-visible:[outline:3px_solid_var(--accent)] focus-visible:[outline-offset:3px] max-[1000px]:[order:3] max-[1000px]:[display:grid] max-[1000px]:[place-items:center] max-[1000px]:[padding:6px] max-[380px]:[padding:4px]'
           aria-label={mobileOpen ? t("Close navigation") : t("Open navigation")}
           aria-expanded={mobileOpen}
           aria-controls="primary-navigation"
@@ -154,7 +154,7 @@ export default function Header() {
                 setLanguage(selectedLanguage);
               }
             }}
-            className="w-[132px] cursor-pointer appearance-none rounded-full border border-[#E8DDCE] bg-[#FCF6E9] py-2 pl-3 pr-8 text-[11px] font-bold text-[#735A53] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5BE3F] max-[1000px]:w-[110px] max-[1000px]:py-1.5 max-[1000px]:text-[10px]"
+            className="w-[132px] cursor-pointer appearance-none rounded-full border border-[#E8DDCE] bg-[#FCF6E9] py-2 pl-3 pr-8 text-[11px] font-bold text-[#735A53] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5BE3F] max-[1000px]:w-[110px] max-[1000px]:py-1.5 max-[1000px]:text-[10px] max-[650px]:w-[92px] max-[380px]:w-[82px]"
           >
             <option value="" disabled>{t("Choose your language")}</option>
             <option value="en" lang="en">English</option>
@@ -169,9 +169,9 @@ export default function Header() {
         </div>
 
         <div className='header-actions shrink-0 [order:3] max-[1000px]:[order:2] max-[1000px]:[display:flex]'>
-          <Link href="/get-involved/donate" className='home-button-primary header-cta whitespace-nowrap max-[1000px]:[min-height:40px] max-[1000px]:[gap:6px] max-[1000px]:[padding:6px_8px] max-[1000px]:[font-size:12px] max-[340px]:[gap:4px] max-[340px]:[padding:4px_6px] max-[340px]:[font-size:11px]'>
+          <Link href="/get-involved/donate" aria-label={t("Donate")} className='home-button-primary header-cta whitespace-nowrap max-[1000px]:[min-height:40px] max-[1000px]:[gap:6px] max-[1000px]:[padding:6px_8px] max-[1000px]:[font-size:12px] max-[420px]:[gap:4px] max-[420px]:[padding:4px_6px] max-[420px]:[font-size:11px]'>
             <HeartHandshake size={17} />
-            Donate
+            <span className="max-[340px]:hidden">{t("Donate")}</span>
           </Link>
         </div>
       </div>
