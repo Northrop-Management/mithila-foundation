@@ -4,13 +4,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
-import {
-  ArrowUpRight,
-  GraduationCap,
-  HandHeart,
-  HeartPulse,
-  type LucideIcon,
-} from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import {
   motion,
   useMotionValueEvent,
@@ -22,13 +16,11 @@ import { useLanguage } from "@/lib/i18n";
 
 type Initiative = {
   id: string;
-  category: string;
   title: string;
   description: string;
   href: string;
   image: string;
   imageAlt: string;
-  icon: LucideIcon;
   surface: string;
   text: string;
   accent: string;
@@ -42,14 +34,12 @@ type Initiative = {
 const initiatives: Initiative[] = [
   {
     id: "madhubani-art",
-    category: "MADHUBANI ART & PAINTING",
     title: "Madhubani Art & Painting",
     description:
       "Discover the timeless beauty of Madhubani painting, a celebrated folk art tradition known for its intricate patterns, vibrant colours and stories inspired by nature, mythology and everyday life.",
     href: "/mithila-heritage/homepage/madhubani-art",
     image: "/images/homepage/mithilla/1.jpg",
     imageAlt: "Traditional Indian folk art and painting",
-    icon: HandHeart,
     surface: "bg-[#F4EDE1]",
     text: "text-[#321613]",
     accent: "text-[#772523]",
@@ -57,14 +47,12 @@ const initiatives: Initiative[] = [
   },
   {
     id: "festivals-traditions",
-    category: "FESTIVALS & TRADITIONS",
     title: "Festivals & Traditions",
     description:
       "Experience the cultural richness of Mithila through its traditional festivals, rituals, celebrations and customs that bring generations together and preserve a unique cultural identity.",
     href: "/mithila-heritage/homepage/festivals-traditions",
     image: "/images/homepage/mithilla/2.1.jpg",
     imageAlt: "Traditional Indian cultural celebration",
-    icon: GraduationCap,
     surface: "bg-[#FCF6E9]",
     text: "text-[#321613]",
     accent: "text-[#735A53]",
@@ -72,14 +60,12 @@ const initiatives: Initiative[] = [
   },
   {
     id: "folk-music-literature",
-    category: "MUSIC & LITERATURE",
     title: "Folk Music & Literature",
     description:
       "Celebrate the soulful folk songs, Maithili language, literature, poetry and storytelling traditions that reflect the emotions, wisdom and cultural heritage of Mithila.",
     href: "/mithila-heritage/homepage/folk-music-literature",
     image: "/images/homepage/mithilla/3.jpg",
     imageAlt: "Folk music and cultural performance",
-    icon: HeartPulse,
     surface: "bg-[#244D26]",
     text: "text-[#FCF6E9]",
     accent: "text-[#F5BE3F]",
@@ -87,14 +73,12 @@ const initiatives: Initiative[] = [
   },
   {
     id: "crafts-local-heritage",
-    category: "CRAFTS & HERITAGE",
     title: "Crafts & Local Heritage",
     description:
       "Explore the traditional craftsmanship of Mithila, including bamboo work, sikki grass crafts, handmade creations and indigenous skills passed down through generations.",
     href: "/mithila-heritage/crafts-local-heritage",
     image: "/images/homepage/mithilla/4.jpg",
     imageAlt: "Traditional Mithila handicrafts and craftsmanship",
-    icon: HandHeart,
     surface: "bg-[#E8DDCE]",
     text: "text-[#321613]",
     accent: "text-[#772523]",
@@ -367,7 +351,6 @@ function InitiativeStackCard({
   reducedMotion: boolean;
 }) {
   const { t } = useLanguage();
-  const Icon = initiative.icon;
 
   const rangeStart = index / cardCount;
   const rangeEnd = (index + 1) / cardCount;
@@ -424,18 +407,14 @@ function InitiativeStackCard({
             ease: "easeOut",
           }}
         >
-          <span
-            className={`mb-4 inline-flex items-center gap-2 text-[10px] font-bold tracking-[0.18em] ${initiative.accent}`}
+          <h2
+            className="max-w-[510px] font-serif leading-[1.03]"
+            style={{ fontSize: "calc(clamp(2rem, 4vw, 4rem) - 4px)" }}
           >
-            <Icon size={16} strokeWidth={1.7} />
-            {t(initiative.category)}
-          </span>
-
-          {/* <h2 className="max-w-[510px] font-serif text-[clamp(2rem,4vw,4rem)] leading-[1.03]">
             {t(initiative.title)}
-          </h2> */}
+          </h2>
 
-          <p className="mt-5 max-w-[440px] text-sm leading-7 opacity-80 sm:text-base">
+          <p className="mt-4 max-w-[440px] text-sm leading-7 opacity-80 sm:text-base">
             {t(initiative.description)}
           </p>
 
@@ -773,11 +752,13 @@ export default function InitiativesSection() {
                     aria-live="polite"
                     aria-atomic="true"
                   >
-                    <span className="text-[11px] font-extrabold tracking-[0.16em] text-[#735A53] sm:text-xs">
-                      {t(activeInitiative.category)}
-                    </span>
-
-                    <h3 className="mt-2 font-sans text-[clamp(1.35rem,2.4vw,2.25rem)] leading-[1.08] text-[#772523]">
+                    <h3
+                      className="font-sans leading-[1.08] text-[#772523]"
+                      style={{
+                        fontSize:
+                          "calc(clamp(1.35rem, 2.4vw, 2.25rem) - 4px)",
+                      }}
+                    >
                       {t(activeInitiative.title)}
                     </h3>
 
