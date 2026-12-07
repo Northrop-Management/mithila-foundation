@@ -79,18 +79,18 @@ const partnershipTypes = [
 
 const heroSlides = [
   {
-    image:"/images/p1.webp",    alt: "People working together on a collaborative project",
+    image: "/images/partner1.jpg", alt: "People working together on a collaborative project",
     eyebrow: "Shared purpose, collective action",
     title: "Better Together",
   },
   {
-    image:"/images/p2.webp",
+    image: "/images/partner2.jpg",
     alt: "Team members sharing ideas around a table",
     eyebrow: "Ideas become possibilities",
     title: "Ideas in Action",
   },
   {
-    image:"/images/v3.webp",
+    image: "/images/partner3.jpg",
     alt: "People collaborating in a community initiative",
     eyebrow: "Working towards stronger communities",
     title: "Together We Grow",
@@ -99,11 +99,11 @@ const heroSlides = [
 
 const collaborationImages = [
   {
-    src: "/images/p3.webp",
+    src: "/images/partner4.jpeg",
     alt: "People planning a collaborative initiative",
   },
   {
-    src: "/images/v1.webp",
+    src: "/images/partner4.jpeg",
     alt: "Colleagues discussing ideas",
   },
   {
@@ -456,11 +456,10 @@ export default function PartnershipPage() {
                     aria-label={`Show slide ${index + 1}`}
                     aria-pressed={activeSlide === index}
                     onClick={() => setActiveSlide(index)}
-                    className={`h-2 rounded-full transition-all duration-300 ${
-                      activeSlide === index
+                    className={`h-2 rounded-full transition-all duration-300 ${activeSlide === index
                         ? "h-8 w-2 bg-[#8B594A]"
                         : "w-2 bg-[#BDAA96] hover:bg-[#8B594A]"
-                    }`}
+                      }`}
                   />
                 ))}
               </div>
@@ -520,7 +519,7 @@ export default function PartnershipPage() {
                     >
                       <Icon size={25} strokeWidth={1.6} />
                     </motion.div>
-              
+
                   </div>
 
                   <div className="relative z-10 mt-8">
@@ -597,7 +596,8 @@ export default function PartnershipPage() {
                 className="absolute -bottom-1 right-0 h-[205px] w-[185px] overflow-hidden rounded-[42%_58%_56%_44%/52%_43%_57%_48%] border-[7px] border-[#F0E9DE] shadow-xl max-sm:h-[155px] max-sm:w-[145px]"
               >
                 <Image
-                  src="/images/v4.webp"                  alt="A group of people connecting"
+                  src="/images/v4.webp"
+                  alt="A group of people connecting"
                   fill
                   sizes="185px"
                   className="object-cover"
@@ -846,11 +846,10 @@ export default function PartnershipPage() {
                   <p
                     role={submissionStatus.type === "error" ? "alert" : "status"}
                     aria-live="polite"
-                    className={`text-center text-sm leading-6 ${
-                      submissionStatus.type === "success"
+                    className={`text-center text-sm leading-6 ${submissionStatus.type === "success"
                         ? "text-[#244D26]"
                         : "text-[#772523]"
-                    }`}
+                      }`}
                   >
                     {t(submissionStatus.message)}
                   </p>

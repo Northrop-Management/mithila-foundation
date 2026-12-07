@@ -30,7 +30,7 @@ import {
   Play,
 } from "lucide-react";
 
-import { OrganicFloat, Reveal } from "./MotionEffects";
+import { Reveal } from "./MotionEffects";
 import { useLanguage } from "@/lib/i18n";
 
 /* --------------------------------------------------
@@ -100,36 +100,20 @@ const roles = [
 
 const volunteerSlides = [
   {
-    image:"/images/v1.webp" ,
-       alt: "Volunteers working together around a table",
-    category: "COMMUNITY PARTICIPATION",
-    title: "Together, we can create change.",
-    description:
-      "People coming together, sharing ideas and supporting meaningful community work.",
+    image: "/images/v1.jpg",
+    alt: "Volunteers working together around a table",
   },
   {
-    image:"/images/v2.webp",
+    image: "/images/v21.webp",
     alt: "Children participating in a learning activity",
-    category: "EDUCATION SUPPORT",
-    title: "Encouraging every young mind.",
-    description:
-      "Supporting learning, educational awareness and opportunities for children.",
   },
   {
-    image:"/images/v3.webp",
+    image: "/images/v3.jpeg",
     alt: "People participating in community volunteering",
-    category: "SOCIAL ENGAGEMENT",
-    title: "Small efforts. Shared purpose.",
-    description:
-      "Building connections through participation, cooperation and local engagement.",
   },
   {
-    image:"/images/v4.webp",
+    image: "/images/v4.jpg",
     alt: "Volunteers helping with community activities",
-    category: "VOLUNTEER ACTION",
-    title: "Be part of something meaningful.",
-    description:
-      "Contributing time, skills and compassion towards community-focused objectives.",
   },
 ];
 
@@ -246,53 +230,9 @@ function VolunteerImageSlider() {
               className="pointer-events-none object-cover"
             />
 
-            <div className="absolute inset-0 bg-gradient-to-t from-[#251713]/75 via-transparent to-[#251713]/5" />
           </motion.div>
         </AnimatePresence>
-
-        {/* Image text */}
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 z-10 p-7 text-white sm:p-9">
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={activeSlide.title}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -12 }}
-              transition={{ duration: 0.45 }}
-            >
-              <span className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#F0CF91]">
-                {activeSlide.category}
-              </span>
-
-              <h3 className="mt-3 max-w-sm font-serif text-3xl leading-tight sm:text-4xl">
-                {activeSlide.title}
-              </h3>
-
-              <p className="mt-3 max-w-sm text-sm leading-6 text-white/80">
-                {activeSlide.description}
-              </p>
-            </motion.div>
-          </AnimatePresence>
-        </div>
-
-
       </div>
-
-      {/* Floating badge */}
-      <OrganicFloat
-        className="absolute -left-5 top-[28%] z-20 sm:-left-10"
-        amplitude={7}
-        duration={5}
-      >
-        <div className="flex h-[76px] w-[76px] items-center justify-center rounded-full bg-[#C49A52] text-[#351D32] shadow-xl sm:h-[90px] sm:w-[90px]">
-          <div className="text-center">
-            <HeartHandshake className="mx-auto mb-1" size={23} />
-            <span className="text-[9px] font-bold uppercase tracking-wider">
-              Together
-            </span>
-          </div>
-        </div>
-      </OrganicFloat>
 
     </div>
   );
@@ -303,8 +243,6 @@ function VolunteerImageSlider() {
 -------------------------------------------------- */
 
 function VolunteerHero() {
-  const reducedMotion = useReducedMotion();
-
   return (
     <section className="relative isolate overflow-hidden bg-[#F4EDE1] px-5 py-20 md:px-10 md:py-28">
       {/* Background decoration */}
@@ -679,7 +617,7 @@ function VolunteerInterest() {
           {/* Organic secondary image */}
           <div className="relative mt-9 h-[270px] overflow-hidden rounded-[38%_62%_50%_50%/45%_40%_60%_55%]">
             <Image
-              src="/images/v3.webp"
+              src="/images/v51.webp"
               alt={t("People working together in a volunteering activity")}
               fill
               sizes="(max-width: 1024px) 100vw, 45vw"
