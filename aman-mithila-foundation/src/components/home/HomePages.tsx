@@ -89,7 +89,7 @@ function SplitWords({ text }: { text: string }) {
         <>
             {words.map((word, i) => (
                 <span key={i}>
-                    <span className="-mb-[0.14em] inline-block overflow-hidden pb-[0.14em] align-bottom">
+                    <span className="-mb-[0.14em] inline-block  pb-[0.14em] align-bottom">
                         <span data-word className="inline-block will-change-transform">
                             {word}
                         </span>
