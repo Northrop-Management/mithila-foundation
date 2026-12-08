@@ -14,10 +14,17 @@ import {
 
 import { navigation } from "@/lib/navigation";
 import { useLanguage } from "@/lib/i18n";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuRadioGroup,
+  DropdownMenuRadioItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const pathname = usePathname();
   const { language, setLanguage, t } = useLanguage();
 
@@ -32,7 +39,6 @@ export default function Header() {
     const closeOnEscape = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
         setMobileOpen(false);
-        setActiveDropdown(null);
       }
     };
 
@@ -79,10 +85,8 @@ export default function Header() {
 
             return (
             <div
-              className={`nav-item shrink-0 [position:relative] ${
-                activeDropdown === item.label ? "dropdown-open" : ""
-              }`}
-              key={item.label}
+            className="nav-item shrink-0 [position:relative]"
+            key={item.label}
             >
               <div className='nav-link-row [display:flex] [align-items:center] [gap:2px] max-[1280px]:[justify-content:space-between]'>
                 <Link
@@ -95,83 +99,85 @@ export default function Header() {
                 </Link>
 
                 {item.children && (
-                  <button
-                    className='dropdown-toggle [display:grid] [place-items:center] [width:23px] [height:32px] [border:0] [border-radius:6px] [background:transparent] [color:var(--text-secondary)] hover:[background:var(--surface-soft)] focus-visible:[outline:3px_solid_var(--accent)] focus-visible:[outline-offset:2px] max-[1280px]:[width:40px] max-[1280px]:[height:42px]'
-                    aria-label={`${t("Toggle")} ${t(item.label)} ${t("submenu")}`}
-                    aria-expanded={activeDropdown === item.label}
-                    onClick={() =>
-                      setActiveDropdown(
-                        activeDropdown === item.label
-                          ? null
-                          : item.label
-                      )
-                    }
-                  >
-                    <ChevronDown size={15} />
-                  </button>
+                  <DropdownMenu>
+                    <DropdownMenuTrigger
+                      className='dropdown-toggle [display:grid] [place-items:center] [width:23px] [height:32px] [border:0] [border-radius:6px] [background:transparent] [color:var(--text-secondary)] hover:[background:var(--surface-soft)] focus-visible:[outline:3px_solid_var(--accent)] focus-visible:[outline-offset:2px] max-[1280px]:[width:40px] max-[1280px]:[height:42px]'
+                      aria-label={`${t("Toggle")} ${t(item.label)} ${t("submenu")}`}
+                    >
+                      <ChevronDown size={15} />
+                    </DropdownMenuTrigger>
+                    <DropdownMenuContent
+                      align="start"
+                      sideOffset={8}
+                      className="min-w-[220px] rounded-xl border border-[#E4D8C8] bg-[#FCF6E9]/95 p-2 shadow-[0_15px_35px_rgba(53,22,41,0.12)] backdrop-blur-[14px]"
+                    >
+                      {item.children.map((child) => (
+                        <DropdownMenuItem
+                          key={child.href}
+                          render={
+                            <Link
+                              href={child.href}
+                              aria-current={isPathActive(child.href) ? "page" : undefined}
+                              className="block whitespace-nowrap rounded-lg px-3 py-2.5 text-[13px] font-medium text-[#321613] no-underline"
+                              onClick={() => setMobileOpen(false)}
+                            />
+                          }
+                          className="rounded-lg px-3 py-2.5 text-[13px] text-[#321613] hover:bg-[#F4EDE1] focus:bg-[#F4EDE1]"
+                        >
+                          {t(child.label)}
+                        </DropdownMenuItem>
+                      ))}
+                    </DropdownMenuContent>
+                  </DropdownMenu>
                 )}
               </div>
 
-              {item.children && (
-                <div
-                  className="nav-dropdown [position:absolute] [top:calc(100%_-_8px)] [left:0] [min-width:220px] [display:none] [padding:10px] [border:1px_solid_var(--border)] [background:white] [box-shadow:0_15px_35px_rgba(53,_22,_41,_0.12)] min-[1280px]:[.nav-item:hover_&]:[display:block] min-[1280px]:[.nav-item:focus-within_&]:[display:block] [&_a]:[display:block] [&_a]:[padding:11px_12px] [&_a]:[color:var(--text-primary)] [&_a]:[font-size:13px] [&_a]:[transition:background_0.2s_ease,_color_0.2s_ease] [&_a:hover]:[background:var(--surface-soft)] [&_a:hover]:[color:var(--primary)] [&_a+_a]:[margin-top:4px] max-[1280px]:[position:static] max-[1280px]:[min-width:0] max-[1280px]:[padding:0_0_8px_15px] max-[1280px]:[border:0] max-[1280px]:[background:transparent] max-[1280px]:[box-shadow:none] max-[1280px]:[.nav-item.dropdown-open_&]:[display:block] max-[1280px]:[&_a]:[padding:10px]"
-                >
-                  {item.children.map((child) => (
-                    <Link
-                      href={child.href}
-                      key={child.href}
-                      aria-current={isPathActive(child.href) ? "page" : undefined}
-                      className="whitespace-nowrap focus-visible:[outline:3px_solid_var(--accent)] focus-visible:[outline-offset:3px]"
-                      onClick={() => {
-                        setMobileOpen(false);
-                        setActiveDropdown(null);
-                      }}
-                    >
-                      {t(child.label)}
-                    </Link>
-                  ))}
-                </div>
-              )}
             </div>
             );
           })}
         </nav>
 
         <div className="relative ml-auto shrink-0 [order:2] max-[1280px]:[order:1]">
-          <label className="sr-only" htmlFor="site-language-select">
-            {t("Choose your language")}
-          </label>
-          <Languages
-            aria-hidden="true"
-            size={16}
-            className="pointer-events-none absolute left-3 top-1/2 z-10 -translate-y-1/2 text-[#735A53] max-[1280px]:hidden"
-          />
-          <select
-            id="site-language-select"
-            value={language}
-            aria-label={t("Choose your language")}
-            onChange={(event) => {
-              const selectedLanguage = event.currentTarget.value;
-              if (
-                selectedLanguage === "en" ||
-                selectedLanguage === "hi" ||
-                selectedLanguage === "mai"
-              ) {
-                setLanguage(selectedLanguage);
-              }
-            }}
-            className="h-11 w-[148px] cursor-pointer appearance-none rounded-full border border-[#E8DDCE] bg-white/90 pl-10 pr-9 text-sm font-semibold text-[#321613] shadow-[0_3px_12px_rgba(50,22,19,0.06)] outline-none transition-[border-color,box-shadow,background-color] hover:border-[#C49A52] hover:bg-white hover:shadow-[0_5px_16px_rgba(50,22,19,0.1)] focus-visible:border-[#C49A52] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5BE3F] max-[1280px]:h-10 max-[1280px]:w-[118px] max-[1280px]:pl-3 max-[1280px]:pr-7 max-[1280px]:text-xs max-[420px]:w-[104px] max-[380px]:w-[100px] max-[420px]:text-[11px]"
-          >
-            <option value="" disabled>{t("Choose your language")}</option>
-            <option value="en" lang="en">English</option>
-            <option value="hi" lang="hi">हिन्दी</option>
-            <option value="mai" lang="mai">मैथिली</option>
-          </select>
-          <ChevronDown
-            aria-hidden="true"
-            size={15}
-            className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-[#735A53] max-[1280px]:right-2.5"
-          />
+          <DropdownMenu>
+            <DropdownMenuTrigger
+              aria-label={t("Choose your language")}
+              className="h-11 w-[148px] cursor-pointer rounded-full border border-[#E8DDCE] bg-[#FCF6E9]/95 px-3 text-sm font-semibold text-[#321613] shadow-[0_3px_12px_rgba(50,22,19,0.06)] outline-none transition-[border-color,box-shadow,background-color] hover:border-[#C49A52] hover:bg-[#FCF6E9] hover:shadow-[0_5px_16px_rgba(50,22,19,0.1)] focus-visible:border-[#C49A52] max-[1280px]:h-10 max-[1280px]:w-[118px] max-[1280px]:text-xs max-[420px]:w-[104px] max-[380px]:w-[100px] max-[420px]:text-[11px]"
+            >
+              <span className="flex items-center justify-between gap-2">
+                <span className="flex items-center gap-2">
+                  <Languages aria-hidden="true" size={16} className="text-[#735A53] max-[1280px]:hidden" />
+                  <span lang={language}>
+                    {language === "en" ? "English" : language === "hi" ? "हिन्दी" : "मैथिली"}
+                  </span>
+                </span>
+                <ChevronDown aria-hidden="true" size={15} className="shrink-0 text-[#735A53]" />
+              </span>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent
+              align="end"
+              sideOffset={8}
+              className="min-w-[148px] rounded-xl border border-[#E4D8C8] bg-[#FCF6E9]/95 p-2 shadow-[0_15px_35px_rgba(53,22,41,0.12)] backdrop-blur-[14px]"
+            >
+              <DropdownMenuRadioGroup
+                value={language}
+                onValueChange={(value) => {
+                  if (value === "en" || value === "hi" || value === "mai") {
+                    setLanguage(value);
+                  }
+                }}
+              >
+                <DropdownMenuRadioItem value="en" lang="en" className="rounded-lg py-2.5 pl-8 pr-3 text-sm text-[#321613] focus:bg-[#F4EDE1]">
+                  English
+                </DropdownMenuRadioItem>
+                <DropdownMenuRadioItem value="hi" lang="hi" className="rounded-lg py-2.5 pl-8 pr-3 text-sm text-[#321613] focus:bg-[#F4EDE1]">
+                  हिन्दी
+                </DropdownMenuRadioItem>
+                <DropdownMenuRadioItem value="mai" lang="mai" className="rounded-lg py-2.5 pl-8 pr-3 text-sm text-[#321613] focus:bg-[#F4EDE1]">
+                  मैथिली
+                </DropdownMenuRadioItem>
+              </DropdownMenuRadioGroup>
+            </DropdownMenuContent>
+          </DropdownMenu>
         </div>
 
         <div className='header-actions shrink-0 [order:3] max-[1280px]:[order:2] max-[1280px]:[display:flex]'>
