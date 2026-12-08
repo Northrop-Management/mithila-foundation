@@ -465,7 +465,7 @@ export const programmePageContent: Record<ProgrammeSlug, ProgrammePageContent> =
         label: "CONNECTION",
       },
       {
-        src: "/images/",
+        src: "/images/womenimg6.jpg",
         alt: "Volunteers helping with a community activity",
         label: "SHARED ACTION",
       },
