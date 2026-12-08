@@ -41,7 +41,7 @@ const stories: Story[] = [
         title: "Creating hope, empowering lives.",
         description:
             "Building stronger communities through compassion, meaningful initiatives and opportunities for a better tomorrow.",
-        image: "/images/hero2.jpg",
+        image: "/images/home/foundation-community-hero.jpg",
         link: "/get-involved/donate",
         button: "Donate",
         secondaryLink: "/our-work",
@@ -53,7 +53,7 @@ const stories: Story[] = [
         title: "Every child deserves a brighter future.",
         description:
             "Supporting educational opportunities, learning resources and the development of young minds.",
-        image: "/images/hero1.jpg",
+        image: "/images/home/education-opportunity-hero.jpg",
         link: "/our-work/education",
         button: "Explore Education",
     },
@@ -63,7 +63,7 @@ const stories: Story[] = [
         title: "Stronger communities begin together.",
         description:
             "Working towards inclusive communities through care, participation and meaningful social support.",
-        image: "/images/hero3.jpg",
+        image: "/images/home/community-welfare-hero.jpg",
         link: "/our-work/social-services",
         button: "Explore What We Do",
     },
@@ -73,7 +73,7 @@ const stories: Story[] = [
         title: "Preserving our roots, inspiring tomorrow.",
         description:
             "Recognising the importance of preserving and promoting the language, art, culture and heritage of Mithila.",
-        image: "/images/hero421.jpg",
+        image: "/images/home/mithila-heritage-hero.jpg",
         link: "/mithila-heritage",
         button: "Discover Our Heritage",
     },
@@ -83,19 +83,13 @@ const useIsoLayoutEffect =
     typeof window !== "undefined" ? useLayoutEffect : useEffect;
 
 /** Splits a headline into masked words so each can slide up on its own. */
-function SplitWords({
-    text,
-    maskWords,
-}: {
-    text: string;
-    maskWords: boolean;
-}) {
+function SplitWords({ text }: { text: string }) {
     const words = text.split(" ");
     return (
         <>
             {words.map((word, i) => (
                 <span key={i}>
-                <span className={`-mb-[0.14em] inline-block ${maskWords ? "overflow-hidden" : "overflow-visible"} pb-[0.14em] align-bottom`}>
+                    <span className="-mb-[0.14em] inline-block overflow-hidden pb-[0.14em] align-bottom">
                         <span data-word className="inline-block will-change-transform">
                             {word}
                         </span>
@@ -137,7 +131,7 @@ function playIntro(slide: HTMLElement, trigger?: ScrollTrigger.Vars) {
 }
 
 function StoriesSection() {
-    const { language, t } = useLanguage();
+    const { t } = useLanguage();
     const sectionRef = useRef<HTMLElement>(null);
     const scrollTriggerRef = useRef<ScrollTrigger | null>(null);
     const activeRef = useRef(0);
@@ -360,10 +354,7 @@ function StoriesSection() {
                                     id={`story-slide-${story.id}`}
                                     className="max-w-[680px] font-serif text-[clamp(42px,6.5vw,76px)] font-medium leading-[1.12] tracking-[-1px] text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)]"
                                 >
-                                    <SplitWords
-                                        text={t(story.title)}
-                                        maskWords={language === "en"}
-                                    />
+                                    <SplitWords text={t(story.title)} />
                                 </Heading>
 
                                 <p

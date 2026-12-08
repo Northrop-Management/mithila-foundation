@@ -94,7 +94,12 @@ const channels: {
 const faqs = [
   {
     question: "Where is Aman Mithila Seva Foundation registered?",
-    answer: "The foundation's registered office is located at",
+    answer: (
+      <>
+        The foundation's registered office is located at{" "}
+        <strong>{address}</strong>.
+      </>
+    ),
     link: {
       label: "View location",
       href: mapUrl,

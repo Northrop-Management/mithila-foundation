@@ -25,7 +25,7 @@ const bodyFont = DM_Sans({
 export const metadata: Metadata = {
   metadataBase: SITE_URL,
   icons: {
-    icon: "/images/faviconicon.png",
+    icon: "/images/brand/foundation-favicon.png",
   },
   title: {
     default: ORGANIZATION_NAME,
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
       "Aman Mithila Seva Foundation works towards social development through healthcare, education, child welfare, women's welfare and community services.",
     images: [
       {
-        url: "/images/homepage/herosection/HeroSection1.jpg",
+        url: "/images/social/foundation-open-graph.jpg",
         alt: "Community members gathered outdoors for a community meeting.",
       },
     ],
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: ORGANIZATION_NAME,
     description:
       "Aman Mithila Seva Foundation works towards social development through healthcare, education, child welfare, women's welfare and community services.",
-    images: ["/images/homepage/herosection/HeroSection1.jpg"],
+    images: ["/images/social/foundation-open-graph.jpg"],
   },
   robots: {
     index: true,

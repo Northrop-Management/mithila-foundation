@@ -86,7 +86,7 @@ export default function BlogPage() {
 
           <div className='blog-hero-visual [position:relative] [min-height:400px] [overflow:hidden] [border:1px_solid_rgba(255,_255,_255,_0.18)] [border-radius:18px] [box-shadow:0_24px_65px_rgba(17,_8,_18,_0.3)] max-[760px]:[min-height:300px] max-[480px]:[min-height:250px]'>
             <Image
-              src="/images/homepage/herosection/HeroSection3.jpg"
+              src="/images/blog/blog-stories-hero.jpg"
               alt={t("Community members gathered outdoors for a discussion")}
               fill
               priority

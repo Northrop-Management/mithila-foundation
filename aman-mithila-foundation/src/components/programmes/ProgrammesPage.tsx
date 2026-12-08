@@ -60,19 +60,19 @@ const priorities = [
 
 const heroSlides = [
   {
-    image: "/images/p4.jpg", alt: "People collaborating in a community setting",
+    image: "/images/programmes/community/community-partnership-hero.jpg", alt: "People collaborating in a community setting",
     label: "Shared Purpose",
     title: "Building stronger communities together",
   },
   {
     image:
-      "/images/p2.jpg", alt: "A group working together around a table",
+      "/images/programmes/community/community-collaboration-hero.jpg", alt: "A group working together around a table",
     label: "Working Together",
     title: "Creating possibilities through collaboration",
   },
   {
     image:
-      "/images/homepage/programees/w4.jpg",
+      "/images/programmes/community/community-volunteer-collaboration.jpg",
     alt: "Volunteers participating in community work",
     label: "Collective Action",
     title: "Every contribution can create an opportunity",
@@ -81,25 +81,25 @@ const heroSlides = [
 
 const gallerySlides = [
   {
-    image:"/images/gp1.jpg",
+    image:"/images/programmes/gallery/classroom-learning.jpg",
     alt: "Students learning together in a classroom",
     title: "Learning & Education",
     subtitle: "Creating pathways to knowledge and opportunity",
   },
   {
-    image:"/images/gp2.jpg",
+    image:"/images/programmes/gallery/healthcare-and-community.jpg",
     alt: "Healthcare professional supporting a patient",
     title: "Health & Well-being",
     subtitle: "Encouraging awareness and access to care",
   },
   {
-    image:"/images/gp3.jpg",
+    image:"/images/programmes/gallery/child-group-activity.jpg",
     alt: "Children participating in a group activity",
     title: "Child Welfare",
     subtitle: "Supporting a nurturing environment for children",
   },
   {
-    image:"/images/gp2.jpg",
+    image:"/images/programmes/gallery/healthcare-and-community.jpg",
     alt: "People participating in a community initiative",
     title: "Community Support",
     subtitle: "Encouraging participation and collective progress",
@@ -517,7 +517,7 @@ export default function ProgrammesPage() {
             >
               <div className="relative aspect-[4/4.5] overflow-hidden rounded-[48%_52%_8%_8%/38%_38%_12%_12%]">
                 <Image
-                  src="/images/homepage/programees/w4.jpg"
+                  src="/images/programmes/community/community-volunteer-collaboration.jpg"
                   alt={t("People discussing ideas and working together")}
                   fill
                   sizes="(max-width: 1024px) 100vw, 45vw"

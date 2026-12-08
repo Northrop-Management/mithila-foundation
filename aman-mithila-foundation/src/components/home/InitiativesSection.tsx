@@ -38,7 +38,7 @@ const initiatives: Initiative[] = [
     description:
       "Discover the timeless beauty of Madhubani painting, a celebrated folk art tradition known for its intricate patterns, vibrant colours and stories inspired by nature, mythology and everyday life.",
     href: "/mithila-heritage/homepage/madhubani-art",
-    image: "/images/mithart1.jpg",
+    image: "/images/home/heritage/madhubani-art-and-painting.jpg",
     imageAlt: "Traditional Indian folk art and painting",
     surface: "bg-[#F4EDE1]",
     text: "text-[#321613]",
@@ -51,7 +51,7 @@ const initiatives: Initiative[] = [
     description:
       "Experience the cultural richness of Mithila through its traditional festivals, rituals, celebrations and customs that bring generations together and preserve a unique cultural identity.",
     href: "/mithila-heritage/homepage/festivals-traditions",
-    image: "/images/mithfest1.jpg",
+    image: "/images/home/heritage/mithila-festivals-and-traditions.jpg",
     imageAlt: "Traditional Indian cultural celebration",
     surface: "bg-[#FCF6E9]",
     text: "text-[#321613]",
@@ -64,7 +64,7 @@ const initiatives: Initiative[] = [
     description:
       "Celebrate the soulful folk songs, Maithili language, literature, poetry and storytelling traditions that reflect the emotions, wisdom and cultural heritage of Mithila.",
     href: "/mithila-heritage/homepage/folk-music-literature",
-    image: "/images/mithcraft.jpg",
+    image: "/images/home/heritage/mithila-folk-music-performance.jpg",
     imageAlt: "Folk music and cultural performance",
     surface: "bg-[#244D26]",
     text: "text-[#FCF6E9]",
@@ -77,7 +77,7 @@ const initiatives: Initiative[] = [
     description:
       "Explore the traditional craftsmanship of Mithila, including bamboo work, sikki grass crafts, handmade creations and indigenous skills passed down through generations.",
     href: "/mithila-heritage/crafts-local-heritage",
-    image: "/images/mithfolk.jpg",
+    image: "/images/home/heritage/mithila-crafts-and-heritage.jpg",
     imageAlt: "Traditional Mithila handicrafts and craftsmanship",
     surface: "bg-[#E8DDCE]",
     text: "text-[#321613]",

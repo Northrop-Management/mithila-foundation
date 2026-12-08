@@ -1,4 +1,4 @@
-﻿@import "tailwindcss";
+@import "tailwindcss";
 
 :root {
   --background: #FCF6E9;
@@ -54,17 +54,6 @@
 
   html {
     scroll-padding-top: 6rem;
-  }
-
-  html:lang(hi),
-  html:lang(mai) {
-    overflow-wrap: break-word;
-    word-break: normal;
-  }
-
-  html:lang(hi) :is(h1, h2, h3, h4, h5, h6),
-  html:lang(mai) :is(h1, h2, h3, h4, h5, h6) {
-    line-height: 1.2;
   }
 }
 

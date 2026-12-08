@@ -37,7 +37,7 @@ const focusAreas: FocusArea[] = [
       "Our proposed work focuses on health awareness, wellbeing and helping communities connect with reliable information.",
     href: "/our-work/healthcare",
     image:
-      "/images/health1.png",
+      "/images/programmes/healthcare/healthcare-focus.png",
     imageAlt: "Healthcare and community wellbeing",
     icon: HeartPulse,
     featured: true,
@@ -51,7 +51,7 @@ const focusAreas: FocusArea[] = [
       "Encouraging learning opportunities and educational awareness that can help individuals grow.",
     href: "/our-work/education",
     image:
-      "/images/education1.avif", 
+      "/images/programmes/education/education-focus.avif",
     imageAlt: "Children learning in a classroom",
     icon: GraduationCap,
     layout: "md:col-span-3 lg:col-span-5",
@@ -63,7 +63,7 @@ const focusAreas: FocusArea[] = [
     description:
       "Promoting women's welfare, awareness, dignity and opportunities for participation.",
     href: "/our-work/women-welfare",
-    image:"/images/womenwelfare1.jpg",
+    image:"/images/programmes/women-welfare/women-welfare-focus.jpg",
     imageAlt: "Women participating in a community initiative",
     icon: UsersRound,
     layout: "md:col-span-3 lg:col-span-5",
@@ -76,7 +76,7 @@ const focusAreas: FocusArea[] = [
       "Supporting proposed initiatives focused on children's wellbeing, care, protection and development.",
     href: "/our-work/child-welfare",
     image:
-      "/images/childwelfare1.jpg",
+      "/images/programmes/child-welfare/child-welfare-focus.jpg",
     imageAlt: "Children spending time together",
     icon: Baby,
     layout: "md:col-span-3 lg:col-span-6",
@@ -88,7 +88,7 @@ const focusAreas: FocusArea[] = [
     description:
       "Working towards inclusive social welfare and community-oriented support initiatives.",
     href: "/our-work/social-services",
-    image:"/images/homepage/Section4/Socialwelfare.jpg",
+    image:"/images/programmes/community/community-support-focus.jpg",
     imageAlt: "People connecting at a community gathering",
     icon: HandHeart,
     layout: "md:col-span-3 lg:col-span-6",

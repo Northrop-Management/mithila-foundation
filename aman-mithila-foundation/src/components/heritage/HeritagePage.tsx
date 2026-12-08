@@ -23,20 +23,20 @@ const traditions = [
     title: "Madhubani Painting",
     description:
       "A celebrated visual art tradition associated with the Mithila region, known for its intricate lines, expressive figures and decorative compositions.",
-    image: "/images/m3.webp" },
+    image: "/images/heritage/madhubani-painting.webp" },
   {
     icon: Flower2,
     title: "Nature-Inspired Motifs",
     description:
       "Flowers, plants, animals and natural forms are recurring inspirations in traditional Mithila artistic expression.",
-    image: "/images/m4.webp",
+    image: "/images/heritage/mithila-nature-motifs.webp",
   },
   {
     icon: BookOpen,
     title: "Stories and Traditions",
     description:
       "Regional stories, customs, celebrations and shared knowledge contribute to the cultural identity of Mithila.",
-    image: "/images/m5.webp",
+    image: "/images/heritage/mithila-stories-and-traditions.webp",
    },
 ];
 
@@ -100,7 +100,7 @@ export default function HeritagePage() {
           >
             <div className='heritage-art-frame [height:420px] [position:relative] [overflow:hidden] [&_img]:[object-fit:cover] max-[768px]:[height:340px]'>
               <Image
-                src="/images/m1.jpg"
+                src="/images/heritage/mithila-art-hero.jpg"
                 alt={t("Decorative artwork representing artistic expression")}
                 fill
                 priority
@@ -122,7 +122,7 @@ export default function HeritagePage() {
         <div className='container heritage-story-grid [width:min(_calc(100%_-_48px),_var(--container-width)_)] [margin-inline:auto] max-[768px]:[width:min(calc(100%_-_32px),_var(--container-width))] [.volunteer-bottom-note_&]:[display:flex] [.volunteer-bottom-note_&]:[align-items:center] [.volunteer-bottom-note_&]:[justify-content:space-between] [.volunteer-bottom-note_&]:[gap:20px] max-[720px]:[.volunteer-bottom-note_&]:[align-items:flex-start] max-[720px]:[.volunteer-bottom-note_&]:[flex-direction:column] [display:grid] [grid-template-columns:0.9fr_1.1fr] [gap:75px] [align-items:center] max-[1000px]:[gap:35px] max-[768px]:[grid-template-columns:1fr]'>
           <div className='heritage-story-image [position:relative] [height:490px] [border-radius:5px_70px_5px_5px] [overflow:hidden] [&_img]:[object-fit:cover] max-[768px]:[height:350px]'>
             <Image
-              src="/images/m2.webp"
+              src="/images/heritage/mithila-art-and-culture.webp"
               alt={t("Artistic creative work")}
               fill
               sizes="(max-width: 768px) 100vw, 50vw"

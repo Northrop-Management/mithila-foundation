@@ -79,22 +79,22 @@ const partnershipTypes = [
 
 const heroSlides = [
   {
-    image: "/images/partner1.jpg",
+    image: "/images/partnerships/collaborative-project-team.jpg",
     alt: "People working together on a collaborative project",
   },
   {
-    image: "/images/partner2.jpg",
+    image: "/images/partnerships/partners-sharing-ideas.jpg",
     alt: "Team members sharing ideas around a table",
   },
   {
-    image: "/images/partner3.jpg",
+    image: "/images/partnerships/community-initiative-partners.jpg",
     alt: "People collaborating in a community initiative",
   },
 ];
 
 const collaborationImages = [
   {
-    src: "/images/partner4.jpeg",
+    src: "/images/partnerships/collaborative-planning.jpeg",
     alt: "People planning a collaborative initiative",
   },
 ];
@@ -401,7 +401,7 @@ export default function PartnershipPage() {
                   <button
                     key={item.image}
                     type="button"
-                    aria-label={`${t("Show slide")} ${index + 1}`}
+                    aria-label={`Show slide ${index + 1}`}
                     aria-pressed={activeSlide === index}
                     onClick={() => setActiveSlide(index)}
                     className={`h-2 rounded-full transition-all duration-300 ${activeSlide === index

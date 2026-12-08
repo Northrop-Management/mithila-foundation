@@ -59,7 +59,7 @@ const focusAreas = [
     category: "HEALTH & WELL-BEING",
     description:
       "Promoting healthcare services and awareness through health camps, maternal and child care, nutrition, sanitation and disease prevention.",
-    image: "/images/abouthealth.jpg",
+    image: "/images/about/community-healthcare-programme.jpg",
     icon: Stethoscope,
     size: "large",
   },
@@ -70,7 +70,7 @@ const focusAreas = [
     category: "KNOWLEDGE & OPPORTUNITY",
     description:
       "Supporting literacy, scholarships, digital learning, vocational skills and preservation of Mithila's language, art and culture.",
-    image: "/images/aboutedu1.webp",
+    image: "/images/about/education-learning-programme.webp",
     icon: GraduationCap,
     size: "small",
   },
@@ -81,7 +81,7 @@ const focusAreas = [
     category: "CHILDREN & FUTURE",
     description:
       "Promoting children's protection, education, nutrition and development, including prevention of child labour and child marriage.",
-    image: "/images/aboutchild.jpg",
+    image: "/images/about/child-welfare-programme.jpg",
         icon: Baby,
     size: "small",
   },
@@ -92,7 +92,7 @@ const focusAreas = [
     category: "EQUALITY & EMPOWERMENT",
     description:
       "Encouraging equality, skills, livelihoods, self-help groups and legal and health awareness.",
-    image: "/images/aboutwomenwelfare.jpg",
+    image: "/images/about/women-community-welfare.jpg",
         icon: Users,
     size: "small",
   },
@@ -103,7 +103,7 @@ const focusAreas = [
     category: "COMMUNITY & CARE",
     description:
       "Supporting disaster relief, older people, people with disabilities and communities in need through social services.",
-    image: "/images/aboutsocialwelfare.jpeg",
+    image: "/images/about/community-social-welfare-programme.jpeg",
     icon: HandHeart,
     size: "large",
   },
@@ -450,7 +450,7 @@ export default function AboutPage() {
             <div className="absolute -right-5 -top-5 h-full w-[85%] border border-[#F5BE3F]/50 max-sm:right-0" />
 
             <ImageReveal
-              src="/images/about1.png"
+              src="/images/about/community-support-hero.png"
               alt={t("Community members connecting and supporting one another")}
               priority
               sizes="(max-width: 1024px) 100vw, 50vw"
@@ -466,7 +466,7 @@ export default function AboutPage() {
                   {t("Service with purpose")}
                 </p>
                 <p className="mt-1 text-[9px] tracking-[1.5px] text-white/60">
-                  {t("Aman Mithila Seva Foundation").toLocaleUpperCase()}
+                  AMAN MITHILA SEVA FOUNDATION
                 </p>
               </div>
             </div>
@@ -505,14 +505,14 @@ export default function AboutPage() {
           <div className="relative min-h-[570px] max-sm:min-h-[430px]">
 
             <ImageReveal
-              src="/images/about2.jpg"
+              src="/images/about/community-gathering.jpg"
               alt={t("People coming together as a community")}
               className="absolute left-0 top-0 h-[470px] w-[83%] max-sm:h-[350px]"
               sizes="(max-width: 768px) 85vw, 45vw"
             />
 
             <ImageReveal
-              src="/images/a3.webp"
+              src="/images/about/community-volunteer-support.webp"
               alt={t("Volunteers participating in community support")}
               className="absolute bottom-0 right-0 h-[240px] w-[49%] border-[8px] border-white max-sm:h-[170px]"
               sizes="(max-width: 768px) 50vw, 25vw"
@@ -624,7 +624,7 @@ export default function AboutPage() {
                   {t("13 November 2026")}
                 </p>
                 <p className="mt-2 text-[12px] text-white/55">
-                  {t("New Delhi, India")}
+                  New Delhi, India
                 </p>
               </div>
             </Reveal>

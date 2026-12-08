@@ -76,7 +76,7 @@ export default function Footer() {
       <div className='footer-main [padding-block:75px_60px]'>
         <div className='container footer-grid [width:min(_calc(100%_-_48px),_var(--container-width)_)] [margin-inline:auto] max-[768px]:[width:min(calc(100%_-_32px),_var(--container-width))] [.volunteer-bottom-note_&]:[display:flex] [.volunteer-bottom-note_&]:[align-items:center] [.volunteer-bottom-note_&]:[justify-content:space-between] [.volunteer-bottom-note_&]:[gap:20px] max-[720px]:[.volunteer-bottom-note_&]:[align-items:flex-start] max-[720px]:[.volunteer-bottom-note_&]:[flex-direction:column] [display:grid] [grid-template-columns:1.5fr_1fr_1fr_1fr_1.1fr] [gap:34px] max-[1150px]:[grid-template-columns:repeat(3,_1fr)] max-[650px]:[grid-template-columns:repeat(2,_1fr)] max-[650px]:[gap:35px_20px] max-[380px]:[grid-template-columns:1fr]'>
           <div className='footer-brand [&_>_p]:[max-width:310px] [&_>_p]:[color:rgba(255,_255,_255,_0.68)] [&_>_p]:[font-size:13px] [&_>_p]:[line-height:1.9] max-[650px]:[grid-column:1_/_-1] max-[380px]:[grid-column:auto]'>
-            <Link href="/" className='footer-logo [display:inline-flex] [align-items:center] [gap:12px] [flex-shrink:0] [&_strong]:[color:var(--primary)] [&_strong]:[font-family:var(--font-heading)] [&_strong]:[font-size:25px] [&_strong]:[font-weight:700] [&_small]:[color:var(--text-secondary)] [&_small]:[font-size:10px] [&_small]:[font-weight:700] [&_small]:[letter-spacing:2px] [&_small]:[text-transform:uppercase] [margin-bottom:24px] [&_strong]:[color:#fff] [&_small]:[display:block] [&_small]:[color:var(--accent-light)]'>
+            <Link href="/" className='footer-logo [display:inline-flex] [align-items:center] [gap:12px] [flex-shrink:0] [&_strong]:[color:#fff] [&_strong]:[font-family:var(--font-heading)] [&_strong]:[font-size:25px] [&_strong]:[font-weight:700] [&_small]:[display:block] [&_small]:[color:#fff] [&_small]:[font-size:11px] [&_small]:[font-weight:700] [&_small]:[letter-spacing:1.6px] [&_small]:[text-transform:uppercase] [margin-bottom:24px]'>
               <span className='footer-symbol [width:48px] [height:48px] [display:grid] [place-items:center] [border:1px_solid_var(--accent)] [border-radius:50%] [color:var(--primary)] [font-family:var(--font-heading)] [font-size:29px] [font-weight:700] [color:var(--accent-light)] [border-color:var(--accent)]'>{language === "en" ? "A" : "अ"}</span>
               <span>
                 <strong lang={language} className="[font-family:var(--font-heading),_'Nirmala_UI',_sans-serif]">{language === "en" ? "Aman Mithila" : "अमन मिथिला"}</strong>
@@ -101,18 +101,18 @@ export default function Footer() {
           </div>
 
           <FooterColumn
-            title={t("Who We Are")}
+            title="Who We Are"
             links={footerLinks.organization}
           />
 
           <FooterColumn
-            title={t("What We Do")}
+            title="What We Do"
             titleHref="/programmes"
             links={footerLinks.activities}
           />
 
           <FooterColumn
-            title={t("Get Involved")}
+            title="Get Involved"
             links={footerLinks.participation}
           />
 
@@ -140,7 +140,11 @@ export default function Footer() {
       <div className='footer-bottom [border-top:1px_solid_rgba(255,_255,_255,_0.14)] [&_a:hover]:[color:var(--accent-light)]'>
         <div className='container footer-bottom-inner [width:min(_calc(100%_-_48px),_var(--container-width)_)] [margin-inline:auto] max-[768px]:[width:min(calc(100%_-_32px),_var(--container-width))] [.volunteer-bottom-note_&]:[display:flex] [.volunteer-bottom-note_&]:[align-items:center] [.volunteer-bottom-note_&]:[justify-content:space-between] [.volunteer-bottom-note_&]:[gap:20px] max-[720px]:[.volunteer-bottom-note_&]:[align-items:flex-start] max-[720px]:[.volunteer-bottom-note_&]:[flex-direction:column] [min-height:70px] [display:flex] [align-items:center] [justify-content:space-between] [gap:20px] [color:rgba(255,_255,_255,_0.62)] [font-size:11px] [&_>_div]:[display:flex] [&_>_div]:[gap:22px] max-[650px]:[align-items:flex-start] max-[650px]:[flex-direction:column] max-[650px]:[justify-content:center] max-[650px]:[padding-block:20px] max-[650px]:[&_>_div]:[flex-wrap:wrap]'>
           <p>
-            © 2026 {t("Aman Mithila Seva Foundation")}. {t("All rights reserved.")}
+            © 2026{" "}
+            <strong className="font-semibold text-white">
+              {t("Aman Mithila Seva Foundation")}
+            </strong>
+            . {t("All rights reserved.")}
           </p>
 
           <div>

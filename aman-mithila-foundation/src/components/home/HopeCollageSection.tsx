@@ -115,7 +115,7 @@ export default function HopeCollageSection() {
           style={{ y: collageY }}
         >
           <StoryPhoto
-            image="/images/section9.3.jpg"
+            image="/images/home/community-stories/students-learning-together.jpg"
             alt="Illustrative stock photograph of students learning together in a classroom"
             caption="LEARNING OPENS DOORS"
             delay={0.05}
@@ -125,7 +125,7 @@ export default function HopeCollageSection() {
           />
 
           <StoryPhoto
-            image="/images/section9.1.jpg"
+            image="/images/home/community-stories/community-connections.jpg"
             alt="Illustrative stock photograph of community members connecting"
             caption="CULTURE KEEPS US CONNECTED"
             delay={0.15}
@@ -135,7 +135,7 @@ export default function HopeCollageSection() {
           />
 
           <StoryPhoto
-            image="/images/sec9.31.jpg"
+            image="/images/home/community-stories/folk-art-community.jpg"
             alt="Illustrative stock photograph of colorful folk-style painting"
             caption="GROWING STRONGER TOGETHER"
             delay={0.25}

@@ -98,7 +98,7 @@ export default function GalleryPage() {
 
           <div className='gallery-hero-image [position:relative] [min-height:470px] [overflow:hidden] [border-radius:18px] [box-shadow:0_24px_65px_rgba(54,_28,_42,_0.2)] max-[768px]:[min-height:360px] max-[480px]:[min-height:290px]'>
             <Image
-              src="/images/homepage/mithilla/4.jpg"
+              src="/images/gallery/mithila-folk-art-community.jpg"
               alt={t("Mithila folk art depicting a community beneath a tree")}
               fill
               priority
@@ -187,7 +187,7 @@ export default function GalleryPage() {
                   transition={{ duration: 0.3 }}
                   aria-label={`${t("View")} ${t(image.title)}`}
                 >
-                  <div className='gallery-card-image [position:relative] [width:100%] [height:100%] [min-height:240px] max-[480px]:[min-height:0] [overflow:hidden] [&_img]:[object-fit:cover] [&_img]:[transition:transform_0.55s_ease] [.gallery-card:hover_&_img]:[transform:scale(1.07)]'>
+                  <div className='gallery-card-image [position:relative] [width:100%] [height:100%] [min-height:240px] [overflow:hidden] [&_img]:[object-fit:cover] [&_img]:[transition:transform_0.55s_ease] [.gallery-card:hover_&_img]:[transform:scale(1.07)]'>
                     <Image
                       src={image.image}
                       alt={t(image.title)}

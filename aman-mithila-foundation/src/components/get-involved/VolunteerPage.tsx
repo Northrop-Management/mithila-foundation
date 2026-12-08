@@ -100,19 +100,19 @@ const roles = [
 
 const volunteerSlides = [
   {
-    image: "/images/v1.jpg",
+    image: "/images/volunteer/volunteers-planning-together.jpg",
     alt: "Volunteers working together around a table",
   },
   {
-    image: "/images/v21.webp",
+    image: "/images/volunteer/children-learning-activity.webp",
     alt: "Children participating in a learning activity",
   },
   {
-    image: "/images/v3.jpeg",
+    image: "/images/volunteer/community-volunteer-activity.jpeg",
     alt: "People participating in community volunteering",
   },
   {
-    image: "/images/v4.jpg",
+    image: "/images/volunteer/community-support-volunteers.jpg",
     alt: "Volunteers helping with community activities",
   },
 ];
@@ -618,7 +618,7 @@ function VolunteerInterest() {
           {/* Organic secondary image */}
           <div className="relative mt-9 h-[270px] overflow-hidden rounded-[38%_62%_50%_50%/45%_40%_60%_55%]">
             <Image
-              src="/images/v51.webp"
+              src="/images/volunteer/community-volunteer-enquiry.webp"
               alt={t("People working together in a volunteering activity")}
               fill
               sizes="(max-width: 1024px) 100vw, 45vw"

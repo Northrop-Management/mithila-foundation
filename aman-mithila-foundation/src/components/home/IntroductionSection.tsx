@@ -7,13 +7,13 @@ import { motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, MoveRight } from "lucide-react";
 import { useLanguage } from "@/lib/i18n";
 
-const communityImage = "/images/sec2.1.webp";
+const communityImage = "/images/home/about/community-member-village-pond.webp";
 
-const communityArtImage = "/images/homepage/WhoWeAre/Section2.1.jpg";
+const communityArtImage = "/images/home/about/mithila-community-folk-art.jpg";
 
-const cultureImage = "/images/homepage/WhoWeAre/Section2.3.jpg";
+const cultureImage = "/images/home/about/mithila-painting-artisan.jpg";
 
-const heritageImage = "/images/sec2.41.jpg";
+const heritageImage = "/images/home/about/mithila-fish-and-lotus-art.jpg";
 
 const reveal = {
   hidden: { opacity: 0, y: 35 },

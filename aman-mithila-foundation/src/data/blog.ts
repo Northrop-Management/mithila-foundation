@@ -34,7 +34,7 @@ export const blogPosts: BlogPost[] = [
     category: "Foundation",
     author: "Aman Mithila Seva Foundation",
     readTime: "5 min read",
-    image: "/images/s2.webp",
+    image: "/images/gallery/community-outdoor-discussion.webp",
     featured: true,
     sections: [
       {
@@ -68,7 +68,7 @@ export const blogPosts: BlogPost[] = [
     category: "Education",
     author: "Aman Mithila Seva Foundation",
     readTime: "4 min read",
-    image: "/images/e2.webp",
+    image: "/images/gallery/outdoor-education-session.webp",
     sections: [
       {
         heading: "Education creates opportunities",
@@ -100,7 +100,7 @@ export const blogPosts: BlogPost[] = [
     category: "Healthcare",
     author: "Aman Mithila Seva Foundation",
     readTime: "4 min read",
-    image: "/images/h1.webp",
+    image: "/images/gallery/community-healthcare-service.webp",
     sections: [
       {
         heading: "Health is part of everyday life",
@@ -132,7 +132,7 @@ export const blogPosts: BlogPost[] = [
     category: "Mithila Heritage",
     author: "Aman Mithila Seva Foundation",
     readTime: "6 min read",
-    image: "/images/homepage/mithilla/2.1.jpg",
+    image: "/images/heritage/mithila-art-tradition-02.jpg",
     sections: [
       {
         heading: "A rich cultural identity",
@@ -165,7 +165,7 @@ export const blogPosts: BlogPost[] = [
     category: "Women Welfare",
     author: "Aman Mithila Seva Foundation",
     readTime: "5 min read",
-    image: "/images/wo1.webp",
+    image: "/images/blog/community-welfare-story.webp",
     sections: [
       {
         heading: "Inclusion begins with opportunity",
