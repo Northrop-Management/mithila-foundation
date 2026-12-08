@@ -57,7 +57,7 @@ export const programmes: Programme[] = [
       "Promoting awareness, access to essential health information and community well-being through proposed healthcare initiatives.",
     heroDescription:
       "A healthier community begins with awareness, access to information and support for people who need it.",
-    image:"/images/phealth.avif",
+    image:"/images/healthimg1.jpg",
     icon: "HeartPulse",
     objectives: [
       "Encourage awareness of preventive healthcare and healthy living.",
@@ -91,7 +91,7 @@ export const programmes: Programme[] = [
     heroDescription:
       "Education can open doors to opportunity. We aim to encourage learning, curiosity and access to knowledge.",
     image:
-      "/images/progedu.jpg",
+      "/images/eduimg1.avif",
     icon: "BookOpen",
     objectives: [
       "Encourage access to educational opportunities.",
@@ -126,7 +126,7 @@ export const programmes: Programme[] = [
     heroDescription:
       "Every child deserves dignity, safety, care and an opportunity to grow in a supportive environment.",
     image:
-      "/images/p2socialwelfare.jpg",
+      "/images/childimg1.jpg",
     icon: "Baby",
     objectives: [
       "Promote awareness of child rights, safety and well-being.",
@@ -160,7 +160,7 @@ export const programmes: Programme[] = [
     heroDescription:
       "Stronger communities grow when women have access to knowledge, opportunity and support.",
     image:
-      "/images/pwomen.jpg",
+      "/images/womenimg1.webp",
     icon: "Users",
     objectives: [
       "Encourage awareness of women's rights and available support resources.",
@@ -194,7 +194,7 @@ export const programmes: Programme[] = [
       "Exploring community-focused support initiatives that promote dignity, inclusion and social well-being.",
     heroDescription:
       "Positive social change starts with understanding community needs and working together responsibly.",
-    image: "/images/psocialwelfare.jpg",
+    image: "/images/socialimg1.jpg",
     icon: "HandHeart",
     objectives: [
       "Encourage community participation and social responsibility.",
@@ -246,29 +246,29 @@ export const programmePageContent: Record<ProgrammeSlug, ProgrammePageContent> =
     commitmentTitle: "Health initiatives need qualified partners.",
     supportingSlides: [
       {
-        src: "/images/h2.webp",
+        src: "/images/healthimg2.webp",
         alt: "Healthcare professional speaking with a patient",
         label: "COMMUNITY HEALTH",
       },
       {
-        src: "/images/h3.webp",
+        src: "/images/healthimg3.jpeg",
         alt: "Medical professional preparing healthcare resources",
         label: "HEALTH AWARENESS",
       },
     ],
     gallerySlides: [
       {
-        src: "/images/h4.webp",
+        src: "/images/healthimg4.jpg",
         alt: "Doctor speaking with a patient in a clinic",
         label: "PATIENT CARE",
       },
       {
-        src: "/images/h5.webp",
+        src: "/images/healthimg5.jpg",
         alt: "Healthcare worker supporting community health",
         label: "HEALTH EDUCATION",
       },
       {
-        src: "/images/h6.webp",
+        src: "/images/healthimg6.png",
         alt: "Healthcare professional preparing for a consultation",
         label: "PROFESSIONAL SUPPORT",
       },
@@ -294,29 +294,29 @@ export const programmePageContent: Record<ProgrammeSlug, ProgrammePageContent> =
     commitmentTitle: "Every learner deserves room to grow.",
     supportingSlides: [
       {
-        src: "/images/e2.webp",
+        src: "/images/eduimg2.webp",
         alt: "Students learning together in a classroom",
         label: "LEARNING TOGETHER",
       },
       {
-        src: "/images/e3.webp",
+        src: "/images/eduimg3.jpg",
         alt: "Books and learning materials arranged on a table",
         label: "KNOWLEDGE & SKILLS",
       },
     ],
     gallerySlides: [
       {
-        src: "/images/e4.webp",
+        src: "/images/eduimg4.jpg",
         alt: "Students learning together at a table",
         label: "SHARED LEARNING",
       },
       {
-        src: "/images/e5.webp",
+        src: "/images/eduimg5.jpg",
         alt: "Students learning together in a classroom",
         label: "NEW POSSIBILITIES",
       },
       {
-        src: "/images/e6.webp",
+        src: "/images/eduimg6.jpg",
         alt: "A welcoming library for study and discovery",
         label: "ROOM TO DISCOVER",
       },
@@ -343,29 +343,29 @@ export const programmePageContent: Record<ProgrammeSlug, ProgrammePageContent> =
     commitmentTitle: "Child safety comes first.",
     supportingSlides: [
       {
-        src: "/images/c2.webp",
+        src: "/images/childimg2.jpg",
         alt: "Children sharing a positive moment together",
         label: "CHILD DEVELOPMENT",
       },
       {
-        src: "/images/c3.webp",
+        src: "/images/childimg3.jpg",
         alt: "Children taking part in a group activity",
         label: "SAFE SPACES",
       },
     ],
     gallerySlides: [
       {
-        src: "/images/c4.webp",
+        src: "/images/childimg4.jpg",
         alt: "Child enjoying a playful outdoor moment",
         label: "ROOM TO GROW",
       },
       {
-        src: "/images/c5.webp",
+        src: "/images/childimg5.jpg",
         alt: "Children taking part in a group activity",
         label: "SAFE SPACES",
       },
       {
-        src: "/images/c6.webp",
+        src: "/images/childimg6.jpg",
         alt: "Children sharing a positive moment",
         label: "CARE & CONNECTION",
       },
@@ -393,12 +393,12 @@ export const programmePageContent: Record<ProgrammeSlug, ProgrammePageContent> =
     commitmentTitle: "Respect, dignity and opportunity belong together.",
     supportingSlides: [
       {
-        src: "/images/wo2.webp",
+        src: "/images/womenimg2.jpg",
         alt: "Women collaborating in a community group",
         label: "COMMUNITY & CONNECTION",
       },
       {
-        src: "/images/wo3.webp",
+        src: "/images/womenimg3.jpg",
         alt: "Woman looking confidently towards the camera",
         label: "DIGNITY & OPPORTUNITY",
       },
@@ -406,17 +406,17 @@ export const programmePageContent: Record<ProgrammeSlug, ProgrammePageContent> =
     gallerySlides: [
       {
         src:
-         "/images/wo4.webp",
+         "/images/womenimg4.jpg",
         alt: "Woman sharing her ideas in a professional setting",
         label: "VOICE & LEADERSHIP",
       },
       {
-        src: "/images/wo5.webp",
+        src: "/images/womenimg5.jpg",
         alt: "Confident woman looking towards the camera",
         label: "DIGNITY",
       },
       {
-        src: "/images/wo6.webp",
+        src: "/images/womenimg6.jpg",
         alt: "Portrait of a woman",
         label: "OPPORTUNITY",
       },
@@ -443,29 +443,29 @@ export const programmePageContent: Record<ProgrammeSlug, ProgrammePageContent> =
     commitmentTitle: "Community work starts by listening.",
     supportingSlides: [
       {
-        src: "/images/s2.webp",
+        src: "/images/socialimg2.webp",
         alt: "Community volunteers working together",
         label: "COMMUNITY ACTION",
       },
       {
-        src: "/images/s3.webp",
+        src: "/images/socialimg3.webp",
         alt: "People discussing a community project",
         label: "SHARED PURPOSE",
       },
     ],
     gallerySlides: [
       {
-        src: "/images/s4.webp",
+        src: "/images/socialimg4.webp",
         alt: "Community members gathering outdoors",
         label: "COMMUNITY FIRST",
       },
       {
-        src: "/images/s5.webp",
+        src: "/images/socialimg5.jpg",
         alt: "People connecting and supporting each other",
         label: "CONNECTION",
       },
       {
-        src: "/images/s6.webp",
+        src: "/images/",
         alt: "Volunteers helping with a community activity",
         label: "SHARED ACTION",
       },

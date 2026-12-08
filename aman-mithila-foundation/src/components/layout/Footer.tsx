@@ -147,6 +147,14 @@ export default function Footer() {
           <div>
             <Link href="/privacy-policy">{t("Privacy Policy")}</Link>
             <Link href="/terms">{t("Terms & Conditions")}</Link>
+            <span>Designed &amp; Developed by</span>
+            <a
+              href="https://northropindia.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Northrop
+            </a>
           </div>
         </div>
       </div>
