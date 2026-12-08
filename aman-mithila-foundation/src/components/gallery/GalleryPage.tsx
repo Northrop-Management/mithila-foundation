@@ -187,7 +187,7 @@ export default function GalleryPage() {
                   transition={{ duration: 0.3 }}
                   aria-label={`${t("View")} ${t(image.title)}`}
                 >
-                  <div className='gallery-card-image [position:relative] [width:100%] [height:100%] [min-height:240px] [overflow:hidden] [&_img]:[object-fit:cover] [&_img]:[transition:transform_0.55s_ease] [.gallery-card:hover_&_img]:[transform:scale(1.07)]'>
+                  <div className='gallery-card-image [position:relative] [width:100%] [height:100%] [min-height:240px] max-[480px]:[min-height:0] [overflow:hidden] [&_img]:[object-fit:cover] [&_img]:[transition:transform_0.55s_ease] [.gallery-card:hover_&_img]:[transform:scale(1.07)]'>
                     <Image
                       src={image.image}
                       alt={t(image.title)}

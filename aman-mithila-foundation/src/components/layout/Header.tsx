@@ -87,7 +87,7 @@ export default function Header() {
                 <Link
                   href={item.href}
                   aria-current={current ? "page" : undefined}
-                  className={`nav-link whitespace-nowrap [padding-block:32px] [color:var(--text-primary)] [font-size:11px] [font-weight:600] [transition:color_0.2s_ease] [&:hover]:[color:var(--primary-light)] focus-visible:[outline:3px_solid_var(--accent)] focus-visible:[outline-offset:4px] max-[1000px]:[display:block] max-[1000px]:[padding:13px_0] max-[1000px]:[font-size:14px] ${active ? "[color:var(--primary)] [font-weight:700]" : ""}`}
+                  className={`nav-link min-[1001px]:[white-space:nowrap] [padding-block:32px] [color:var(--text-primary)] [font-size:11px] [font-weight:600] [transition:color_0.2s_ease] [&:hover]:[color:var(--primary-light)] focus-visible:[outline:3px_solid_var(--accent)] focus-visible:[outline-offset:4px] max-[1000px]:[display:block] max-[1000px]:[padding:13px_0] max-[1000px]:[font-size:14px] ${active ? "[color:var(--primary)] [font-weight:700]" : ""}`}
                   onClick={() => setMobileOpen(false)}
                 >
                   {t(item.label)}
@@ -120,7 +120,7 @@ export default function Header() {
                       href={child.href}
                       key={child.href}
                       aria-current={isPathActive(child.href) ? "page" : undefined}
-                      className="whitespace-nowrap focus-visible:[outline:3px_solid_var(--accent)] focus-visible:[outline-offset:3px]"
+                      className="focus-visible:[outline:3px_solid_var(--accent)] focus-visible:[outline-offset:3px]"
                       onClick={() => {
                         setMobileOpen(false);
                         setActiveDropdown(null);

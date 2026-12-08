@@ -149,6 +149,7 @@ function SectionLabel({
 -------------------------------------------------- */
 
 function VolunteerImageSlider() {
+  const { t } = useLanguage();
   const reducedMotion = useReducedMotion();
 
   const [activeIndex, setActiveIndex] = useState(0);
@@ -223,7 +224,7 @@ function VolunteerImageSlider() {
           >
             <Image
               src={activeSlide.image}
-              alt={activeSlide.alt}
+              alt={t(activeSlide.alt)}
               fill
               priority={activeIndex === 0}
               sizes="(max-width: 768px) 100vw, 50vw"
@@ -243,6 +244,8 @@ function VolunteerImageSlider() {
 -------------------------------------------------- */
 
 function VolunteerHero() {
+  const { t } = useLanguage();
+
   return (
     <section className="relative isolate overflow-hidden bg-[#F4EDE1] px-5 py-20 md:px-10 md:py-28">
       {/* Background decoration */}
@@ -253,16 +256,14 @@ function VolunteerHero() {
         <Reveal>
 
           <h1 className="mt-6 max-w-2xl font-serif text-5xl font-medium leading-[1.08] tracking-tight text-[#321613] sm:text-6xl lg:text-[76px]">
-            Your time and skills can support a
+            {t("Your time and skills can support a")}
             <span className="block italic text-[#986B42]">
-              greater purpose.
+              {t("greater purpose.")}
             </span>
           </h1>
 
           <p className="mt-7 max-w-xl text-base leading-8 text-[#735A53]">
-            Volunteering is an opportunity to share knowledge,
-            contribute skills and support community-focused
-            objectives with responsibility and respect.
+            {t("Volunteering is an opportunity to share knowledge, contribute skills and support community-focused objectives with responsibility and respect.")}
           </p>
 
           <div className="mt-9 flex flex-wrap gap-4">
@@ -270,7 +271,7 @@ function VolunteerHero() {
               href="#volunteer-interest"
               className="group inline-flex items-center gap-3 rounded-full bg-[#351D32] px-7 py-4 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#692D49] hover:shadow-xl"
             >
-              Explore volunteer interest
+              {t("Explore volunteer interest")}
               <ArrowRight
                 size={17}
                 className="transition-transform group-hover:translate-x-1"
@@ -281,7 +282,7 @@ function VolunteerHero() {
               href="/about"
               className="inline-flex items-center gap-2 rounded-full border border-[#351D32]/20 px-7 py-4 text-sm font-semibold text-[#351D32] transition hover:bg-white"
             >
-              About us
+              {t("About us")}
               <ArrowUpRight size={16} />
             </Link>
           </div>
@@ -303,6 +304,7 @@ function VolunteerHero() {
 -------------------------------------------------- */
 
 function VolunteerRoles() {
+  const { t } = useLanguage();
   const reducedMotion = useReducedMotion();
 
   return (
@@ -311,16 +313,14 @@ function VolunteerRoles() {
         <Reveal className="mx-auto mb-16 max-w-3xl text-center">
 
           <h2 className="mt-5 font-serif text-4xl leading-tight text-[#321613] sm:text-5xl md:text-6xl">
-            Where could you
+            {t("Where could you")}
             <span className="block italic text-[#986B42]">
-              contribute?
+              {t("contribute?")}
             </span>
           </h2>
 
           <p className="mx-auto mt-5 max-w-2xl text-sm leading-8 text-[#735A53] md:text-base">
-            These are potential areas of volunteer contribution.
-            Actual opportunities, availability and responsibilities
-            will depend on programme readiness and approval.
+            {t("These are potential areas of volunteer contribution. Actual opportunities, availability and responsibilities will depend on programme readiness and approval.")}
           </p>
         </Reveal>
 
@@ -373,11 +373,11 @@ function VolunteerRoles() {
                   </div>
 
                   <h3 className="relative mt-8 font-serif text-2xl font-medium text-[#321613]">
-                    {role.title}
+                    {t(role.title)}
                   </h3>
 
                   <p className="relative mt-3 text-sm leading-7 text-[#735A53]">
-                    {role.description}
+                    {t(role.description)}
                   </p>
 
                   <div className="relative mt-7 flex items-center justify-between">
@@ -436,6 +436,7 @@ const processSteps = [
 ];
 
 function VolunteerProcess() {
+  const { t } = useLanguage();
   const reducedMotion = useReducedMotion();
 
   return (
@@ -446,9 +447,9 @@ function VolunteerProcess() {
         <Reveal className="mx-auto mb-16 max-w-3xl text-center">
 
           <h2 className="mt-5 font-serif text-4xl leading-tight text-[#321613] sm:text-5xl md:text-6xl">
-            A responsible
+            {t("A responsible")}
             <span className="block italic text-[#986B42]">
-              volunteer journey.
+              {t("volunteer journey.")}
             </span>
           </h2>
         </Reveal>
@@ -479,15 +480,15 @@ function VolunteerProcess() {
                   </div>
 
                   <span className="mt-7 block text-xs font-bold tracking-[0.2em] text-[#B18B56]">
-                    STEP {step.number}
+                    {t("STEP")} {step.number}
                   </span>
 
                   <h3 className="mt-3 font-serif text-2xl text-[#321613]">
-                    {step.title}
+                    {t(step.title)}
                   </h3>
 
                   <p className="mt-3 text-sm leading-7 text-[#735A53]">
-                    {step.description}
+                    {t(step.description)}
                   </p>
                 </motion.article>
               </Reveal>
@@ -800,6 +801,7 @@ function VolunteerInterest() {
    BOTTOM CTA
 -------------------------------------------------- */
 function VolunteerBottomCTA() {
+  const { t } = useLanguage();
   const reducedMotion = useReducedMotion();
 
   return (
@@ -837,20 +839,18 @@ function VolunteerBottomCTA() {
             <div className="max-w-2xl">
               <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#C49A52]/35 bg-white/[0.06] px-4 py-2 text-[11px] font-semibold uppercase tracking-[2px] text-[#E2C58D]">
                 <Sparkles size={14} />
-                Be Part of the Journey
+                {t("Be Part of the Journey")}
               </div>
 
               <h2 className="font-[family-name:var(--font-heading)] text-3xl font-medium leading-tight tracking-tight text-[#FCF6E9] sm:text-4xl lg:text-5xl">
-                Your time can help
+                {t("Your time can help")}
                 <span className="block italic text-[#D8B779]">
-                  create meaningful change.
+                  {t("create meaningful change.")}
                 </span>
               </h2>
 
               <p className="mt-5 max-w-xl text-sm leading-7 text-[#E8DDCE]/85 sm:text-base">
-                Share your skills, ideas and enthusiasm. Together, we can
-                support initiatives that strengthen communities and create
-                opportunities for a better tomorrow.
+                {t("Share your skills, ideas and enthusiasm. Together, we can support initiatives that strengthen communities and create opportunities for a better tomorrow.")}
               </p>
             </div>
 
@@ -863,7 +863,7 @@ function VolunteerBottomCTA() {
                 href="/get-involved/partnerships"
                 className="group inline-flex min-h-[54px] items-center justify-center gap-3 rounded-full bg-[#C49A52] px-7 py-4 text-sm font-semibold text-[#351D32] shadow-lg shadow-black/10 transition-all duration-300 hover:bg-[#D8B779] hover:shadow-xl"
               >
-                Explore Partnerships
+                {t("Explore Partnerships")}
                 <ArrowRight
                   size={17}
                   className="transition-transform duration-300 group-hover:translate-x-1"
@@ -876,8 +876,7 @@ function VolunteerBottomCTA() {
           <div className="relative z-10 mt-10 flex items-center gap-3 border-t border-white/10 pt-6">
             <HeartHandshake size={20} className="shrink-0 text-[#D8B779]" />
             <p className="text-xs leading-6 text-[#E8DDCE]/70 sm:text-sm">
-              Thank you for your interest in supporting the foundation&apos;s
-              objectives.
+              {t("Thank you for your interest in supporting the foundation's objectives.")}
             </p>
           </div>
         </motion.div>

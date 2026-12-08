@@ -83,13 +83,19 @@ const useIsoLayoutEffect =
     typeof window !== "undefined" ? useLayoutEffect : useEffect;
 
 /** Splits a headline into masked words so each can slide up on its own. */
-function SplitWords({ text }: { text: string }) {
+function SplitWords({
+    text,
+    maskWords,
+}: {
+    text: string;
+    maskWords: boolean;
+}) {
     const words = text.split(" ");
     return (
         <>
             {words.map((word, i) => (
                 <span key={i}>
-                    <span className="-mb-[0.14em] inline-block overflow-hidden pb-[0.14em] align-bottom">
+                <span className={`-mb-[0.14em] inline-block ${maskWords ? "overflow-hidden" : "overflow-visible"} pb-[0.14em] align-bottom`}>
                         <span data-word className="inline-block will-change-transform">
                             {word}
                         </span>
@@ -131,7 +137,7 @@ function playIntro(slide: HTMLElement, trigger?: ScrollTrigger.Vars) {
 }
 
 function StoriesSection() {
-    const { t } = useLanguage();
+    const { language, t } = useLanguage();
     const sectionRef = useRef<HTMLElement>(null);
     const scrollTriggerRef = useRef<ScrollTrigger | null>(null);
     const activeRef = useRef(0);
@@ -298,7 +304,7 @@ function StoriesSection() {
             ref={sectionRef}
             role="region"
             aria-label={t("Foundation stories and hero")}
-            aria-roledescription="story slide sequence"
+            aria-roledescription={t("story slide sequence")}
             tabIndex={0}
             onKeyDown={handleKeyDown}
             className="relative isolate  text-home-ivory focus-visible:outline-[3px] focus-visible:outline-offset-[-4px] focus-visible:outline-home-gold md:motion-safe:h-[100svh] md:motion-safe:min-h-[560px] md:motion-safe:overflow-hidden max-md:motion-safe:h-[100svh] max-md:motion-safe:overflow-hidden"
@@ -354,7 +360,10 @@ function StoriesSection() {
                                     id={`story-slide-${story.id}`}
                                     className="max-w-[680px] font-serif text-[clamp(42px,6.5vw,76px)] font-medium leading-[1.12] tracking-[-1px] text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)]"
                                 >
-                                    <SplitWords text={t(story.title)} />
+                                    <SplitWords
+                                        text={t(story.title)}
+                                        maskWords={language === "en"}
+                                    />
                                 </Heading>
 
                                 <p

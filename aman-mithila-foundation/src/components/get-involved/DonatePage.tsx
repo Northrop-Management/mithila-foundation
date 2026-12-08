@@ -531,8 +531,7 @@ function AreasSection() {
             </div>
 
             <p className="max-w-lg text-sm leading-7 text-[#735A53]">
-              Every area represents an opportunity to create
-              positive change through care, compassion and action.
+              {t("Every area represents an opportunity to create positive change through care, compassion and action.")}
             </p>
           </div>
         </Reveal>

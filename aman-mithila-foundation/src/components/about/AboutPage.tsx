@@ -450,7 +450,8 @@ export default function AboutPage() {
             <div className="absolute -right-5 -top-5 h-full w-[85%] border border-[#F5BE3F]/50 max-sm:right-0" />
 
             <ImageReveal
-              src="/images/about1.png"              alt="Community members connecting and supporting one another"
+              src="/images/about1.png"
+              alt={t("Community members connecting and supporting one another")}
               priority
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="relative h-[540px] w-full md:h-[600px] max-sm:h-[390px]"
@@ -465,7 +466,7 @@ export default function AboutPage() {
                   {t("Service with purpose")}
                 </p>
                 <p className="mt-1 text-[9px] tracking-[1.5px] text-white/60">
-                  AMAN MITHILA SEVA FOUNDATION
+                  {t("Aman Mithila Seva Foundation").toLocaleUpperCase()}
                 </p>
               </div>
             </div>
@@ -505,14 +506,14 @@ export default function AboutPage() {
 
             <ImageReveal
               src="/images/about2.jpg"
-              alt="People coming together as a community"
+              alt={t("People coming together as a community")}
               className="absolute left-0 top-0 h-[470px] w-[83%] max-sm:h-[350px]"
               sizes="(max-width: 768px) 85vw, 45vw"
             />
 
             <ImageReveal
               src="/images/a3.webp"
-              alt="Volunteers participating in community support"
+              alt={t("Volunteers participating in community support")}
               className="absolute bottom-0 right-0 h-[240px] w-[49%] border-[8px] border-white max-sm:h-[170px]"
               sizes="(max-width: 768px) 50vw, 25vw"
             />
@@ -617,13 +618,13 @@ export default function AboutPage() {
 
               <div className="relative mt-10 border-t border-white/20 pt-6">
                 <p className="text-[10px] font-bold tracking-[2px] text-[#F5BE3F]">
-                  INCORPORATED
+                  {t("INCORPORATED")}
                 </p>
                 <p className="mt-2 font-serif text-[30px]">
-                  13 November 2026
+                  {t("13 November 2026")}
                 </p>
                 <p className="mt-2 text-[12px] text-white/55">
-                  New Delhi, India
+                  {t("New Delhi, India")}
                 </p>
               </div>
             </Reveal>

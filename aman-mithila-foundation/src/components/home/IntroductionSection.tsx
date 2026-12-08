@@ -140,7 +140,7 @@ export default function IntroductionSection() {
               <div className="relative h-full w-full overflow-hidden rounded-[inherit]">
                 <Image
                   src={communityImage}
-                  alt="Community member fishing in a village pond"
+                  alt={t("Community member fishing in a village pond")}
                   fill
                   priority
                   sizes="(max-width: 700px) 290px, (max-width: 1024px) 320px, 370px"
@@ -182,7 +182,7 @@ export default function IntroductionSection() {
               <div className="relative h-full w-full overflow-hidden rounded-[inherit]">
                 <Image
                   src={communityArtImage}
-                  alt="Mithila folk painting depicting a community"
+                  alt={t("Mithila folk painting depicting a community")}
                   fill
                   sizes="175px"
                   className="object-cover transition-transform duration-700 group-hover:scale-110"
@@ -219,7 +219,7 @@ export default function IntroductionSection() {
               <div className="relative h-full w-full overflow-hidden rounded-[inherit]">
                 <Image
                   src={cultureImage}
-                  alt="Artisan creating a colorful Mithila painting"
+                  alt={t("Artisan creating a colorful Mithila painting")}
                   fill
                   sizes="175px"
                   className="object-cover transition-transform duration-700 group-hover:scale-110"
@@ -281,10 +281,10 @@ export default function IntroductionSection() {
 
               <div>
                 <p className="text-xs font-bold text-home-plum">
-                  People first.
+                  {t("People first.")}
                 </p>
                 <p className="text-[10px] text-home-muted">
-                  Change together.
+                  {t("Change together.")}
                 </p>
               </div>
             </motion.div>
@@ -316,29 +316,28 @@ export default function IntroductionSection() {
               <div className="pointer-events-none absolute -right-16 -bottom-20 size-64 rounded-full border border-home-gold/20" />
 
               <span className="relative z-[1] mb-5 text-[10px] font-bold tracking-[0.2em] text-home-burgundy uppercase">
-                Our Purpose
+                {t("Our Purpose")}
               </span>
 
               <h3 className="relative z-[1] mb-[18px] font-serif text-[clamp(28px,3vw,39px)] leading-[1.16] font-medium text-home-plum max-[700px]:text-[33px]">
-                Serving communities.
+                {t("Serving communities.")}
                 <br />
-                Encouraging opportunity.
+                {t("Encouraging opportunity.")}
                 <br />
                 <em className="font-normal text-home-burgundy">
-                  Inspiring hope.
+                  {t("Inspiring hope.")}
                 </em>
               </h3>
 
               <p className="relative z-[1] mb-[25px] max-w-[390px] text-[13px] leading-[1.8] text-home-muted">
-                Our purpose is rooted in the belief that social
-                development begins with people and their potential.
+                {t("Our purpose is rooted in the belief that social development begins with people and their potential.")}
               </p>
 
               <Link
                 href="/about"
                 className="group relative z-[1] inline-flex w-fit items-center gap-[11px] text-[12px] font-bold text-home-burgundy transition-all duration-300 hover:gap-[17px]"
               >
-                Discover our story
+                {t("Discover our story")}
                 <ArrowUpRight
                   size={17}
                   className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
@@ -361,7 +360,7 @@ export default function IntroductionSection() {
             >
               <Image
                 src={heritageImage}
-                alt="Traditional Mithila folk painting with fish and lotus motifs"
+                alt={t("Traditional Mithila folk painting with fish and lotus motifs")}
                 fill
                 sizes="(max-width: 768px) 100vw, 40vw"
                 quality={80}
@@ -375,11 +374,11 @@ export default function IntroductionSection() {
               <div className="absolute right-0 bottom-0 left-0 flex items-end justify-between gap-4 px-6 py-5 text-white">
                 <div>
                   <span className="mb-2 block text-[9px] font-bold tracking-[0.2em] text-home-gold uppercase">
-                    Our Heritage
+                    {t("Our Heritage")}
                   </span>
 
                   <h3 className="font-serif text-2xl">
-                    Rooted in Mithila.
+                    {t("Rooted in Mithila.")}
                   </h3>
                 </div>
 
@@ -403,24 +402,19 @@ export default function IntroductionSection() {
           <div>
             <span className="inline-flex items-center gap-[13px] text-[11px] font-bold tracking-[0.2em] text-home-burgundy uppercase">
               <span className="inline-block h-px w-[34px] bg-home-gold" />
-              OUR IDENTITY
+              {t("OUR IDENTITY")}
             </span>
           </div>
 
           <p className="m-0 max-w-[610px] text-[14px] leading-[1.95] text-home-muted max-[700px]:text-[13px]">
-            Aman Mithila Seva Foundation is a Section 8 company
-            established with a focus on healthcare, education, child
-            welfare, women&apos;s welfare and other social services.
-            With cultural roots in Mithila and an area of operation
-            across India, the foundation looks towards a more
-            inclusive and compassionate society.
+            {t("Aman Mithila Seva Foundation is a Section 8 company established with a focus on healthcare, education, child welfare, women's welfare and other social services. With cultural roots in Mithila and an area of operation across India, the foundation looks towards a more inclusive and compassionate society.")}
           </p>
 
           <Link
             href="/about"
             className="group mt-1 inline-flex w-fit items-center justify-self-end gap-[11px] text-[12px] font-bold text-home-burgundy transition-all duration-300 hover:gap-[17px] max-[1024px]:col-start-2 max-[1024px]:justify-self-start max-[700px]:col-auto"
           >
-            Read more about us
+            {t("Read more about us")}
             <MoveRight
               size={18}
               className="transition-transform duration-300 group-hover:translate-x-1"

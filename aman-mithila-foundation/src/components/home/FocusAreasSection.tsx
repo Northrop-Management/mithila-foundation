@@ -249,8 +249,7 @@ export default function FocusAreasSection() {
 
         {/* Closing line */}
         <p className="mx-auto mt-12 max-w-[52ch] text-center font-serif text-[clamp(16px,1.6vw,19px)] italic leading-relaxed text-home-muted">
-          Five focus areas. One shared purpose: a more inclusive and
-          compassionate society.
+          {t("Five focus areas. One shared purpose: a more inclusive and compassionate society.")}
         </p>
       </div>
     </section>

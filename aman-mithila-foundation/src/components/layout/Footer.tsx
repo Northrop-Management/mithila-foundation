@@ -101,18 +101,18 @@ export default function Footer() {
           </div>
 
           <FooterColumn
-            title="Who We Are"
+            title={t("Who We Are")}
             links={footerLinks.organization}
           />
 
           <FooterColumn
-            title="What We Do"
+            title={t("What We Do")}
             titleHref="/programmes"
             links={footerLinks.activities}
           />
 
           <FooterColumn
-            title="Get Involved"
+            title={t("Get Involved")}
             links={footerLinks.participation}
           />
 
@@ -140,14 +140,13 @@ export default function Footer() {
       <div className='footer-bottom [border-top:1px_solid_rgba(255,_255,_255,_0.14)] [&_a:hover]:[color:var(--accent-light)]'>
         <div className='container footer-bottom-inner [width:min(_calc(100%_-_48px),_var(--container-width)_)] [margin-inline:auto] max-[768px]:[width:min(calc(100%_-_32px),_var(--container-width))] [.volunteer-bottom-note_&]:[display:flex] [.volunteer-bottom-note_&]:[align-items:center] [.volunteer-bottom-note_&]:[justify-content:space-between] [.volunteer-bottom-note_&]:[gap:20px] max-[720px]:[.volunteer-bottom-note_&]:[align-items:flex-start] max-[720px]:[.volunteer-bottom-note_&]:[flex-direction:column] [min-height:70px] [display:flex] [align-items:center] [justify-content:space-between] [gap:20px] [color:rgba(255,_255,_255,_0.62)] [font-size:11px] [&_>_div]:[display:flex] [&_>_div]:[gap:22px] max-[650px]:[align-items:flex-start] max-[650px]:[flex-direction:column] max-[650px]:[justify-content:center] max-[650px]:[padding-block:20px] max-[650px]:[&_>_div]:[flex-wrap:wrap]'>
           <p>
-            © 2026 Aman Mithila Seva
-            Foundation. {t("All rights reserved.")}
+            © 2026 {t("Aman Mithila Seva Foundation")}. {t("All rights reserved.")}
           </p>
 
           <div>
             <Link href="/privacy-policy">{t("Privacy Policy")}</Link>
             <Link href="/terms">{t("Terms & Conditions")}</Link>
-            <span>Designed &amp; Developed by</span>
+            <span>{t("Designed & Developed by")}</span>
             <a
               href="https://northropindia.com/"
               target="_blank"

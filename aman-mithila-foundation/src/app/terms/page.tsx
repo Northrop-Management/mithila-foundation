@@ -21,73 +21,27 @@ export default function TermsPage() {
         sections={[
         {
           heading: "Website information",
-          content: (
-            <p>
-              This website shares general information about Aman Mithila Seva
-              Foundation and its areas of interest. Programme areas, objectives
-              and activities described here are proposed or planned and should
-              not be taken as confirmation that a project has been completed,
-              that a service is available, or that a particular outcome is
-              guaranteed.
-            </p>
-          ),
+          content: "This website shares general information about Aman Mithila Seva Foundation and its areas of interest. Programme areas, objectives and activities described here are proposed or planned and should not be taken as confirmation that a project has been completed, that a service is available, or that a particular outcome is guaranteed.",
         },
         {
           heading: "Acceptable use",
-          content: (
-            <p>
-              You may use the website only for lawful purposes. Do not attempt
-              to disrupt its operation, gain unauthorised access to its systems,
-              or use its forms to submit unlawful, misleading, abusive or
-              harmful material.
-            </p>
-          ),
+          content: "You may use the website only for lawful purposes. Do not attempt to disrupt its operation, gain unauthorised access to its systems, or use its forms to submit unlawful, misleading, abusive or harmful material.",
         },
         {
           heading: "Enquiries and donations",
-          content: (
-            <p>
-              Sending an enquiry does not create a partnership, volunteer
-              placement, donation arrangement or other formal relationship.
-              Online donations are not currently enabled on this website. Do
-              not send payment-card or banking details through the contact form.
-            </p>
-          ),
+          content: "Sending an enquiry does not create a partnership, volunteer placement, donation arrangement or other formal relationship. Online donations are not currently enabled on this website. Do not send payment-card or banking details through the contact form.",
         },
         {
           heading: "Content and external links",
-          content: (
-            <p>
-              Website text, branding, images and other materials may be
-              protected by intellectual-property rights. Do not reproduce or
-              use them in a way that infringes applicable rights. Links to
-              third-party websites are provided for convenience; the foundation
-              does not control and is not responsible for their content or
-              practices.
-            </p>
-          ),
+          content: "Website text, branding, images and other materials may be protected by intellectual-property rights. Do not reproduce or use them in a way that infringes applicable rights. Links to third-party websites are provided for convenience; the foundation does not control and is not responsible for their content or practices.",
         },
         {
           heading: "Accuracy and availability",
-          content: (
-            <p>
-              We aim to keep website information useful and current, but it may
-              be incomplete or change without notice. The site may occasionally
-              be unavailable for maintenance or other reasons. Please contact
-              the foundation directly before relying on information for an
-              important decision.
-            </p>
-          ),
+          content: "We aim to keep website information useful and current, but it may be incomplete or change without notice. The site may occasionally be unavailable for maintenance or other reasons. Please contact the foundation directly before relying on information for an important decision.",
         },
         {
           heading: "Updates to these terms",
-          content: (
-            <p>
-              These terms may be updated as the website or its services change.
-              The latest version will be published on this page and applies
-              from the date it is posted.
-            </p>
-          ),
+          content: "These terms may be updated as the website or its services change. The latest version will be published on this page and applies from the date it is posted.",
         },
         ]}
       />

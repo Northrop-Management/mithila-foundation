@@ -94,12 +94,7 @@ const channels: {
 const faqs = [
   {
     question: "Where is Aman Mithila Seva Foundation registered?",
-    answer: (
-      <>
-        The foundation's registered office is located at{" "}
-        <strong>{address}</strong>.
-      </>
-    ),
+    answer: "The foundation's registered office is located at",
     link: {
       label: "View location",
       href: mapUrl,
@@ -251,15 +246,17 @@ function FloatingIcon({
 }
 
 function Postmark() {
+  const { t } = useLanguage();
+
   return (
     <div className="absolute -bottom-5 -left-5 z-20 flex h-[108px] w-[108px] rotate-[-12deg] items-center justify-center rounded-full border border-[#F5BE3F]/70 bg-[#FCF6E9] text-center text-[#772523] shadow-lg max-sm:h-[86px] max-sm:w-[86px]">
       <div className="flex h-[88%] w-[88%] flex-col items-center justify-center rounded-full border border-dashed border-[#F5BE3F]/80">
         <HeartHandshake size={21} strokeWidth={1.4} />
         <span className="mt-1 text-[8px] font-bold uppercase tracking-[0.16em]">
-          Together
+          {t("Together")}
         </span>
         <span className="text-[8px] uppercase tracking-[0.12em]">
-          We create hope
+          {t("We create hope")}
         </span>
       </div>
     </div>

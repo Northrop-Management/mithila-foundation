@@ -281,17 +281,15 @@ export default function PartnershipPage() {
           <Reveal className="relative z-10 max-w-[610px]">
 
             <h1 className="mt-7 font-[var(--font-heading)] text-[clamp(44px,6vw,78px)] font-medium leading-[1.04] tracking-[-2px] text-[#351D32]">
-              Creating
+              {t("Creating")}
               <span className="block italic text-[#8A5148]">
-                possibilities
+                {t("possibilities")}
               </span>
-              through collaboration.
+              {t("through collaboration.")}
             </h1>
 
             <p className="mt-7 max-w-[510px] text-[15px] leading-[2] text-[#75645C]">
-              Meaningful social change can grow when people,
-              institutions and communities bring their knowledge,
-              experience and ideas together.
+              {t("Meaningful social change can grow when people, institutions and communities bring their knowledge, experience and ideas together.")}
             </p>
 
             <div className="mt-9 flex flex-wrap items-center gap-5">
@@ -303,7 +301,7 @@ export default function PartnershipPage() {
                   href="#partnership-enquiry"
                   className="inline-flex min-h-[54px] items-center gap-3 rounded-full bg-[#351D32] px-7 text-sm font-semibold text-white shadow-[0_12px_30px_rgba(53,29,50,0.18)] transition-colors hover:bg-[#572D4D]"
                 >
-                  Explore Collaboration
+                  {t("Explore Collaboration")}
                   <ArrowUpRight size={17} />
                 </Link>
               </motion.div>
@@ -312,7 +310,7 @@ export default function PartnershipPage() {
                 href="/about"
                 className="group inline-flex items-center gap-2 text-sm font-semibold text-[#6E5148]"
               >
-                About the Foundation
+                {t("About the Foundation")}
                 <ArrowRight
                   size={16}
                   className="transition-transform group-hover:translate-x-1"
@@ -335,8 +333,7 @@ export default function PartnershipPage() {
                 ))}
               </div>
               <p className="max-w-[230px] text-xs leading-6 text-[#806D62]">
-                Different perspectives. A shared commitment to
-                community wellbeing.
+                {t("Different perspectives. A shared commitment to community wellbeing.")}
               </p>
             </div>
           </Reveal>
@@ -388,7 +385,7 @@ export default function PartnershipPage() {
                   >
                     <Image
                       src={slide.image}
-                      alt={slide.alt}
+                      alt={t(slide.alt)}
                       fill
                       priority={activeSlide === 0}
                       sizes="(max-width: 768px) 90vw, 45vw"
@@ -404,7 +401,7 @@ export default function PartnershipPage() {
                   <button
                     key={item.image}
                     type="button"
-                    aria-label={`Show slide ${index + 1}`}
+                    aria-label={`${t("Show slide")} ${index + 1}`}
                     aria-pressed={activeSlide === index}
                     onClick={() => setActiveSlide(index)}
                     className={`h-2 rounded-full transition-all duration-300 ${activeSlide === index
@@ -424,15 +421,13 @@ export default function PartnershipPage() {
         <div className="mx-auto max-w-[1250px]">
           <Reveal className="mx-auto mb-16 max-w-[720px] text-center">
             <h2 className="mt-5 font-[var(--font-heading)] text-[clamp(36px,4.5vw,58px)] font-medium leading-tight text-[#351D32]">
-              Different strengths.
+              {t("Different strengths.")}
               <span className="block italic text-[#8A5148]">
-                One shared purpose.
+                {t("One shared purpose.")}
               </span>
             </h2>
             <p className="mx-auto mt-5 max-w-[600px] text-sm leading-8 text-[#806D62]">
-              The following are possible collaboration categories,
-              not existing or confirmed partnerships. Each opportunity
-              would be considered according to its suitability and readiness.
+              {t("The following are possible collaboration categories, not existing or confirmed partnerships. Each opportunity would be considered according to its suitability and readiness.")}
             </p>
           </Reveal>
 
@@ -475,13 +470,13 @@ export default function PartnershipPage() {
 
                   <div className="relative z-10 mt-8">
                     <span className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#9A806C]">
-                      {item.tag}
+                      {t(item.tag)}
                     </span>
                     <h3 className="mt-2 font-[var(--font-heading)] text-[25px] font-medium text-[#351D32]">
-                      {item.title}
+                      {t(item.title)}
                     </h3>
                     <p className="mt-3 text-[13px] leading-[1.9] text-[#806D62]">
-                      {item.description}
+                      {t(item.description)}
                     </p>
                   </div>
 
@@ -512,7 +507,7 @@ export default function PartnershipPage() {
                 <div className="absolute inset-0 overflow-hidden rounded-[48%_52%_40%_60%/42%_40%_60%_58%] shadow-[0_25px_65px_rgba(53,29,50,0.16)]">
                   <Image
                     src={collaborationImages[0].src}
-                    alt={collaborationImages[0].alt}
+                    alt={t(collaborationImages[0].alt)}
                     fill
                     sizes="(max-width: 768px) 90vw, 40vw"
                     className="object-cover"
@@ -523,9 +518,9 @@ export default function PartnershipPage() {
               <div className="absolute -bottom-8 left-6 z-10 flex items-center gap-3 rounded-2xl bg-[#351D32] px-5 py-4 text-white shadow-xl">
                 <Sparkles size={20} className="text-[#D8B77B]" />
                 <div>
-                  <p className="text-xs font-semibold">Shared knowledge</p>
+                  <p className="text-xs font-semibold">{t("Shared knowledge")}</p>
                   <p className="mt-1 text-[10px] text-white/60">
-                    A foundation for collaboration
+                    {t("A foundation for collaboration")}
                   </p>
                 </div>
               </div>
@@ -535,16 +530,14 @@ export default function PartnershipPage() {
 
           <Reveal delay={0.15}>
             <h2 className="mt-6 font-[var(--font-heading)] text-[clamp(38px,4.5vw,58px)] font-medium leading-[1.12] text-[#351D32]">
-              Collaboration built on
+              {t("Collaboration built on")}
               <span className="block italic text-[#8A5148]">
-                clarity and trust.
+                {t("clarity and trust.")}
               </span>
             </h2>
 
             <p className="mt-6 text-sm leading-[2] text-[#806D62]">
-              Every potential partnership should begin with a clear
-              understanding of objectives, roles, responsibilities
-              and applicable legal requirements.
+              {t("Every potential partnership should begin with a clear understanding of objectives, roles, responsibilities and applicable legal requirements.")}
             </p>
 
             <div className="mt-9 space-y-5">
@@ -781,15 +774,14 @@ export default function PartnershipPage() {
 
         <Reveal className="relative mx-auto max-w-[750px]">
           <h2 className="mt-6 font-[var(--font-heading)] text-[clamp(38px,5vw,62px)] font-medium leading-tight">
-            Meaningful change
+            {t("Meaningful change")}
             <span className="block italic text-[#D9B77B]">
-              begins with shared purpose.
+              {t("begins with shared purpose.")}
             </span>
           </h2>
 
           <p className="mx-auto mt-6 max-w-[590px] text-sm leading-8 text-white/70">
-            Discover the foundation&apos;s objectives, proposed focus areas
-            and the values that guide its work.
+            {t("Discover the foundation's objectives, proposed focus areas and the values that guide its work.")}
           </p>
 
           <motion.div
@@ -801,7 +793,7 @@ export default function PartnershipPage() {
               href="/about"
               className="inline-flex min-h-[55px] items-center gap-3 rounded-full bg-[#D9B77B] px-8 text-sm font-bold text-[#351D32] shadow-lg transition-colors hover:bg-[#E8CC98]"
             >
-              About the Foundation
+              {t("About the Foundation")}
               <ArrowUpRight size={18} />
             </Link>
           </motion.div>
