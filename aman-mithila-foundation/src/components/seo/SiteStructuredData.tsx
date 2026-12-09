@@ -4,12 +4,25 @@ const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": "NGO",
       "@id": new URL("/#organization", SITE_URL).href,
       name: ORGANIZATION_NAME,
       url: SITE_URL.href,
       description:
-        "A community-focused foundation working toward social development through healthcare, education, child welfare, women's welfare and social services.",
+        "A Section 8 social welfare organization rooted in Mithila, India, working across healthcare, education, child welfare, women's welfare and community development.",
+      areaServed: {
+        "@type": "Country",
+        name: "India",
+      },
+      knowsAbout: [
+        "Social welfare",
+        "Community development",
+        "Healthcare awareness",
+        "Education",
+        "Child welfare",
+        "Women's welfare",
+        "Mithila heritage",
+      ],
     },
     {
       "@type": "WebSite",

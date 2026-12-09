@@ -7,12 +7,12 @@ import { createPageMetadata, ORGANIZATION_NAME } from "@/lib/seo";
 
 export const metadata: Metadata = {
   ...createPageMetadata({
-    title: ORGANIZATION_NAME,
+    title: `${ORGANIZATION_NAME} | Social Welfare in India`,
     description:
-      "Discover Aman Mithila Seva Foundation's work towards healthcare, education, child welfare, women's welfare and community development.",
+      "Aman Mithila Seva Foundation is a Section 8 social welfare organization rooted in Mithila, India, working across healthcare, education, child and women's welfare, and community development.",
     path: "/",
   }),
-  title: { absolute: ORGANIZATION_NAME },
+  title: { absolute: `${ORGANIZATION_NAME} | Social Welfare in India` },
 };
 
 export default function Page() {
