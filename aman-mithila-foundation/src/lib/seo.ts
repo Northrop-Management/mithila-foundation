@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-export const SITE_URL = new URL("https://aman-mithila-foundation.vercel.app");
+export const SITE_URL = new URL("https://amanmithilafoundation.org/");
 export const ORGANIZATION_NAME = "Aman Mithila Seva Foundation";
 const DEFAULT_SOCIAL_IMAGE = "/images/social/foundation-open-graph.jpg";
 const DEFAULT_SOCIAL_IMAGE_ALT =
