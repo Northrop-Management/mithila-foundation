@@ -25,7 +25,13 @@ const bodyFont = DM_Sans({
 export const metadata: Metadata = {
   metadataBase: SITE_URL,
   icons: {
-    icon: "/images/brand/foundation-favicon.png",
+    icon: [
+      {
+        url: "/favicon.png",
+        sizes: "576x576",
+        type: "image/png",
+      },
+    ],
   },
   title: {
     default: ORGANIZATION_NAME,

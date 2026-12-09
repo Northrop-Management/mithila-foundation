@@ -11,7 +11,7 @@ const structuredData = {
       url: SITE_URL.href,
       logo: {
         "@type": "ImageObject",
-        url: new URL("/images/brand/foundation-favicon.png", SITE_URL).href,
+        url: new URL("/favicon.png", SITE_URL).href,
       },
       description:
         "A Section 8 social welfare organization rooted in Mithila, India, working across healthcare, education, child welfare, women's welfare and community development.",
