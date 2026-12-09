@@ -40,7 +40,7 @@ const stories: Story[] = [
         category: "AMAN MITHILA SEVA FOUNDATION",
         title: "Creating hope, empowering lives.",
         description:
-            "Building stronger communities through compassion, meaningful initiatives and opportunities for a better tomorrow.",
+            "Aman Mithila Seva Foundation works towards stronger communities through compassion, meaningful initiatives and opportunities for a better tomorrow.",
         image: "/images/home/foundation-community-hero.jpg",
         link: "/get-involved/donate",
         button: "Donate",
